@@ -751,6 +751,31 @@
       ],
       "status": "published",
       "rev": 1
+    },
+    {
+      "id": "28-deep-reading-plato",
+      "num": 28,
+      "level": "graecum-2",
+      "title": "Đọc sâu: văn mô tả và văn lập luận (Platon, Politeia 369d–372d; Lukian, Deorum dialogi 4)",
+      "topics": [
+        "mở màn: đọc sâu (close reading) là ghép các mảnh đã học thành một nghề đọc; hai kênh văn xuôi Hy Lạp: văn mô tả (descriptive prose) và văn lập luận (argumentative prose)",
+        "văn mô tả: danh từ liệt kê dồn dập, phân từ tình huống (circumstantial participle) làm camera di động, danh hóa và tính từ quý tộc gán cho đồ dân dã; kỹ thuật của bữa ăn cuối khối 4",
+        "văn lập luận: nhịp hỏi–đáp; tiểu từ dẫn hướng δή (chuyển ô), οὖν, γάρ (cài lý do), μέν...δέ (bố cục hai vế), γε (nhọn đèn); từ đệm của người đáp (ἴσως, ἔμοιγε, ἀληθῆ, πάνυ γε)",
+        "câu hỏi tu từ (rhetorical question) và câu hỏi lựa chọn (alternative question, ποτέρον...ἢ); Latin corner: utrum...an",
+        "năm cấu trúc trục của hai bài đọc: ἕνεκα τοῦ + nguyên mẫu có mạo từ; ὅταν + giả định khái quát; optative tiềm năng với ἄν; ἵνα/ὅπως mục đích theo nhịp thì chính (Bài 25); mệnh đề quan hệ khái quát (generic relative, ὅς ἄν + optative)",
+        "đọc giọng (register): câu đùa hay phản biện – \"thành phố lợn\" (ὑῶν πόλιν) của Glaukon và va chạm đăng ký giữa giọng thánh ca và giọng chợ phiên ở Lukian; tương lai ngôi 2 làm mệnh lệnh lịch sự",
+        "chiến lược đọc sâu năm bước: khối hóa, động từ + tiểu từ, gán cấu trúc trục, dựng cột sống, đọc giọng",
+        "bài đọc 1: Platon, Politeia 369d–372d – \"thành phố đầu tiên\" từ ba nhu cầu cơ bản qua phép chia nghề tới bữa ăn lúa mạch và cú \"thành phố lợn\" (4 khối, 25 câu; ἀλλὰ μὴν, τοῦ εἶναί τε καὶ ζῆν ἕνεκα, ὅταν μίαν εἷς, ὧν ἂν ἕκαστοι ἐργάζωνται)",
+        "bài đọc 2: Lukian, Deorum dialogi 4 – Zeus và Ganymede: đại bàng hóa người, hợp lưu nguyên âm κἀνταῦθα, ὅπως + giả định, ὡς χρὴ + nguyên mẫu, sở hữu cách tuyệt đối, mệnh lệnh cho Hermes (5 khối, 30 câu)",
+        "từ vựng 18 từ (★15): χρεία, τροφή, οἰκοδόμος, ὑφάντης, σκυτοτόμος, ἀγορά, νόμισμα, ἔμπορος, ἄλφιτον, μάζα, αἰετός, ἀμβροσία, νέκταρ, οἰνοχοός, ἁρπάζω, κισσύβιον, σκύφος, ἰσχύς",
+        "cặp dễ nhầm 11 hàng: ποτέρον...ἢ / ἢ / ἦ; ὅταν + giả định / ὅτε + chỉ định; εἰδῇς / εἶδεν sau động từ chính hiện tại; κἀνταῦθα crasis; οἰνοχός / οἰνοπότης; μάζα / μαγίς; ἄλφιτον / ἄλευρα; αὐτός / αὑτός; ἁρπάζω aorist ἥρπασα / ἀνήρπασα; ὥσπερ / ὡς; νόστος / νόμος / νόμισμα"
+      ],
+      "reading": [
+        "Platon, Politeia 369d–372d (bản tiếng Hy Lạp Perseus Hopper theo bản Burnet, public domain)",
+        "Lukian, Deorum dialogi 4, \"Zeus und Ganymedes\" (bản tiếng Hy Lạp Perseus Hopper theo bản Jacobitz, public domain)"
+      ],
+      "status": "published",
+      "rev": 1
     }
   ]
 }
