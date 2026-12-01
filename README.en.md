@@ -6,7 +6,9 @@
 
 **Start right away – the portal links straight into every lesson:** **https://qtan-tran.github.io/graecum-vn/**
 
-**English edition** of the repository. Original (Tiếng Việt): [README.md](README.md) · [English portal](https://qtan-tran.github.io/graecum-vn/en/)
+**English edition** of the repository (Lessons 1–16 + 09b translated so far, mirroring the Vietnamese class). Original (Tiếng Việt): [README.md](README.md) · [English portal](https://qtan-tran.github.io/graecum-vn/en/)
+
+**Three lookup pages on the portal:** [Terminology](https://qtan-tran.github.io/graecum-vn/terminology.html) · [Timeline](https://qtan-tran.github.io/graecum-vn/timeline.html) · [Proper names](https://qtan-tran.github.io/graecum-vn/proper-names.html)
 
 ## Why this project?
 
@@ -38,7 +40,7 @@ In total **48 lessons + 10 review lessons (Wiederholung)**: after every five les
 - **Lessons 40–44:** distinctive styles: Lucianic satire, **epigraphy (reading inscriptions)**, myth in philosophy, ekphrasis & travel writing, fable. Readings: Lucian, the Epidaurus inscription, Plato, Pausanias, Aesop.
 - **Lessons 45–48:** argument analysis, moral narrative, dialogue, and a capstone of **reading unadapted originals**; a full-system review. Readings: Plato, Xenophon.
 
-Every lesson has 1–2 **readings** from **public-domain** originals (with grammatical analysis), ~18 vocabulary items with **Latinized transliteration**, a confusables table, and exercises with hidden answers (revealed when printing).
+Every lesson has 1–2 **readings** from **public-domain** originals, normalized and sentence-numbered for the **three reading steps** (step 1: formal observation; step 2: meaning and structure; step 3: discussion and connection), ~18 vocabulary items with **Latinized transliteration**, a confusables table, and exercises with hidden answers (revealed when printing).
 
 Details: [docs/CURRICULUM.md](docs/CURRICULUM.md) · Published lessons: [portal](https://qtan-tran.github.io/graecum-vn/)
 
@@ -50,6 +52,9 @@ The companion tools repository: **[ancient-greek-toolkit](https://github.com/qta
 
 ```
 ├── index.html              # Portal (GitHub Pages) – https://qtan-tran.github.io/graecum-vn/
+├── terminology.html        # Standard terminology table (with English terms)
+├── timeline.html            # Timeline of authors & events
+├── proper-names.html        # Proper names by lesson
 ├── en/                     # English edition: portal + lesson translations
 ├── lessons/                # 48 lessons, each one self-contained HTML file (Vietnamese)
 ├── readings/               # Public domain texts + simplified versions with analysis
@@ -92,15 +97,14 @@ If you modify the content, add "with modifications". The same principles apply t
 
 | Item | Status |
 | --- | --- |
-| Architecture + foundation docs | ✅ Part 1 |
-| Standard lesson template | ✅ Part 1 |
-| Vietnamese Lessons 1–20 + Reviews #1–#3 (Graecum I) | ✅ published |
-| Vietnamese Lessons 21–24 + Reviews #4–#5 (rest of Graecum I) | 📋 on the roadmap |
-| Graecum II (25–48) | 📋 on the roadmap |
-| Vocab TSV + Anki decks (blocks 1–15) | ✅ published |
+| Architecture + foundation docs + lesson template | ✅ complete |
+| Vietnamese **Graecum I** (Lessons 1–24 + 09b + Reviews #1–#5) | ✅ published in full |
+| Vietnamese **Graecum II** (Lessons 25–48) | 🔄 25–28 published; 29–48 on the roadmap |
+| English edition | 🔄 portal + Lessons 1–16 + 09b published |
+| Vocab TSV + Anki decks (blocks 1–5) | ✅ published |
 | Toolkit repo (ancient-greek-toolkit) | ✅ split out, live |
-| Sentence-analysis platform (satzanalyse) | 📋 on the roadmap |
-| English edition | 🔄 portal + Lessons 1–6 published |
+| Sentence-analysis platform (satzanalyse-vn / satzanalyse) | ✅ split out, live |
+| Lookup pages (terminology, timeline, proper names) | ✅ live |
 
 See: [docs/ROADMAP.md](docs/ROADMAP.md)
 

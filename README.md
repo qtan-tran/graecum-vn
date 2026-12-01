@@ -6,7 +6,9 @@
 
 **Trang portal dẫn thẳng vào từng bài giảng:** **https://qtan-tran.github.io/graecum-vn/**
 
-**Bản tiếng Anh:** [README.en.md](README.en.md) · [Portal tiếng Anh](https://qtan-tran.github.io/graecum-vn/en/) (mới dịch đến bài 8)
+**Ba trang tra cứu trên portal:** [Bảng thuật ngữ chuẩn](https://qtan-tran.github.io/graecum-vn/terminology.html) · [Dòng thời gian](https://qtan-tran.github.io/graecum-vn/timeline.html) · [Tên riêng theo bài](https://qtan-tran.github.io/graecum-vn/proper-names.html)
+
+**Bản tiếng Anh:** [README.en.md](README.en.md) · [Portal tiếng Anh](https://qtan-tran.github.io/graecum-vn/en/) (đã dịch đủ Bài 1–16 + 09b, tiếp tục song song cùng lớp tiếng Việt)
 
 ## Vì sao có project này?
 
@@ -39,7 +41,7 @@ Tổng cộng **48 bài giảng + 10 bài ôn tập (Wiederholung)**: sau mỗi 
 - **Bài 40–44:** các văn phong đặc thù: châm biếm Lukianic, **biên khắc học (đọc văn bia)**, thần thoại trong triết học, ekphrasis & du ký, ngụ ngôn. Bài đọc: Lukian, văn bia Epidauros, Platon, Pausanias, Aesop.
 - **Bài 45–48:** phân tích lập luận, tự sự đạo đức, văn đối thoại, và tổng kết bằng **đọc bản gốc chưa chỉnh sửa**; ôn toàn hệ thống. Bài đọc: Platon, Xenophon.
 
-Mỗi bài có 1–2 **bài đọc** lấy từ văn bản gốc **public domain** (kèm phân tích ngữ pháp), ~18 từ vựng có **phiên âm La tinh hóa**, bảng so sánh điểm dễ nhầm, bài tập + đáp án ẩn (hiện khi in).
+Mỗi bài có 1–2 **bài đọc** lấy từ văn bản gốc **public domain**, được chuẩn hóa và đánh số câu để luyện theo phương pháp **Ba bước đọc** (bước 1: quan sát hình thức; bước 2: nghĩa và cấu trúc; bước 3: thảo luận và liên hệ), ~18 từ vựng có **phiên âm La tinh hóa**, bảng so sánh điểm dễ nhầm, bài tập + đáp án ẩn (hiện khi in).
 
 Xem chi tiết từng bài: [docs/CURRICULUM.md](docs/CURRICULUM.md) · Bảng các bài đã xuất bản: [portal](https://qtan-tran.github.io/graecum-vn/)
 
@@ -47,15 +49,19 @@ Xem chi tiết từng bài: [docs/CURRICULUM.md](docs/CURRICULUM.md) · Bảng c
 
 Repo công cụ đi kèm: **[ancient-greek-toolkit](https://github.com/qtan-tran/ancient-greek-toolkit)** – mở trực tiếp tại **https://qtan-tran.github.io/ancient-greek-toolkit/** (bản tiếng Việt, có [bản tiếng Anh](https://qtan-tran.github.io/ancient-greek-toolkit/en/)): tra từ & hình thái (Logeion, Wiktionary), thư viện văn bản gốc (Perseus, Scaife, Theoi), gõ tiếng Hy Lạp & font, luyện tập & Anki, ngữ pháp tham chiếu (Smyth, public domain), bảng so sánh tài liệu, và các **kênh YouTube** học tiếng Hy Lạp cổ.
 
-## Phân tích câu – Satzanalyse VN
+## Phân tích câu – Satzanalyse
 
-Platform phân tích câu của project: hiện đang làm, chưa hoàn thiện
+Platform phân tích câu tiếng Hy Lạp cổ đã tách thành repo riêng và đã live: **[satzanalyse-vn](https://github.com/qtan-tran/satzanalyse-vn)** (tiếng Việt) – https://qtan-tran.github.io/satzanalyse-vn/ và **[satzanalyse](https://github.com/qtan-tran/satzanalyse)** (tiếng Anh).
 
 ## Cấu trúc repo
 
 ```
 ├── index.html              # Portal (GitHub Pages) – https://qtan-tran.github.io/graecum-vn/
+├── terminology.html        # Bảng thuật ngữ chuẩn (kèm thuật ngữ tiếng Anh)
+├── timeline.html            # Dòng thời gian tác giả & sự kiện
+├── proper-names.html        # Bảng tên riêng theo bài học
 ├── lessons/                # 48 bài giảng, mỗi bài 1 file HTML tự chứa
+├── en/                     # Bản tiếng Anh: portal riêng + bài giảng dịch
 ├── readings/               # Văn bản đọc public domain + bản đơn giản hóa kèm phân tích
 ├── vocab/                  # Từ vựng theo bài, có phiên âm La tinh hóa; Anki decks
 ├── docs/                   # Kiến trúc, quy ước biên soạn, bản quyền, roadmap
@@ -96,14 +102,14 @@ Nếu có chỉnh sửa, ghi thêm "có chỉnh sửa". Trường hợp thương
 
 | Hạng mục | Trạng thái |
 | --- | --- |
-| Kiến trúc + tài liệu nền | ✅ Phần 1 |
-| Template bài giảng chuẩn | ✅ Phần 1 |
-| Bài 1–22 + Ôn tập #1–#4 (Graecum I) | ✅ đã xuất bản |
-| Bài 23–24 + Ôn tập #5 (nốt Graecum I) | 📋 trong roadmap |
-| Graecum II (25–48) | 📋 trong roadmap |
-| Vocab TSV + Anki decks (nhóm 1–20) | ✅ đã xuất bản |
+| Kiến trúc + tài liệu nền + template chuẩn | ✅ hoàn tất |
+| **Graecum I** (Bài 1–24 + 09b + Ôn tập #1–#5) | ✅ đã xuất bản trọn vẹn |
+| **Graecum II** (Bài 25–48) | 🔄 Bài 25–28 đã xuất bản; còn 29–48 |
+| Bản tiếng Anh (en/) | 🔄 Bài 1–16 + 09b đã dịch đủ; tiếp tục theo lớp VN |
+| Vocab TSV + Anki decks (nhóm 1–24) | ✅ đã xuất bản |
 | Toolkit repo (ancient-greek-toolkit) | ✅ đã tách, đã live |
-| Satzanalyse VN (platform phân tích câu) | ✅ đã tách, đã live |
+| Platform phân tích câu (satzanalyse-vn / satzanalyse) | ✅ đã tách, đã live |
+| Trang tra cứu (thuật ngữ, dòng thời gian, tên riêng) | ✅ đã live |
 
 Xem: [docs/ROADMAP.md](docs/ROADMAP.md)
 
