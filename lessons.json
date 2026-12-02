@@ -31,7 +31,8 @@
         "nguyên mẫu",
         "tiểu từ",
         "vị trí thuộc ngữ",
-        "tặng cách sở hữu"
+        "tặng cách sở hữu",
+        "danh từ cái nhóm o: ἡ νῆσος, ἡ ὁδός, ἡ βίβλος"
       ],
       "reading": [
         "Mimnermos fr. 12 West",
@@ -172,6 +173,7 @@
         "mẫu trung tính: σῶμα, σώματος",
         "mẫu giống đực -ην và -ωρ: ποιμήν, ῥήτωρ",
         "mẫu -ις: πόλις",
+        "mẫu dental -ις: ἡ ἐλπίς, ἐλπίδος (hô ὦ ἐλπί / ὦ ἐλπίς); ngoại lệ ἔρις/χάρις lấy đối cách -ιν, πούς, φῶς",
         "bản đồ đuôi chia thứ ba + chiến lược đọc mạo từ",
         "hệ thống mệnh lệnh hiện tại đủ số/ngôi (ngôi 3: -έτω/-έτωσαν/-έσθω/-έσθωσαν)",
         "câu cấm đoán: μή + mệnh lệnh",
@@ -220,6 +222,9 @@
         "bản đồ đuôi tính từ chia thứ ba + chiến lược đọc",
         "tạo trạng từ: thân từ trung tính + -ως (σοφῶς, ἀληθῶς, εὐδαιμόνως); εὖ",
         "ôn danh hóa: τὸ ἀληθές \"chân lý\", τὸ εὐδαίμον \"hạnh phúc\"",
+        "πᾶς, πᾶσα, πᾶν: bảng chia ba giống + ba cửa nghĩa (cả một / mỗi / tất cả)",
+        "tính từ vị ngữ vs thuộc ngữ (ἑκόντες hai vị trí); đối cách chỉ quan hệ (κάμνω τὴν κεφαλήν)",
+        "danh hóa mở rộng: οἱ ἐκεῖ, οἱ ἐν τῇ πόλει, τὰ τῶν Ἑλλήνων, τὸ μάχεσθαι",
         "tính từ kén cách (adjective with case complement): κοινός + sở hữu/tặng cách; bộ ba \"kén cách\" động từ – giới từ – tính từ"
       ],
       "reading": [
@@ -389,7 +394,8 @@
         "đọc câu ghép: kỹ thuật \"gọng kẹp\"; thanh toán preview παρ' οὓς (bài 13) & ἃ πωλοῦσιν (bài 14)",
         "hút cách (attraction): đối cách bị hút về sở hữu/tặng cách của antecedent (Platon); Latin không hút cách",
         "đại từ sở hữu ἐμός, σός, ἡμέτερος, ὑμέτερος; ngôi 3 không có tính từ sở hữu → ὁ πατὴρ αὐτοῦ",
-        "αὐτός một từ ba dụng pháp theo vị trí: nhấn \"chính\" / \"cùng một\" / đại từ ngôi 3; Latin ipse ↔ idem ↔ is; achtung: solo chủ cách = nhấn (αὐτὸς ἔρχεται = chính hắn đến)",
+        "αὐτός một từ bốn dụng pháp theo vị trí: nhấn \"chính\" / \"cùng một\" / đại từ ngôi 3 / danh hóa; Latin ipse ↔ idem ↔ is; achtung: solo chủ cách = nhấn (αὐτὸς ἔρχεται = chính hắn đến)",
+        "krasis mạo từ + αὐτός: αὑτός = ὁ αὐτός, αὑτή = ἡ αὐτή, ταὐτό / ταὐτόν = τὸ αὐτό (Coronis)",
         "đại từ phản thân ἑαυτοῦ/ἑαυτόν, ἐμαυτοῦ/σεαυτοῦ; không chủ cách; bẫy αὑτοῦ vs αὐτοῦ; Latin sē/suus",
         "bản đồ đại từ Graecum I (bài 1–15)"
       ],
@@ -502,7 +508,7 @@
         "phân từ hiện tại chủ động: λύων, λύουσα, λῦον đầy đủ 3 giống; động từ contract ποιῶν; quà kèm ὤν, οὖσα, ὄν (gen ὄντος, οὔσης – mồi genitive absolute bài 20)",
         "phân từ aorist chủ động: λύσας, λύσασα, λῦσαν; thân từ bất quy tắc λαβών, εἰπών, ἰδών, ἐλθών, ἀγαγών; không augment; tam thể λύσας/λύσαι/λῦσαι",
         "phân từ trung/dân và perfect: λυόμενος, λυσάμενος, λυθείς, λελυκώς, λελυμένος; deponent chia như chủ động nghĩa bị động",
-        "phân từ hoàn cảnh: 4 nghĩa (khi/vì/mặc dù/bằng cách) + 3 quy tắc cứng: cùng chủ thể, thời gian tương đối, οὐ phủ định",
+        "phân từ hoàn cảnh: 5 nghĩa (khi/vì/mặc dù/bằng cách/nếu) + 3 quy tắc cứng: cùng chủ thể, thời gian tương đối, phủ định οὐ (điều kiện & câu sợ: μὴ)",
         "phân từ thuộc ngữ & danh hóa: mạo từ lặp τοῦ φυλάσσοντος; mạo từ vắng sau giới từ (ἐπὶ τεθνεῶτι Δαρείῳ); τὸ γενόμενον",
         "đối cách + phân từ (AccP): trả nợ Arrian bài 18 καταιδεσθεῖσαν, ἀμφιγνοήσασαν, ληψομένους; Longos φωράσαντες, δεδηγμένον ἀγαγόντες; Latin corner accusativus cum participio",
         "phân từ tương lai λύσων: 2 nghề (thuộc ngữ \"sắp\"; sau động từ chuyển động = mục đích: πέμπε... ληψομένους)",
