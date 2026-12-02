@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mệnh đề &amp; liên từ – Ngữ pháp tóm lược – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Mệnh đề &amp; liên từ – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Tất cả mệnh đề phụ quan trọng nhất của khóa học trên một trang</strong>, thống nhất dưới một trục: <strong>sự hòa phối thì–thức</strong>. Mệnh đề trong "vùng ý chí" (mục đích, sợ, nỗ lực, mệnh lệnh gián tiếp) chia nhau một nguyên tắc chung; điều kiện, thời gian, nguyên nhân và hệ quả mỗi loại có luật riêng. Mọi bảng đều ghi bài giảng tương ứng để tra lý thuyết đầy đủ.</p>
+        <p>Đối chiếu bài giảng: <a href="../lessons/16-subjunctive-purpose-clauses/index.html">Bài 16 (mục đích, thức giả định)</a> · <a href="../lessons/18-aci-indirect-questions/index.html">Bài 18 (mệnh lệnh gián tiếp, nguyên mẫu tân ngữ)</a> · <a href="../lessons/21-conditional-clauses-1/index.html">Bài 21 (điều kiện)</a> · <a href="../lessons/22-temporal-causal-clauses/index.html">Bài 22 (thời gian &amp; nguyên nhân)</a> · <a href="../lessons/25-indirect-speech-sequence-of-tenses/index.html">Bài 25 (tường thuật gián tiếp, nhịp thì)</a> · <a href="../lessons/26-result-clauses-indirect-speech-hos/index.html">Bài 26 (hệ quả, ὡς "rằng")</a> · <a href="../lessons/29-fear-effort-indirect-commands/index.html">Bài 29 (sợ, nỗ lực)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Mục lục">
+      <h2>Mục lục</h2>
+      <ul>
+        <li><a href="#sequence">1. Nhịp thì &amp; tường thuật gián tiếp</a></li>
+        <li><a href="#map">2. Bản đồ sáu mệnh đề "vùng ý chí"</a></li>
+        <li><a href="#purpose">3. Mục đích</a></li>
+        <li><a href="#fear-effort">4. Sợ, nỗ lực &amp; mệnh lệnh gián tiếp</a></li>
+        <li><a href="#conditional">5. Điều kiện</a></li>
+        <li><a href="#temporal-causal">6. Thời gian &amp; nguyên nhân</a></li>
+        <li><a href="#result">7. Hệ quả</a></li>
+        <li><a href="#quiz">8. Tự kiểm tra</a></li>
+        <li><a href="#sources">9. Nguồn đối chiếu</a></li>
+      </ul>
+    </nav>
+
+    <section id="sequence">
+      <h2>1. Nhịp thì &amp; tường thuật gián tiếp</h2>
+      <p class="section-lead"><strong>Mệnh đề phụ "hoà" theo động từ dẫn</strong>. Trong tường thuật gián tiếp và mọi mệnh đề trong vùng ý chí, chỉ cần trả lời được một câu hỏi là một nửa các lựa chọn thức tự động biến mất: động từ dẫn đang ở <strong>chuỗi thì chính</strong> hay <strong>chuỗi thì phụ</strong>? (Bài 25)</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Sự hòa phối thì–thức (Bài 25)</caption>
+      <thead><tr><th>Chuỗi</th><th>Động từ dẫn ở thì nào</th><th>Hệ quả cho mệnh đề phụ</th></tr></thead>
+      <tbody>
+      <tr><th>Chuỗi chính (primary sequence)</th><td>hiện tại, thì hoàn thành, tương lai; mệnh lệnh, giả định, (và phần lớn thì hiện tại lịch sử về hình thức)</td><td><strong>giữ nguyên</strong> mọi thức của câu gốc: thức chỉ định vẫn thức chỉ định, giả định vẫn giả định.</td></tr>
+      <tr><th>Chuỗi phụ (secondary sequence)</th><td>imperfect, aorist, thì quá khứ hoàn thành (pluperfect)</td><td><strong>đẩy</strong>: giả định sang optative; thức chỉ định (trong tường thuật gián tiếp) sang optative lệch; optative đứng yên; nguyên mẫu và phân từ không đổi hình thức, chỉ đổi "thời gian tương đối".</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Hai "kịch bản" với một động từ quen: chuỗi chính giữ nguyên (<span class="grk">λέγει ὅτι λύει</span> "y nói rằng y đang thả"; <span class="grk">λέγει ὅτι λύσῃ</span> – giả định đứng yên); chuỗi phụ đẩy về optative (<span class="grk">ἔλεγεν ὅτι λύοι</span> – chỉ định <span class="grk">λύει</span> đã thành <span class="grk">λύοι</span>; giả định <span class="grk">λύσῃ</span> sẽ thành <span class="grk">λύσαι(ν)</span>). Khuôn "cầu mong lặp lại" của bài đọc cũng là optative sau thì phụ: <span class="grk">γένοιντο</span>, <span class="grk">ἄρξαιντο</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Lời tường thuật gián tiếp sau động từ dẫn quá khứ (Bài 25)</caption>
+      <thead><tr><th>Câu Hy Lạp</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ἠρώτων εἰ βούλοιτό με σῶσαι</td><td>"Tôi hỏi y có muốn cứu tôi không" – câu hỏi gián tiếp, chỉ định bị đẩy thành cầu mong.</td></tr>
+      <tr><td class="grk">εἶπον οὖν ὅτι τάλαντον ἀργυρίου ἕτοιμος εἴην δοῦναι</td><td>"Tôi bèn nói rằng tôi sẵn sàng nộp một talent bạc" – <span class="grk">εἰμί</span> đẩy thành <span class="grk">εἴην</span> (optative hiện tại, ngôi 1).</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Đèn hiệu của chuỗi phụ.</strong> Gặp optative mà không có <span class="grk">ἄν</span> trong một câu kể, hãy nghĩ ngay đến hai khả năng: cầu mong lệch (lời nhân vật được kể lại) hoặc mệnh đề trong vùng ý chí sau động từ dẫn quá khứ. Đuôi <span class="grk">-οι-/-αι-</span> sau động từ dẫn quá khứ gần như luôn là dấu vết của sự đẩy thức.</p>
+      </div>
+    </section>
+
+    <section id="map">
+      <h2>2. Bản đồ sáu mệnh đề "vùng ý chí"</h2>
+      <p class="section-lead"><strong>Mục đích, sợ, nỗ lực và mệnh lệnh gián tiếp chia nhau một nguyên tắc</strong>: mệnh đề nói về việc <em>chưa</em> xảy ra và phụ thuộc vào ý muốn, nên phủ định là <span class="grk">μή</span> (phủ định "của ý chí"), không phải <span class="grk">οὐ</span>. Hệ quả đứng ngoài vùng ý chí nhưng hay bị nhầm, nên ghép vào bảng để đối chiếu (bài ôn tập 25–29).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bảng tổng quan theo nhịp thì (bài ôn tập 25–29)</caption>
+      <thead><tr><th>Mệnh đề</th><th>Liên từ</th><th>Sau thì chính</th><th>Sau thì phụ</th><th>Phủ định</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Mục đích</strong> (Bài 16, 25)</td><td class="grk">ἵνα / ὅπως</td><td class="grk">ἵνα + giả định</td><td class="grk">ἵνα + cầu mong (<span class="grk">ἔχοιεν</span>)</td><td class="grk">μή</td><td>"để..."</td></tr>
+      <tr><td><strong>Sợ hãi</strong> (Bài 29)</td><td class="grk">μή / ὅπως μή / ὥς μή</td><td class="grk">μή + giả định (<span class="grk">ἔλθῃ</span>)</td><td class="grk">μή + cầu mong (<span class="grk">ἔλθοι</span>)</td><td class="grk">μὴ οὐ</td><td>"e rằng sẽ..."; <span class="grk">μὴ οὐ</span> = "e rằng sẽ không..."</td></tr>
+      <tr><td><strong>Nỗ lực</strong> (Bài 29)</td><td class="grk">ὅπως</td><td class="grk">ὅπως + tương lai chỉ định (<span class="grk">ὄψομαι</span>)</td><td class="grk">ὅπως + cầu mong (<span class="grk">ὄψοιτο</span>)</td><td class="grk">ὅπως μή</td><td>"làm sao cho (không)..."</td></tr>
+      <tr><td><strong>Mệnh lệnh gián tiếp</strong> (Bài 18, 29)</td><td class="grk">ἵνα / ὅπως</td><td class="grk">ἵνα + giả định (<span class="grk">φυλάττῃ</span>)</td><td class="grk">ἵνα + cầu mong (<span class="grk">φυλάττοι</span>)</td><td class="grk">μή</td><td>"ra lệnh (phải...) / lệnh phải đừng..."</td></tr>
+      <tr><td><strong>Mệnh lệnh gián tiếp, dạng 2</strong> (Bài 18)</td><td class="grk">κελεύω v.v. + đối cách</td><td colspan="2" style="text-align:center;">+ nguyên mẫu (hiện tại/tương lai/aorist), không đổi theo nhịp</td><td>nguyên mẫu phủ định</td><td>"lệnh cho ai làm gì"</td></tr>
+      <tr><td><strong>Hệ quả</strong> (Bài 26 – đối chiếu, ngoài vùng ý chí)</td><td class="grk">ὥστε</td><td colspan="2" style="text-align:center;">thực: + thức chỉ định (<span class="grk">οὐ</span>); khái quát: + <span class="grk">ἄν</span> + optative (<span class="grk">μή</span>)</td><td class="grk">οὐ</td><td>"đến nỗi (có thể)..."</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Hai công thức phủ định đôi.</strong> (1) <span class="grk">μὴ οὐ</span> sau động từ sợ: hai phủ định <em>không</em> triệt tiêu nhau – <span class="grk">φοβοῦμαι μὴ οὐκ ἔλθῃ</span> vẫn là "tôi e rằng nó sẽ <em>không</em> đến". (2) Công thức nhấn <span class="grk">οὐκ ἔσθʼ ὅπως οὐ</span> + tương lai chỉ định: <span class="grk">οὐκ ἔσθʼ ὅπως οὐ τήνδʼ ἐγὼ σώσω πόλιν</span> "không có cách nào mà tôi không cứu được thành này" – hai phủ định đọc rời nhau, đằng sau là tương lai chỉ định vì đây là khẳng định nhấn, không phải vùng ý chí.</p>
+      </div>
+    </section>
+
+    <section id="purpose">
+      <h2>3. Mục đích</h2>
+      <p class="section-lead"><strong>Mệnh đề trạng ngữ chỉ mục đích</strong> (Bài 16, 25) mở bằng <span class="grk">ἵνα</span> hoặc <span class="grk">ὅπως</span>, theo sau là <strong>giả định</strong> (chuỗi thì chính) hoặc <strong>cầu mong</strong> (chuỗi thì phụ). Phủ định là <span class="grk">μή</span>, vì việc được nhắm tới chưa xảy ra.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Ví dụ (Bài 16)</caption>
+      <thead><tr><th>Câu Hy Lạp</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">πέμπω τὸν παῖδα, ἵνα τὸν οἶνον ἀγάγῃ.</td><td>Tôi sai đứa trẻ đi để nó đi lấy rượu.</td></tr>
+      <tr><td class="grk">ἔκρυψεν τὰς βοῦς, ἵνα μὴ φανῶσιν.</td><td>Nàng giấu bò đi để chúng không lộ ra.</td></tr>
+      <tr><td class="grk">ὁ πατὴρ τῷ παιδὶ ἀργύριον δίδωσιν, ἵνα βιβλία ἀγοράσῃ.</td><td>Cha đưa cho con tiền để nó mua sách.</td></tr>
+      <tr><td class="grk">ἵνα οἵ τε γεωργοὶ ἔχοιεν βοῦς</td><td>"để dân cày có được bò" (bài ôn tập 25–29) – động từ dẫn quá khứ nên mệnh đề chia cầu mong.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Sau các động từ "chăm lo, để ý" cùng một khuôn với <span class="grk">ὅπως</span>: <span class="grk">σκόπει ὅπως μάθῃς</span> "hãy để ý (sao cho) ngươi học được" – xem thêm vai "nỗ lực" ở mục 4.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Giả định vs chỉ định: chỉ khác nhau ở nguyên âm dài và iota hạ ký (Bài 16)</caption>
+      <thead><tr><th>Hiện tại</th><th>1</th><th>2</th><th>3</th><th>1</th><th>2</th><th>3</th></tr></thead>
+      <tbody>
+      <tr><th>subjunctive</th><td class="grk">λύω</td><td class="grk">λύῃς</td><td class="grk">λύῃ</td><td class="grk">λύωμεν</td><td class="grk">λύητε</td><td class="grk">λύωσι(ν)</td></tr>
+      <tr><th>so với thức chỉ định</th><td class="grk">λύω</td><td class="grk">λύεις</td><td class="grk">λύει</td><td class="grk">λύομεν</td><td class="grk">λύετε</td><td class="grk">λύουσι(ν)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Nhận diện nhanh.</strong> Ngôi 2–3 khác nhau giữa hai thức nằm trọn ở nguyên âm dài + iota hạ ký: <span class="grk">λύῃς / λύῃ / λύωμεν / λύητε / λύωσι(ν)</span> là giả định; <span class="grk">λύεις / λύει / λύομεν / λύετε / λύουσι(ν)</span> là chỉ định. Với aorist, cặp hay lầm là <span class="grk">λύσῃ</span> (giả định) vs <span class="grk">λύσει</span> (tương lai chỉ định): chỉ khác iota hạ ký.</p>
+      </div>
+    </section>
+
+    <section id="fear-effort">
+      <h2>4. Sợ, nỗ lực &amp; mệnh lệnh gián tiếp</h2>
+      <p class="section-lead">Ba mệnh đề này (Bài 29) cùng sống trong vùng ý chí nhưng mỗi loại có "cửa" riêng: sau <strong>động từ sợ</strong> là <span class="grk">μή</span>, sau <strong>động từ chăm lo</strong> là <span class="grk">ὅπως</span> + tương lai, sau <strong>động từ ra lệnh</strong> là <span class="grk">ἵνα / ὅπως</span> hoặc nguyên mẫu sau <span class="grk">κελεύω</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bốn cấu trúc theo nhịp thì (Bài 29)</caption>
+      <thead><tr><th>Cấu trúc</th><th>Liên từ</th><th>Sau thì chính (hiện tại/tương lai/hoàn thành)</th><th>Sau thì phụ (quá khứ/aorist)</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td>Mệnh đề sợ hãi (động từ sợ)</td><td class="grk">μή / ὅπως μή / ὥς μή</td><td class="grk">μή + giả định</td><td class="grk">μή + cầu mong</td><td>"e rằng sẽ..."; <span class="grk">μὴ οὐ</span> = "e rằng sẽ không..."</td></tr>
+      <tr><td>Mệnh đề nỗ lực (động từ chăm lo)</td><td class="grk">ὅπως / ὅπως μή</td><td class="grk">ὅπως + tương lai chỉ định</td><td class="grk">ὅπως + cầu mong</td><td>"làm sao cho (không)..."</td></tr>
+      <tr><td>Mệnh lệnh gián tiếp</td><td class="grk">ἵνα / ὅπως (+ μή)</td><td class="grk">ἵνα + giả định</td><td class="grk">ἵνα + cầu mong</td><td>"ra lệnh (phải...) / lệnh phải đừng..."</td></tr>
+      <tr><td>Mệnh lệnh gián tiếp (dạng khác)</td><td class="grk">κελεύω v.v. + đối cách</td><td class="grk">+ nguyên mẫu hiện tại/tương lai</td><td class="grk">+ nguyên mẫu (aorist/hiện tại)</td><td>"lệnh cho ai làm gì" (Bài 18)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Sợ: một <span class="grk">μή</span>, hai nhịp</h3>
+          <p><span class="grk">φοβοῦμαι μὴ ἔλθῃ.</span> – "Tôi e rằng nó (sắp) đến." (giả định, chuỗi chính)</p>
+          <p><span class="grk">ἐφοβούμην μὴ ἔλθοι.</span> – "Tôi đã e rằng nó (sắp) đến." (cầu mong, chuỗi phụ)</p>
+          <p><span class="grk">φοβοῦμαι μὴ οὐκ ἔλθῃ</span> – "tôi e rằng nó sẽ không đến": <span class="grk">μὴ οὐ</span> không triệt tiêu.</p>
+          <p><strong>Bẫy lớn nhất</strong>: <span class="grk">μή</span> sau động từ sợ dịch "e rằng", <em>không</em> phải "đừng" – dù hình thức giống hệt mệnh lệnh phủ định <span class="grk">μὴ ἔλθῃ</span>.</p>
+        </div>
+        <div class="card">
+          <h3>Nỗ lực: <span class="grk">ὅπως</span> + tương lai</h3>
+          <p><span class="grk">σπουδάζω ὅπως αὐτὸν ὄψομαι.</span> – "Tôi cố hết sức sao cho được gặp anh ta." Sau <span class="grk">σπουδάζω</span>, <span class="grk">φυλάττομαι</span>, <span class="grk">παρασκευάζω</span> v.v., việc chăm lo nhìn về điều <em>sắp</em> tới nên mệnh đề chia <strong>tương lai chỉ định</strong>, không phải giả định.</p>
+          <p>Sau thì phụ, mệnh đề nỗ lực đẩy về cầu mong: <span class="grk">ἐφυλάττομαι ὅπως μὴ ἀπολέσαιμι</span> "tôi đã coi chừng sao cho không đánh mất".</p>
+        </div>
+        <div class="card">
+          <h3>Mệnh lệnh gián tiếp: hai dạng</h3>
+          <p>Dạng 1: <span class="grk">κελεύει τὸν φύλακα ἵνα φυλάττῃ τὴν πόλιν</span> "y ra lệnh cho lính canh phải canh thành" (giả định, chuỗi chính); <span class="grk">ἐκέλευσε τὸν φύλακα ὅπως φυλάττοι τὴν πόλιν</span> (cầu mong, chuỗi phụ).</p>
+          <p>Dạng 2 (Bài 18): động từ ra lệnh + đối cách + <strong>nguyên mẫu</strong>, không đổi theo nhịp: nguyên mẫu phủ định là <span class="grk">μὴ</span> + nguyên mẫu.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Một <span class="grk">ὅπως</span>, ba vai.</strong> Cùng một liên từ, ba công thức: mục đích (sau động từ hành động, <span class="grk">ὅπως</span> + giả định/cầu mong), nỗ lực (sau động từ chăm lo, <span class="grk">ὅπως</span> + tương lai chỉ định) và mệnh lệnh gián tiếp (sau động từ ra lệnh, <span class="grk">ὅπως</span> + giả định/cầu mong). Tín hiệu phân biệt là <strong>động từ dẫn</strong>, không phải bản thân <span class="grk">ὅπως</span>.</p>
+      </div>
+    </section>
+
+    <section id="conditional">
+      <h2>5. Điều kiện</h2>
+      <p class="section-lead"><strong>Câu điều kiện</strong> (Bài 21) gồm hai vế: protasis (vế "nếu") và apodosis (vế "thì"). Ba loại chia nhau toàn hệ thống, và chỉ cần hai tín hiệu để nhận diện: thức của động từ sau <span class="grk">εἰ / ἐάν</span>, và có <span class="grk">ἄν</span> trong mệnh đề chính hay không.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Protasis &amp; apodosis (Bài 21)</caption>
+      <thead><tr><th>Thuật ngữ</th><th>Tiếng Anh</th><th>Vai trò</th><th>Ví dụ</th></tr></thead>
+      <tbody>
+      <tr><td><strong>mệnh đề điều kiện</strong></td><td><em>protasis</em></td><td>vế "nếu...", đặt điều kiện</td><td><span class="grk">εἰ ταῦτα λέγεις</span> "nếu anh nói vậy"</td></tr>
+      <tr><td><strong>mệnh đề chính</strong></td><td><em>apodosis</em></td><td>vế "thì...", kết quả</td><td><span class="grk">ἀληθῆ λέγεις</span> "thì anh nói thật"</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Ba loại điều kiện (Bài 21)</caption>
+      <thead><tr><th>Loại</th><th>Công thức</th><th>Nghĩa</th><th>Nhịp thời gian</th></tr></thead>
+      <tbody>
+      <tr><td><strong>1. Điều kiện thực</strong> (<em>open/real condition</em>)</td><td><span class="grk">εἰ</span> + <strong>thức chỉ định</strong> (indicative)</td><td>"nếu X (thực sự thế) thì Y"</td><td>hiện tại khái quát hoặc quá khứ</td></tr>
+      <tr><td><strong>2. Điều kiện chờ đón</strong></td><td><span class="grk">ἐάν</span> + <strong>subjunctive</strong></td><td>"nếu cứ X thì sẽ Y"</td><td>tương lai hoặc hiện tại khái quát</td></tr>
+      <tr><td><strong>3. Điều kiện tiềm năng</strong> (<em>potential condition</em>)</td><td><span class="grk">εἰ</span> + <strong>optative</strong> + <span class="grk">ἄν</span></td><td>"nếu mà X thì cũng sẽ Y (biết mấy)"</td><td>giả định, không hẹn</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Ví dụ ba loại (Bài 21)</caption>
+      <thead><tr><th>Loại</th><th>Câu Hy Lạp</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td>1. thực</td><td class="grk">εἰ ταῦτα λέγεις, ἀληθῆ λέγεις.</td><td>Nếu anh nói vậy thì anh đang nói thật.</td></tr>
+      <tr><td>1. thực (quá khứ)</td><td class="grk">εἰ ἦλθεν, ἀκήκοας.</td><td>Nếu hắn đã đến thì anh đã nghe thấy.</td></tr>
+      <tr><td>2. chờ đón (aorist)</td><td class="grk">ἐὰν λάβῃς, χαρήσῃ</td><td>nếu (một khi) anh nhận được, anh sẽ mừng</td></tr>
+      <tr><td>2. chờ đón (hiện tại)</td><td class="grk">ἐὰν λέγῃ, ἀκούω</td><td>nếu cứ nói (hoài), tôi nghe</td></tr>
+      <tr><td>2. phủ định</td><td class="grk">ἐὰν μὴ ἔλθῃς, λυπησόμεθα</td><td>nếu anh không đến, chúng tôi sẽ buồn</td></tr>
+      <tr><td>3. tiềm năng</td><td class="grk">εἰ λέγοις ταῦτα, ὀρθῶς ἂν λέγοις.</td><td>Nếu (mà) anh nói vậy thì anh nói đúng (đấy).</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Vì sao không bao giờ có tương lai sau <span class="grk">εἰ</span>.</strong> Ý "nếu mai anh đến" không dịch bằng tương lai chỉ định: Hy Lạp đẩy cả ý chờ đón sang công thức loại 2 (<span class="grk">ἐὰν ἔλθῃς</span>). Soát câu vừa viết: động từ sau <span class="grk">εἰ / ἐάν</span> mang đuôi tương lai (<span class="grk">-σω, -σει</span>) thì gần như chắc chắn đã nhầm cửa. Ghi nhớ thêm: <span class="grk">ἐάν</span> = <span class="grk">εἰ</span> + <span class="grk">ἄν</span> dính lại; <span class="grk">κἂν</span> = <span class="grk">καὶ ἐάν</span> "ngay cả nếu"; phủ định của loại 2 là <span class="grk">μή</span> – nguyên tắc <span class="grk">μή</span> đi với mọi thức "non-indicative".</p>
+      </div>
+    </section>
+
+    <section id="temporal-causal">
+      <h2>6. Thời gian &amp; nguyên nhân</h2>
+      <p class="section-lead"><strong>Mệnh đề trạng ngữ chỉ thời gian</strong> (Bài 22) chọn thức theo nghĩa: "mỗi khi" (khái quát) dùng giả định với <span class="grk">ὅταν / ἐπειδάν</span>; mốc một lần trong quá khứ dùng chỉ định với <span class="grk">ὅτε / ἐπεί / ἐπειδή</span>. <strong>Mệnh đề nguyên nhân</strong> luôn dùng chỉ định hoặc phân từ – không bao giờ giả định.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Thời gian: công thức và ví dụ (Bài 22)</caption>
+      <thead><tr><th>Công thức</th><th>Nghĩa</th><th>Ví dụ (nguyên văn)</th></tr></thead>
+      <tbody>
+      <tr><td><span class="grk">ὅταν</span> + <strong>subjunctive hiện tại</strong></td><td>"mỗi khi / mỗi lần" – chân lý lặp lại ở hiện tại</td><td><span class="grk">ἀνὴρ δ᾽, ὅταν τοῖς ἔνδον ἄχθηται ξυνών</span> "còn người đàn ông, mỗi khi sống chung mà bực mình người trong nhà..." (Euripides, Medeia 244, bài 21)</td></tr>
+      <tr><td><span class="grk">ὅταν</span> + <strong>subjunctive aorist</strong></td><td>"mỗi khi" nhấn hành động hoàn tất, một lần</td><td><span class="grk">ὅταν ἔλθῃ, ἀκούομεν</span> "mỗi khi (hắn đã) đến, ta nghe", đối chiếu cùng nội dung với hiện tại: <span class="grk">ὅταν ἔρχηται, ἀκούομεν</span> "mỗi khi hắn đang đến, ta nghe"</td></tr>
+      <tr><td><span class="grk">ὅτε / ἐπεί / ἐπειδή</span> + <strong>chỉ định</strong></td><td>mốc một lần trong quá khứ, kể chuyện</td><td><span class="grk">ὅσα ἐπεὶ Κῦρος ἐτελεύτησεν ἐγένετο</span> "những gì đã xảy ra sau khi Kyros tạ thế" (Xenophon, Anabasis 3,1,1)</td></tr>
+      <tr><td><span class="grk">ἐπειδάν</span> (= <span class="grk">ἐπειδή</span> + <span class="grk">ἄν</span>) + <strong>subjunctive</strong></td><td>"mỗi khi / khi nào (rồi) sẽ..." – khái quát hoặc tương lai</td><td><span class="grk">ἐπειδὰν τάχιστα ἡ στρατεία λήξῃ, εὐθὺς ἀποπέμψει αὐτόν</span> "chừng nào cuộc hành quân khép lại, hắn sẽ lập tức gửi anh về" (Anabasis 3,1,9)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Nguyên nhân: bốn cửa vào (Bài 22)</caption>
+      <thead><tr><th>Cửa</th><th>Màu sắc</th><th>Ví dụ</th></tr></thead>
+      <tbody>
+      <tr><td><span class="grk">ὅτι</span> + thức chỉ định</td><td>lý do đặt ra như sự việc</td><td><span class="grk">πολεμικὸς δὲ αὖ ταύτῃ ἐδόκει εἶναι ὅτι φιλοκίνδυνός τε ἦν</span> "ông ta được coi là tay sỏi trận vì chuộng chỗ nguy hiểm" (Anabasis 2,6,7)</td></tr>
+      <tr><td><span class="grk">διότι</span> (= <span class="grk">διὰ</span> + <span class="grk">ὅτι</span>)</td><td>như <span class="grk">ὅτι</span>, đậm hơn một bậc về nghĩa nhưng không về ngữ pháp</td><td><span class="grk">διότι χρὴ καθεύδειν</span> "là bởi cần ngủ"</td></tr>
+      <tr><td><span class="grk">ἐπεί</span> + thức chỉ định</td><td>"vì thấy rằng / một khi đã..." – lý do mang màu thời gian</td><td><span class="grk">ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ᾽, ἔφη, χρὴ ποιεῖν</span> "nhưng vì thấy rằng anh hỏi thế, thì phải làm thế này" (Anabasis 3,1,7)</td></tr>
+      <tr><td><span class="grk">ὡς</span> + phân từ</td><td>"vì là..." – lý do bọc trong phân từ (Bài 19)</td><td><span class="grk">ἐκ τούτου καὶ ἐθανατώθη ὑπὸ τῶν ἐν Σπάρτῃ τελῶν ὡς ἀπειθῶν</span> "từ đó y bị xử chết vì là kẻ không chịu phục tùng" (Anabasis 2,6,4)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Quy tắc chọn thức.</strong> Việc lặp lại hoặc hướng về tương lai ("mỗi khi", "khi nào") thì giả định với <span class="grk">ὅταν / ἐπειδάν</span>; việc đã xảy ra đúng một lần thì chỉ định với <span class="grk">ὅτε / ἐπεί / ἐπειδή</span>. Cặp <span class="grk">ὅταν</span> – <span class="grk">ἐπειδάν</span> và cặp <span class="grk">ὅτε</span> – <span class="grk">ἐπεί</span> chỉ khác nhau ở việc có <span class="grk">ἄν</span> hay không: có <span class="grk">ἄν</span> thì khái quát/tương lai (giả định), không <span class="grk">ἄν</span> thì kể chuyện (chỉ định).</p>
+      </div>
+    </section>
+
+    <section id="result">
+      <h2>7. Hệ quả</h2>
+      <p class="section-lead"><strong>Mệnh đề hệ quả</strong> (Bài 26) mở bằng <span class="grk">ὥστε</span>, tách rạch ròi với mục đích: việc kia <em>đã</em> xảy ra (hoặc chỉ có thể xảy ra), không phải ý định hướng tới. Hai khuôn: <strong>kết quả thực</strong> (thức chỉ định, phủ định <span class="grk">οὐ</span>) và <strong>kết quả khái quát / tiềm năng</strong> (<span class="grk">ἄν</span> + optative, phủ định <span class="grk">μή</span>).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Mục đích vs kết quả (Bài 26)</caption>
+      <thead><tr><th></th><th>Mục đích (purpose, Bài 16)</th><th>Kết quả (result, Bài 26)</th></tr></thead>
+      <tbody>
+      <tr><th>Hỏi về việc kia</th><td>Chưa xảy ra, chỉ là <em>ý định</em> hướng tới</td><td>Đã xảy ra, hoặc thường xảy ra, như <em>sự kiện có thật</em></td></tr>
+      <tr><th>Dẫn từ + thức</th><td class="grk">ἵνα / ὡς</td><td class="grk">ὥστε</td></tr>
+      <tr><th>Tiếng Việt</th><td>"để cho, hầu cho"</td><td>"đến nỗi, tới mức"</td></tr>
+      <tr><th>Tiếng Đức</th><td><em>damit, um ... zu</em></td><td><em>so dass</em></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Kết quả thực: <span class="grk">ὥστε</span> + thức chỉ định (Bài 26)</caption>
+      <thead><tr><th>Câu Hy Lạp</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">οὕτως δεινὸς ἦν ὁ λέων ὥστε οὐδεὶς προσιέναι ἐτόλμα.</td><td>Sư tử ghê gớm đến nỗi không ai dám lại gần.</td></tr>
+      <tr><td class="grk">τοσοῦτοι ἦσαν οἱ ὀβελίσκοι ὥστε ὁ ταῦρος ἐφοβήθη.</td><td>Xiên nướng nhiều đến nỗi con bò sợ mất.</td></tr>
+      <tr><td class="grk">οὕτως ἐφοβήθη ὥστε οὐδὲν εἶπεν.</td><td>Nó sợ đến nỗi không nói một lời.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Kết quả khái quát: <span class="grk">ὥστε</span> + <span class="grk">ἄν</span> + optative (Bài 26)</caption>
+      <thead><tr><th>Câu Hy Lạp</th><th>Dịch tiếng Việt</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">οὕτω λανθάνει ὁ δόλος ὥστε μή τις αὐτὸν ἴδοι.</td><td>Mưu gian kín đến nỗi không ai có thể nhìn ra nó.</td></tr>
+      <tr><td class="grk">τοσοῦτος ἦν ὁ δόλος ὥστε ἂν καὶ τὸν φρόνιμον ἐξαπατοίη.</td><td>Mưu gian to đến nỗi có thể lừa cả kẻ sáng suốt.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Ba điều quan sát.</strong> (1) Chủ từ của vế <span class="grk">ὥστε</span> không cần trùng chủ từ mệnh đề chính: sư tử sợ, con bò bỏ đi. (2) Phủ định của kết quả thực là <span class="grk">οὐ</span>, của kết quả khái quát là <span class="grk">μή</span> – cùng nguyên tắc "chỉ định dùng οὐ, vùng ý chí dùng μή". (3) Thì của vế <span class="grk">ὥστε</span> tự do theo sự kiện, không bị kéo theo động từ dẫn như trong tường thuật gián tiếp: kết quả là "thế giới riêng" của nó.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>8. Tự kiểm tra</h2>
+      <details>
+        <summary>Một <span class="grk">ὅπως</span>, ba vai – phân biệt bằng gì?</summary>
+        <p>Bằng <strong>động từ dẫn</strong>, không phải bản thân <span class="grk">ὅπως</span>. Sau động từ hành động thường: mục đích, <span class="grk">ὅπως</span> + giả định (chuỗi chính) hoặc cầu mong (chuỗi phụ). Sau <span class="grk">σπουδάζω, φυλάττομαι</span> v.v.: nỗ lực, <span class="grk">ὅπως</span> + tương lai chỉ định (chuỗi chính) hoặc cầu mong (chuỗi phụ). Sau động từ ra lệnh: mệnh lệnh gián tiếp, <span class="grk">ὅπως</span> + giả định/cầu mong.</p>
+      </details>
+      <details>
+        <summary>Vì sao trong <span class="grk">φοβοῦμαι μὴ οὐκ ἔλθῃ</span> hai phủ định không triệt tiêu nhau?</summary>
+        <p><span class="grk">μή</span> là phủ định "của ý chí" (điều chưa xảy ra, phụ thuộc ý muốn), còn <span class="grk">οὐ</span> phủ định nội dung sự việc. Câu vẫn nghĩa "tôi e rằng nó sẽ <em>không</em> đến". Hai phủ định chỉ đọc rời nhau trong công thức nhấn <span class="grk">οὐκ ἔσθʼ ὅπως οὐ</span> + tương lai chỉ định.</p>
+      </details>
+      <details>
+        <summary><span class="grk">λύσῃ</span> hay <span class="grk">λύσει</span>? Cặp <span class="grk">λύῃς / λύεις</span> khác nhau ở đâu?</summary>
+        <p><span class="grk">λύσῃ</span> (có iota hạ ký) là aorist giả định, dùng sau <span class="grk">ἐάν, ἵνα, ὅταν</span>; <span class="grk">λύσει</span> là tương lai chỉ định. Ở hiện tại, <span class="grk">λύῃς / λύῃ</span> (giả định) khác <span class="grk">λύεις / λύει</span> (chỉ định) ở nguyên âm dài + iota hạ ký: <span class="grk">ῃ</span> với <span class="grk">ω</span> dài ở ngôi số nhiều.</p>
+      </details>
+      <details>
+        <summary>Khi nào mục đích chia giả định, khi nào chia cầu mong?</summary>
+        <p>Theo nhịp thì của động từ dẫn. Chuỗi chính (hiện tại, hoàn thành, tương lai; mệnh lệnh, giả định): <span class="grk">πέμπω τὸν παῖδα, ἵνα τὸν οἶνον ἀγάγῃ</span>. Chuỗi phụ (imperfect, aorist, quá khứ hoàn thành): <span class="grk">ἵνα οἵ τε γεωργοὶ ἔχοιεν βοῦς</span>. Cùng một phép thử áp dụng cho mệnh đề sợ và mệnh lệnh gián tiếp: <span class="grk">φοβοῦμαι μὴ ἔλθῃ</span> vs <span class="grk">ἐφοβούμην μὴ ἔλθοι</span>.</p>
+      </details>
+      <details>
+        <summary><span class="grk">ὥστε</span> + chỉ định hay <span class="grk">ὥστε</span> + <span class="grk">ἄν</span> + cầu mong?</summary>
+        <p>Hỏi: việc kia đã thật sự xảy ra, hay chỉ có thể xảy ra? Đã xảy ra (dữ kiện): thức chỉ định, phủ định <span class="grk">οὐ</span> – <span class="grk">οὕτως ἐφοβήθη ὥστε οὐδὲν εἶπεν</span>. Có thể xảy ra, đúng với bất cứ ai: <span class="grk">ἄν</span> + optative, phủ định <span class="grk">μή</span> – <span class="grk">οὕτω λανθάνει ὁ δόλος ὥστε μή τις αὐτὸν ἴδοι</span>. Đừng đoán bằng nghĩa của mệnh đề chính: đáp án nằm ở <em>thức</em> của vế <span class="grk">ὥστε</span>.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>9. Nguồn đối chiếu</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink và de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, các chương cú pháp: purpose clauses, fear clauses, indirect commands, conditional sentences, temporal &amp; causal clauses, result clauses, indirect speech.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, ấn bản 2, các phần <em>Konsekutivsätze</em>, <em>Finalsätze</em>, <em>Objekt- und Relativsätze</em>, <em>Indirekte Rede</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, các mục <em>Purpose Clauses</em>, <em>Fear Clauses</em>, <em>Conditional Sentences</em>, <em>Temporal and Causal Clauses</em>, <em>Result Clauses</em>.</li>
+        <li>Bảng thuật ngữ của portal: <a href="../terminology.html">"mệnh đề trạng ngữ chỉ mục đích / sự sợ hãi / nỗ lực", "sự hòa phối thì–thức", "cầu mong lệch"</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Mệnh đề &amp; liên từ – Ngữ pháp tóm lược – Graecum VN – Biên soạn bởi Trần Quốc Tân – Nội dung CC BY-SA 4.0. Khi trích dẫn hoặc tái sử dụng, ghi công: <em>"Graecum VN - Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="../grammar.html">← Ngữ pháp tóm lược</a> · <a href="../index.html">← Về portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>
