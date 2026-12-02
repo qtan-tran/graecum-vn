@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>So sánh của tính từ &amp; trạng từ – Ngữ pháp tóm lược – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>So sánh của tính từ &amp; trạng từ – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Hơn, nhất và quá</strong>: ba bậc so sánh của tính từ và trạng từ, hai bộ khuôn đuôi (Typ I dài, Typ II ngắn), bảng bất quy tắc "học mặt", và hai cách nêu đối tượng so sánh (<span class="grk">ἤ</span> + cùng cách, sở hữu cách so sánh). Cấp so sánh nhất còn có lối đọc elative "hết sức, rất" – chìa khóa của nhiều câu Platon.</p>
+        <p>Đối chiếu bài giảng: <a href="../lessons/07-third-declension-imperatives/index.html">Bài 7 (chia thứ ba, thân từ trần)</a> · <a href="../lessons/09-adjectives-two-three-endings-adverbs/index.html">Bài 9 (tính từ 3/2 đuôi, trạng từ -ως)</a> · <a href="../lessons/09b-comparison-adjectives-adverbs/index.html">Bài 09b (so sánh: toàn bộ lý thuyết và bài đọc Platon, Apologie 21a)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Mục lục">
+      <h2>Mục lục</h2>
+      <ul>
+        <li><a href="#grades">1. Ba bậc so sánh</a></li>
+        <li><a href="#typ1">2. Typ I: -τερος / -τατος</a></li>
+        <li><a href="#typ2">3. Typ II: -ίων / -ιστος &amp; bất quy tắc</a></li>
+        <li><a href="#adverbs">4. So sánh của trạng từ</a></li>
+        <li><a href="#objects">5. So sánh hơn với đối tượng</a></li>
+        <li><a href="#superlative">6. Cấp so sánh nhất &amp; elative</a></li>
+        <li><a href="#quiz">7. Tự kiểm tra</a></li>
+        <li><a href="#sources">8. Nguồn đối chiếu</a></li>
+      </ul>
+    </nav>
+
+    <section id="grades">
+      <h2>1. Ba bậc so sánh</h2>
+      <p class="section-lead"><strong>Tiếng Hy Lạp chia so sánh thành ba bậc</strong> (Bài 09b): bậc gốc (positive), cấp so sánh hơn (comparative) và cấp so sánh nhất (superlative). Mẫu xuyên suốt trang này là <span class="grk">σοφός</span> "khôn".</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Ba bậc, mẫu <span class="grk">σοφός</span> (Bài 09b)</caption>
+      <thead><tr><th>Bậc</th><th>Tiếng Việt</th><th>English</th><th>Hy Lạp (mẫu <span class="grk">σοφός</span>)</th><th>Ví dụ dịch</th></tr></thead>
+      <tbody>
+      <tr><td><strong>positive</strong> (bậc gốc)</td><td>khôn</td><td class="em">wise</td><td class="grk">σοφός, σοφή, σοφόν</td><td>"khôn" – nói về phẩm chất, chưa so với ai</td></tr>
+      <tr><td><strong>cấp so sánh hơn</strong> (comparative)</td><td>khôn hơn</td><td class="em">wiser</td><td class="grk">σοφώτερος, -τέρα, -τερον</td><td>"khôn hơn (ai/cái gì)" – hoặc elative "khá khôn"</td></tr>
+      <tr><td><strong>cấp so sánh nhất</strong> (superlative)</td><td>khôn nhất</td><td class="em">wisest</td><td class="grk">σοφώτατος, -τάτη, -τατον</td><td>"khôn nhất (trong nhóm)" – hoặc elative "rất khôn"</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Cách nói vòng.</strong> Với tính từ không muốn gắn đuôi (hoặc muốn nhấn "hơn về vai trò"), dùng trạng từ <span class="grk">μᾶλλον</span> + positive: <span class="grk">μᾶλλον φίλος</span> "hơn là một người bạn"; tương tự <span class="grk">μάλιστα</span> + positive: <span class="grk">μάλιστα φίλος</span> "bạn nhất, một người bạn chân chính nhất". Mẹo vần: <span class="grk">μᾶλλον</span> ngắn – "hơn một tí"; <span class="grk">μάλιστα</span> dài – "hơn cả, nhất là".</p>
+      </div>
+    </section>
+
+    <section id="typ1">
+      <h2>2. Typ I: -τερος / -τατος</h2>
+      <p class="section-lead"><strong>Bộ khuôn phổ biến nhất</strong>: thân từ + <span class="grk">-τερος</span> (hơn) / <span class="grk">-τατος</span> (nhất), chia theo biến cách I &amp; II như tính từ ba đuôi. Trọng âm luôn đứng trên nguyên âm nối.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Quy tắc Typ I (Bài 09b)</caption>
+      <thead><tr><th>Quy tắc</th><th>Positive</th><th>Cấp so sánh hơn</th><th>Cấp so sánh nhất</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Quy tắc nền</strong>: thân từ đực + đuôi; <strong>trọng âm luôn đứng trên nguyên âm nối</strong> (<span class="grk">-ο-/-ω-</span>, với thân chia thứ ba là <span class="grk">-ε-</span>)</td><td class="grk">δίκαιος, -α, -ον</td><td class="grk">δικαιότερος, -τέρα, -τερον</td><td class="grk">δικαιότατος, -τάτη, -τατον</td></tr>
+      <tr><td><strong>Quy tắc phụ 1</strong>: âm tiết áp chót của positive <strong>ngắn</strong> thì <span class="grk">-ο-</span> kéo dài thành <span class="grk">-ω-</span></td><td class="grk">σοφός, -ή, -όν</td><td class="grk">σοφώτερος, -τέρα, -τερον</td><td class="grk">σοφώτατος, -τάτη, -τατον</td></tr>
+      <tr><td><strong>Quy tắc phụ 2</strong>: tính từ <strong>2 đuôi</strong> (Bài 9) khi so sánh thành <strong>3 đuôi</strong></td><td class="grk">ἄδικος, ἄδικον</td><td class="grk">ἀδικώτερος, -τέρα, -τερον</td><td class="grk">ἀδικώτατος, -τάτη, -τατον</td></tr>
+      <tr><td>Nhóm chia thứ ba: đuôi gắn vào <strong>thân từ trần</strong> (sở hữu cách, Bài 7), đúng nghề "gọt" của Bài 9</td><td class="grk">ἀληθής, ἀληθές</td><td class="grk">ἀληθέστερος, -τέρα, -τερον</td><td class="grk">ἀληθέστατος, -τάτη, -τατον</td></tr>
+      <tr><td><strong>Zusatzregel</strong> (quy tắc thêm cho <strong>thân từ ν</strong>): tính từ hai dạng giống <span class="grk">-ων/-ον</span> khi so sánh Typ I chèn <span class="grk">-έσ-</span> giữa thân từ trần và đuôi</td><td class="grk">εὐδαίμων, εὐδαίμον</td><td class="grk">εὐδαιμονέστερος, -τέρα, -τερον</td><td class="grk">εὐδαιμονέστατος, -τάτη, -τατον</td></tr>
+      <tr><td>Ngoại lệ hiếm: <span class="grk">φίλος</span> mất phụ âm cuối thân từ trước đuôi</td><td class="grk">φίλος, -η, -ον</td><td class="grk">φίλτερος, -τέρα, -τερον</td><td class="grk">φίλτατος, -τάτη, -τατον</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Biến cách của cấp so sánh hơn, mẫu <span class="grk">σοφώτερος</span> (Bài 09b)</caption>
+      <thead><tr><th></th><th>Số ít</th><th>Số nhiều</th><th colspan="2">Dịch nhãn</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Chủ cách</strong></td><td class="grk">σοφώτερος, σοφωτέρα, σοφώτερον</td><td class="grk">σοφώτεροι, σοφώτεραι, σοφώτερα</td><td><em>wiser</em></td><td>khôn hơn</td></tr>
+      <tr><td><strong>Sở hữu cách</strong></td><td class="grk">σοφωτέρου, σοφωτέρας, σοφωτέρου</td><td class="grk">σοφωτέρων</td><td><em>of a wiser ...</em></td><td>của kẻ khôn hơn</td></tr>
+      <tr><td><strong>Tặng cách</strong></td><td class="grk">σοφωτέρῳ, σοφωτέρᾳ, σοφωτέρῳ</td><td class="grk">σοφωτέροις, σοφώτεραις, σοφωτέροις</td><td><em>to/for a wiser ...</em></td><td>cho kẻ khôn hơn</td></tr>
+      <tr><td><strong>Đối cách</strong></td><td class="grk">σοφώτερον, σοφωτέραν, σοφώτερον</td><td class="grk">σοφωτέρους, σοφωτέρας, σοφώτερα</td><td><em>a wiser ...</em></td><td>(thấy) kẻ khôn hơn</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="typ2">
+      <h2>3. Typ II: -ίων / -ιστος &amp; bất quy tắc</h2>
+      <p class="section-lead">Nhiều tính từ quen thuộc không dùng khuôn dài Typ I mà dùng cặp đuôi ngắn: cấp so sánh hơn <span class="grk">-ίων</span> và cấp so sánh nhất <span class="grk">-ιστος</span>. Điểm khác Typ I: thân từ thường bị <strong>gọt</strong> (so sánh positive), cấp hơn chia như danh từ chia thứ ba (<span class="grk">ἡδίων, gen. ἡδίονος</span>), còn cấp nhất trở về khuôn ba đuôi quen thuộc (<span class="grk">ἥδιστος, -η, -ον</span>).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bảng bất quy tắc "học mặt" (Bài 09b)</caption>
+      <thead><tr><th>Positive</th><th>Cấp so sánh hơn</th><th>Cấp so sánh nhất</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ἡδύς, ἡδεῖα, ἡδύ</td><td class="grk">ἡδίων, -ον (gen. ἡδίονος)</td><td class="grk">ἥδιστος, -η, -ον</td><td>ngọt, dễ chịu rồi dễ chịu hơn rồi dễ chịu nhất</td></tr>
+      <tr><td class="grk">ταχύς, ταχεῖα, ταχύ</td><td class="grk">θάσσων, -ον</td><td class="grk">τάχιστος, -η, -ον</td><td>nhanh rồi nhanh hơn rồi nhanh nhất</td></tr>
+      <tr><td class="grk">ἀγαθός, -ή, -όν</td><td class="grk">ἀμείνων, -ον</td><td class="grk">ἄριστος, -η, -ον</td><td>tốt, giỏi rồi tốt hơn rồi tốt nhất</td></tr>
+      <tr><td class="grk">κακός, -ή, -όν</td><td class="grk">χείρων, -ον</td><td class="grk">χείριστος, -η, -ον</td><td>xấu, tệ rồi tệ hơn rồi tệ nhất</td></tr>
+      <tr><td class="grk">μέγας, μεγάλη, μέγα</td><td class="grk">μείζων, -ον</td><td class="grk">μέγιστος, -η, -ον</td><td>lớn rồi lớn hơn rồi lớn nhất</td></tr>
+      <tr><td class="grk">πολύς, πολλή, πολύ</td><td class="grk">πλείων, -ον</td><td class="grk">πλείστος, -η, -ον</td><td>nhiều rồi nhiều hơn rồi nhiều nhất</td></tr>
+      <tr><td class="grk">ὀλίγος, -η, -ον</td><td class="grk">ἐλάττων, -ον</td><td class="grk">ἐλάχιστος, -η, -ον</td><td>ít rồi ít hơn rồi ít nhất</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Bốn dạng nữa cần học mặt: <span class="grk">ἀμείνων</span> có dạng phụ <span class="grk">ἀρείων</span>; <span class="grk">χεῖρον</span> (số ít trung) dành cho "tệ hơn" về phẩm chất, dạng chính tắc <span class="grk">κακίων, κάκιστος</span> cũng có nhưng ít gặp; <span class="grk">βελτίων, βέλτιον</span> "tốt hơn" và <span class="grk">κρείττων, κρεῖττον</span> "mạnh hơn, hơn hẳn" là cặp Typ II <strong>không có positive thường trực</strong>, cấp nhất là <span class="grk">βέλτιστος</span> và <span class="grk">κράτιστος</span>.</p>
+      <div class="tipp">
+        <p><strong>Đừng cố suy ra, hãy đọc to.</strong> Chuỗi <span class="grk">ἀγαθός</span> rồi <span class="grk">ἀμείνων</span> rồi <span class="grk">ἄριστος</span>; <span class="grk">κακός</span> rồi <span class="grk">χείρων</span> rồi <span class="grk">χείριστος</span>; <span class="grk">μέγας</span> rồi <span class="grk">μείζων</span> rồi <span class="grk">μέγιστος</span>; <span class="grk">πολύς</span> rồi <span class="grk">πλείων</span> rồi <span class="grk">πλείστος</span>; <span class="grk">ὀλίγος</span> rồi <span class="grk">ἐλάττων</span> rồi <span class="grk">ἐλάχιστος</span>; <span class="grk">ταχύς</span> rồi <span class="grk">θάσσων</span> rồi <span class="grk">τάχιστος</span>; <span class="grk">ἡδύς</span> rồi <span class="grk">ἡδίων</span> rồi <span class="grk">ἥδιστος</span>. Sáu cặp đầu thuộc "tầng cao" của văn nghị luận.</p>
+      </div>
+      <div class="tipp">
+        <p><strong>Dám nhìn hai tầng "-ων/-ον".</strong> Chủ cách <span class="grk">-ων, -ον</span> xuất hiện ở cả hai tầng: (1) positive tính từ 2 đuôi chia thứ ba (<span class="grk">εὐδαίμων, εὐδαίμον</span> – Bài 9); (2) cấp so sánh hơn Typ II (<span class="grk">ἡδίων, ἡδίον</span>). Phân biệt bằng ba dấu: cấp hơn Typ II thường gọt thân từ so với positive (<span class="grk">ἡδ-</span> chứ không phải <span class="grk">ἡδύ-ων</span>); quanh nó thường có <span class="grk">ἤ</span> hoặc một sở hữu cách so sánh; và nghĩa câu hướng về "hơn".</p>
+      </div>
+    </section>
+
+    <section id="adverbs">
+      <h2>4. So sánh của trạng từ</h2>
+      <p class="section-lead"><strong>Trạng từ mượn hình thức trung tính của tính từ</strong> (Bài 09b): positive lấy thân trung tính + <span class="grk">-ως</span> (Bài 9); cấp hơn lấy trung tính <strong>số ít</strong> của tính từ cấp hơn; cấp nhất lấy trung tính <strong>số nhiều</strong> của tính từ cấp nhất.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Ba bậc của trạng từ (Bài 09b)</caption>
+      <thead><tr><th>Bậc của trạng từ</th><th>Khâu lấy</th><th>Mẫu <span class="grk">σοφός</span></th><th>Mẫu <span class="grk">ταχύς</span> (bất quy tắc)</th><th>Dịch nghĩa</th></tr></thead>
+      <tbody>
+      <tr><td><strong>positive</strong></td><td>thân từ trung tính + <span class="grk">-ως</span> (Bài 9)</td><td class="grk">σοφῶς</td><td class="grk">ταχέως</td><td>một cách khôn ngoan / nhanh</td></tr>
+      <tr><td><strong>cấp so sánh hơn</strong></td><td>trung tính <strong>số ít</strong> của tính từ cấp so sánh hơn</td><td class="grk">σοφώτερον</td><td class="grk">θᾶττον</td><td>khôn ngoan hơn / nhanh hơn</td></tr>
+      <tr><td><strong>cấp so sánh nhất</strong></td><td>trung tính <strong>số nhiều</strong> của tính từ cấp so sánh nhất</td><td class="grk">σοφότατα</td><td class="grk">τάχιστα</td><td>khôn ngoan nhất / nhanh nhất, mau chóng</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Trạng từ hay danh hóa?</strong> Cùng hình thức <span class="grk">-τερον/-τατα</span>: làm trạng từ khi bổ nghĩa cho động từ (<span class="grk">σφοδρότερον τὸ καῦμα ἐπέτεινεν</span> "nắng càng gay gắt thêm lên"), làm danh hóa khi có mạo từ <span class="grk">τό</span> (<span class="grk">τὸ σφοδρότερον</span> "cái gay gắt hơn"). Trong thư từ, <span class="grk">τάχιστα</span> = "mau lên!" – elative của trạng từ, nghĩa "nhanh nhất có thể".</p>
+      </div>
+    </section>
+
+    <section id="objects">
+      <h2>5. So sánh hơn với đối tượng</h2>
+      <p class="section-lead"><strong>Hai cửa để nêu "hơn ai"</strong> (Bài 09b): <span class="grk">ἤ</span> + danh/đại từ <strong>cùng cách</strong> với tính từ so sánh, hoặc <strong>sở hữu cách so sánh</strong> (genitivus comparationis) đặt ngay sau tính từ.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Cửa 1: <span class="grk">ἤ</span> + cùng cách (Bài 09b)</caption>
+      <thead><tr><th>Câu Hy Lạp</th><th>Phân tích của hai bên</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ὁ διδάσκαλος σοφώτερος ἤ σὺ ἐστιν.</td><td><span class="grk">σοφώτερος</span> (nom.) kèm <span class="grk">σὺ</span> (nom.)</td><td>"Thầy giáo khôn hơn <em>bạn</em>."</td></tr>
+      <tr><td class="grk">τοῦτον μᾶλλον ἢ ἐκεῖνον ἀγαπῶ.</td><td><span class="grk">τοῦτον</span> (acc.) kèm <span class="grk">ἐκεῖνον</span> (acc.)</td><td>"Tôi quý người này hơn là người kia."</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Cửa 2: sở hữu cách so sánh (Bài 09b)</caption>
+      <thead><tr><th>Câu Hy Lạp</th><th>Đối chiếu</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ὁ διδάσκαλος σοφώτερος σοῦ ἐστιν.</td><td>σου = sở hữu cách của <span class="grk">σύ</span></td><td>"Thầy giáo khôn hơn <em>bạn</em>." – cùng câu, khác cửa</td></tr>
+      <tr><td class="grk">σοφώτερος τῶν ἄλλων</td><td><span class="grk">τῶν ἄλλων</span> sở hữu cách số nhiều</td><td>"khôn hơn (tất cả) những kẻ khác"</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Một chữ <span class="grk">ἤ</span>, hai nghề.</strong> Sau cấp so sánh hơn, <span class="grk">ἤ</span> nghĩa "hơn"; giữa hai lựa chọn, <span class="grk">ἤ</span> nghĩa "hoặc". Khác hẳn <span class="grk">ἦ</span> "thật vậy" (một dấu hơi). Tự kiểm tra: sau <span class="grk">ἤ</span> "hơn" là danh/đại từ <em>cùng cách</em> với tính từ so sánh.</p>
+      </div>
+    </section>
+
+    <section id="superlative">
+      <h2>6. Cấp so sánh nhất &amp; elative</h2>
+      <p class="section-lead">Cấp so sánh nhất đi kèm <strong>sở hữu cách bộ phận</strong> (partitive genitive) để nêu nhóm "trong số ai"; khi không có nhóm nào quanh câu, nó được đọc theo lối <strong>elative</strong> "hết sức, rất" (Bài 09b).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Sở hữu cách bộ phận sau cấp nhất (Bài 09b)</caption>
+      <thead><tr><th>Khuôn</th><th>Câu Hy Lạp</th><th>Giải phẫu</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td><strong>sở hữu cách bộ phận</strong> (partitive genitive)</td><td class="grk">ὁ διδάσκαλος σοφώτατος πάντων ἐστίν.</td><td><span class="grk">πάντων</span> = sở hữu cách của <span class="grk">πᾶς</span> "tất cả"</td><td>"Thầy giáo là người khôn nhất <em>trong tất cả</em>."</td></tr>
+      <tr><td></td><td class="grk">σοφώτατος τῶν πολιτῶν</td><td><span class="grk">τῶν πολιτῶν</span> sở hữu cách số nhiều</td><td>"khôn nhất <em>trong số các công dân</em>"</td></tr>
+      <tr><td><strong>danh từ cùng cách</strong> (thuộc ngữ nối tiếp)</td><td class="grk">ὁ διδάσκαλος σοφώτατος ἄνθρωπός ἐστιν.</td><td><span class="grk">ἄνθρωπός</span> bổ nghĩa cho <span class="grk">σοφώτατος</span> cùng chủ cách</td><td>"Thầy giáo là <em>con người</em> khôn nhất."</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Hai lối đọc của cấp nhất (Bài 09b)</caption>
+      <thead><tr><th>Lối đọc</th><th>Điều kiện</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td><strong>cấp so sánh nhất</strong> đúng nghĩa</td><td>nguồn cảnh đã rõ nhóm ("trong các thầy", "trong thành phố"...), chỉ việc nhóm không nhắc lại</td><td>"(là người) khôn nhất"</td></tr>
+      <tr><td><strong>elative</strong> (bậc tuyệt đối)</td><td>không có nhóm nào ẩn giấu; ý muốn nói mức độ vượt mức thường</td><td>"hết sức khôn", "khôn rất"</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Cùng một sở hữu cách, hai việc khác nhau.</strong> Sau bậc <em>hơn</em>, sở hữu cách là "so sánh" (<span class="grk">σοφώτερος τῶν ἄλλων</span> "khôn hơn những kẻ khác"); sau bậc <em>nhất</em>, nó là "bộ phận" (<span class="grk">σοφώτατος τῶν ἄλλων</span> "khôn nhất trong những kẻ khác"). Nhìn tính từ phía trước để quyết định, đừng nhìn sở hữu cách.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>7. Tự kiểm tra</h2>
+      <details>
+        <summary><span class="grk">-ότερος</span> hay <span class="grk">-ώτερος</span>? Vì sao <span class="grk">δίκαιος</span> thành <span class="grk">δικαιότερος</span> mà <span class="grk">σοφός</span> thành <span class="grk">σοφώτερος</span>?</summary>
+        <p>Đếm thời lượng âm tiết áp chót của positive: dài thì nguyên âm nối giữ <span class="grk">-ο-</span> (<span class="grk">δικαιότερος</span>); ngắn thì kéo thành <span class="grk">-ω-</span> (<span class="grk">σοφώτερος</span>). Trọng âm luôn đứng trên nguyên âm nối – đây là tín hiệu nhận diện nhanh nhất của Typ I.</p>
+      </details>
+      <details>
+        <summary>Phân biệt <span class="grk">ἤ</span> "hơn", <span class="grk">ἤ</span> "hoặc" và <span class="grk">ἦ</span> "thật vậy".</summary>
+        <p>Sau cấp so sánh hơn, <span class="grk">ἤ</span> nối một danh/đại từ cùng cách ("hơn"); giữa hai lựa chọn là <span class="grk">ἤ</span> "hoặc" (ngữ cảnh hỏi-lựa); <span class="grk">ἦ</span> mang một dấu hơi và mở lời "như thế đấy/thật vậy".</p>
+      </details>
+      <details>
+        <summary><span class="grk">σοφώτερος τῶν ἄλλων</span> và <span class="grk">σοφώτατος τῶν ἄλλων</span> khác nhau thế nào?</summary>
+        <p>Cùng sở hữu cách <span class="grk">τῶν ἄλλων</span>, hai việc khác nhau: sau bậc hơn là sở hữu cách so sánh "khôn hơn những kẻ khác"; sau bậc nhất là sở hữu cách bộ phận "khôn nhất trong những kẻ khác". Tính từ phía trước quyết định.</p>
+      </details>
+      <details>
+        <summary>Khi nào dịch cấp nhất thành "rất, hết sức" (elative)?</summary>
+        <p>Khi không có nhóm nào ẩn giấu quanh câu và ý chỉ muốn nói mức độ vượt mức thường. Tự kiểm tra: thử thêm "trong nhóm nào" vào câu – thông suốt là so sánh thật; không gắn được nhóm nào thì dịch elative "khá, hết sức, rất".</p>
+      </details>
+      <details>
+        <summary>Viết ba bậc trạng từ của <span class="grk">ταχύς</span> và của <span class="grk">σοφός</span>.</summary>
+        <p><span class="grk">ταχέως</span> / <span class="grk">θᾶττον</span> / <span class="grk">τάχιστα</span> (bất quy tắc) và <span class="grk">σοφῶς</span> / <span class="grk">σοφώτερον</span> / <span class="grk">σοφότατα</span> (theo khuôn). Khâu lấy: positive từ thân trung tính + <span class="grk">-ως</span>; cấp hơn từ trung tính số ít của tính từ cấp hơn; cấp nhất từ trung tính số nhiều của tính từ cấp nhất.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>8. Nguồn đối chiếu</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink và de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, các mục <em>Adjectives</em>, <em>Comparison of Adjectives and Adverbs</em>.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, ấn bản 2, phần <em>Komparation der Adjektive und Adverbien</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, các mục <em>Comparison of Adjectives</em>, <em>Comparison of Adverbs</em>, <em>Genitive of Comparison</em>.</li>
+        <li>Bảng thuật ngữ của portal: <a href="../terminology.html">"cấp so sánh hơn / cấp so sánh nhất / elative", "sở hữu cách so sánh / sở hữu cách bộ phận"</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>So sánh của tính từ &amp; trạng từ – Ngữ pháp tóm lược – Graecum VN – Biên soạn bởi Trần Quốc Tân – Nội dung CC BY-SA 4.0. Khi trích dẫn hoặc tái sử dụng, ghi công: <em>"Graecum VN - Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="../grammar.html">← Ngữ pháp tóm lược</a> · <a href="../index.html">← Về portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>
