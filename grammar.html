@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ngữ pháp tóm lược – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+
+    .intro-box p { margin: 0.35rem 0; }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 1rem 1.25rem;
+      transition: border-color 0.15s ease;
+    }
+
+    .card:hover { border-color: var(--accent); }
+    .card h3 { margin: 0 0 0.35rem; font-size: 1.02rem; color: var(--accent); }
+    .card p { margin: 0 0 0.45rem; color: var(--muted); font-size: 0.9rem; }
+
+    section { margin-bottom: 3rem; }
+
+    h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag { display: inline-block; border-radius: 999px; font-size: 0.75em; padding: 2px 10px; white-space: nowrap; }
+    .pub   { background: #e7f3ea; color: #1e6b3a; border: 1px solid #bce0c8; }
+    .todo  { background: #fbf3e0; color: #92600e; border: 1px solid #e8d9b0; }
+
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Ngữ pháp tóm lược – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Bảng chia chuẩn để tự học, tự ôn.</strong> Mỗi trang gom các paradigms (dạng biến đổi chuẩn) của một vùng ngữ pháp, trình bày theo dạng bảng theo tiếng Attic cổ điển, kèm mẹo nhận diện và phần tự kiểm tra.</p>
+        <p>Mỗi trang đều ghi rõ bài giảng tương ứng trên portal, để đọc lý thuyết đầy đủ rồi quay lại đây để luyện che-tài-liệu (cheat-proof drilling).</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Các trang tóm lược</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><a href="grammar/declension-iii.html">Biến cách III – danh từ &amp; tính từ</a> <span class="tag pub">đã xuất bản</span></h3>
+          <p>Nhận diện thân từ qua Gen. Sg.; các mẫu âm tắc, thân từ ρ/ν, thân từ ι/ευ/σ; tính từ hai dạng chủ cách; tự kiểm tra.</p>
+        </div>
+        <div class="card">
+          <h3>Biến cách I &amp; II – danh từ &amp; mạo từ</h3>
+          <p>Danh từ họ <span class="grk">-ος/-η</span> và <span class="grk">-α/-η</span>, mạo từ, danh từ giống trung; mẹo phân biệt các giống.</p>
+          <p><span class="tag todo">trong roadmap</span></p>
+        </div>
+        <div class="card">
+          <h3>Động từ – bảng chia chính</h3>
+          <p>Hiện tại, aorist, hoàn thành theo các thức chỉ định, giả định, cầu mong; động từ athematic.</p>
+          <p><span class="tag todo">trong roadmap</span></p>
+        </div>
+        <div class="card">
+          <h3>Đại từ &amp; số đếm</h3>
+          <p>Đại từ nhân xưng, sở hữu, chỉ định, hỏi; số đếm 1–10 và cách viết số trong văn bản Attic.</p>
+          <p><span class="tag todo">trong roadmap</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cách dùng trang</h2>
+      <ol>
+        <li><strong>Che cột, tự điền.</strong> Mở bảng, che một cột bằng giấy, rồi tự điền các dạng theo đuôi; mở ra so sánh.</li>
+        <li><strong>Nhận diện thân từ qua Gen. Sg.</strong> Với từ vựng mới, đọc to mạo từ + Nom. Sg. + Gen. Sg. (ví dụ <span class="grk">ἡ πόλις, πόλεως</span>) để gắn ngay vào đúng mẫu bảng.</li>
+        <li><strong>Đọc to.</strong> Đọc to từng dòng, chú ý dấu trọng âm và ν di động (movable nu); tai nhớ tốt hơn mắt.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <p>Ngữ pháp tóm lược – Graecum VN – Biên soạn bởi Trần Quốc Tân – Nội dung CC BY-SA 4.0. Khi trích dẫn hoặc tái sử dụng, ghi công: <em>"Graecum VN - Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="index.html">← Về portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

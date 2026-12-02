@@ -9,7 +9,7 @@
 - **Học mỗi bài, bạn nhận được:** ngữ pháp được giải thích từng bước kèm ví dụ so sánh (Hy Lạp – phiên âm – Anh – Việt), một hoặc hai **bài đọc từ văn bản gốc public domain**, khoảng 18 từ vựng mới có phiên âm La tinh hóa, bảng "điểm dễ nhầm" (confusables), bài tập kèm đáp án hiện ra khi in.
 - **Ba bước đọc (chuẩn đọc hiểu 2.0):** mọi khối bài đọc được chuẩn hóa và đánh số câu (C1, C2…) để bạn luyện theo ba bước: (1) quan sát hình thức, (2) nghĩa và cấu trúc, (3) thảo luận và liên hệ. Sau mỗi khối đọc có đáp án ba bước để tự chấm.
 - **Sau mỗi 5 bài là một bài ôn tập (Wiederholung):** tóm tắt ngữ pháp, bảng tổng quan hình thái, bộ Anki từ vựng cho cả cụm 5 bài (TSV + deck đóng gói tải trực tiếp từ trang ôn tập), và chiến lược ôn tập.
-- **Thuật ngữ thống nhất** theo [Bảng thuật ngữ chuẩn](https://qtan-tran.github.io/graecum-vn/terminology.html) (kèm tên tiếng Anh để tra cứu thêm); từ lần đầu xuất hiện trong mỗi bài đều có gloss tiếng Anh. Hai trang tra cứu khác trên portal: [Dòng thời gian](https://qtan-tran.github.io/graecum-vn/timeline.html) và [Tên riêng](https://qtan-tran.github.io/graecum-vn/proper-names.html).
+- **Thuật ngữ thống nhất** theo [Bảng thuật ngữ chuẩn](https://qtan-tran.github.io/graecum-vn/terminology.html) (kèm tên tiếng Anh để tra cứu thêm); từ lần đầu xuất hiện trong mỗi bài đều có gloss tiếng Anh. Ba trang tra cứu khác trên portal: [Ngữ pháp tóm lược](https://qtan-tran.github.io/graecum-vn/grammar.html) (bảng chia chuẩn để tự ôn), [Dòng thời gian](https://qtan-tran.github.io/graecum-vn/timeline.html) và [Tên riêng](https://qtan-tran.github.io/graecum-vn/proper-names.html).
 
 ## Trạng thái biên soạn (cập nhật tháng 12/2026)
 

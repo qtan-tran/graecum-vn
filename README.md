@@ -6,7 +6,7 @@
 
 **Trang portal dẫn thẳng vào từng bài giảng:** **https://qtan-tran.github.io/graecum-vn/**
 
-**Ba trang tra cứu trên portal:** [Bảng thuật ngữ chuẩn](https://qtan-tran.github.io/graecum-vn/terminology.html) · [Dòng thời gian](https://qtan-tran.github.io/graecum-vn/timeline.html) · [Tên riêng theo bài](https://qtan-tran.github.io/graecum-vn/proper-names.html)
+**Bốn trang tra cứu trên portal:** [Bảng thuật ngữ chuẩn](https://qtan-tran.github.io/graecum-vn/terminology.html) · [Ngữ pháp tóm lược](https://qtan-tran.github.io/graecum-vn/grammar.html) · [Dòng thời gian](https://qtan-tran.github.io/graecum-vn/timeline.html) · [Tên riêng theo bài](https://qtan-tran.github.io/graecum-vn/proper-names.html)
 
 **Bản tiếng Anh:** [README.en.md](README.en.md) · [Portal tiếng Anh](https://qtan-tran.github.io/graecum-vn/en/) (đã dịch đủ Bài 1–16 + 09b, tiếp tục song song cùng lớp tiếng Việt)
 
