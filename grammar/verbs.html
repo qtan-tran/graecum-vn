@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Động từ – bảng chia chính – Ngữ pháp tóm lược – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Động từ – bảng chia chính – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Toàn bộ hệ thống chia của động từ mẫu <span class="grk">λύω</span> (tháo)</strong>, theo tiếng Attic cổ điển. Từ sáu thân chính sinh ra mọi thì (hiện tại, quá khứ chưa hoàn thành, tương lai, aorist, hoàn thành) và các thức ngoài chỉ định (giả định, cầu mong, mệnh lệnh); trang này gom đủ bảng để tra và tự ôn, kèm nhóm động từ athematic ở cuối.</p>
+        <p>Đối chiếu bài giảng: <a href="../lessons/02-verbs-present-vocative/index.html">Bài 2 (hiện tại chủ động)</a> · <a href="../lessons/05-medium-passive/index.html">Bài 5 (trung/bị động)</a> · <a href="../lessons/07-third-declension-imperatives/index.html">Bài 7 (mệnh lệnh)</a> · <a href="../lessons/10-present-medpass-complete-deponents/index.html">Bài 10 (trung/bị động đủ 6 ngôi)</a> · <a href="../lessons/11-imperfect-augment/index.html">Bài 11 (imperfect &amp; augment)</a> · <a href="../lessons/12-future-contract-verbs/index.html">Bài 12 (tương lai)</a> · <a href="../lessons/13-aorist-sigmatic-thematic/index.html">Bài 13 (aorist biến tố -σ-)</a> · <a href="../lessons/14-aorist-future-passive-perfect-medpass/index.html">Bài 14 (bị động &amp; hoàn thành)</a> · <a href="../lessons/16-subjunctive-purpose-clauses/index.html">Bài 16 (giả định)</a> · <a href="../lessons/17-optative-indirect-speech/index.html">Bài 17 (cầu mong)</a> · <a href="../lessons/23-athematic-verbs/index.html">Bài 23 (athematic)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Mục lục">
+      <h2>Mục lục</h2>
+      <ul>
+        <li><a href="#map">1. Bản đồ sáu thân từ</a></li>
+        <li><a href="#present">2. Hiện tại &amp; quá khứ chưa hoàn thành</a></li>
+        <li><a href="#future-aorist">3. Tương lai &amp; aorist</a></li>
+        <li><a href="#passive-perfect">4. Bị động &amp; hoàn thành</a></li>
+        <li><a href="#moods">5. Giả định, cầu mong &amp; mệnh lệnh</a></li>
+        <li><a href="#athematic">6. Athematic &amp; <span class="grk">εἰμί</span></a></li>
+        <li><a href="#quiz">7. Tự kiểm tra</a></li>
+        <li><a href="#sources">8. Nguồn đối chiếu</a></li>
+      </ul>
+    </nav>
+
+    <section id="map">
+      <h2>1. Bản đồ sáu thân từ</h2>
+      <p class="section-lead"><strong>Mỗi dạng động từ là con của một thân chính</strong>. Nhận diện được thân là tra được bảng: sáu thân dưới đây sinh ra gần như toàn bộ hệ thống của <span class="grk">λύω</span>; động từ co âm và động từ athematic có vài điểm riêng, ghi rõ ở từng phần dưới.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Sáu thân chính của <span class="grk">λύω</span> và các dạng chúng sinh ra</caption>
+      <thead><tr><th>#</th><th>Thân chính</th><th>Tên</th><th>Sinh ra những gì</th></tr></thead>
+      <tbody>
+      <tr><th>1</th><td><span class="grk">λύω</span> (lúō)</td><td>hiện tại</td><td>hiện tại chủ động + toàn bộ trung/bị động hiện tại (<span class="grk">λύω, λύομαι, λύεται…</span>) và quá khứ chưa hoàn thành (<span class="grk">ἔλυον, ἐλυόμην</span>, Bài 11)</td></tr>
+      <tr><th>2</th><td><span class="grk">λύσω</span> (lúsō)</td><td>tương lai chủ động/trung</td><td>tương lai chủ động <span class="grk">λύσω</span> + tương lai trung <span class="grk">λύσομαι</span> (Bài 12)</td></tr>
+      <tr><th>3</th><td><span class="grk">ἔλυσα</span> (élusa)</td><td>aorist chủ động</td><td>aorist biến tố -σ- <span class="grk">ἔλυσα</span> + aorist trung <span class="grk">ἐλυσάμην</span> (Bài 13)</td></tr>
+      <tr><th>4</th><td><span class="grk">λέλυκα</span> (léluka)</td><td>hoàn thành chủ động</td><td><span class="grk">λέλυκα, λέλυκας, λέλυκε(ν)…</span> (Bài 14 giới thiệu; giải phẫu đầy đủ ở phần sau khóa học)</td></tr>
+      <tr><th>5</th><td><span class="grk">λέλυμαι</span> (lélumai)</td><td>hoàn thành trung/bị động</td><td>cả bảng ở mục 4 trang này (Bài 14)</td></tr>
+      <tr><th>6</th><td><span class="grk">ἐλύθην</span> (elýthēn)</td><td>aorist bị động</td><td>aorist bị động <span class="grk">ἐλύθην</span> + tương lai bị động <span class="grk">λυθήσομαι</span> (một thân từ, hai thì)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Dấu hiệu nhận diện trên một dạng gặp trong văn bản</caption>
+      <thead><tr><th>Dấu hiệu</th><th>Báo hiệu</th><th>Ví dụ</th></tr></thead>
+      <tbody>
+      <tr><th>augment <span class="grk">ἐ-</span> mở đầu</th><td>thì quá khứ, thức chỉ định</td><td><span class="grk">ἔλυον</span> (quá khứ chưa hoàn thành), <span class="grk">ἔλυσα</span> (aorist)</td></tr>
+      <tr><th><span class="grk">-σ-</span> gắn giữa thân và đuôi</th><td>tương lai hoặc aorist biến tố -σ-</td><td><span class="grk">λύσω, ἔλυσα</span></td></tr>
+      <tr><th>lặp âm tiết đầu (reduplication)</th><td>hoàn thành chủ động hoặc động từ athematic</td><td><span class="grk">λέλυκα, τίθημι</span></td></tr>
+      <tr><th><span class="grk">-θη-</span> gắn giữa thân và đuôi</th><td>aorist bị động</td><td><span class="grk">ἐλύθην</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Gặp dạng lạ, bóc theo ba lớp:</strong> bóc augment trước (<span class="grk">ἐλύ- &rarr; λύ-</span>), rồi nhìn ký tự gắn giữa thân và đuôi: <span class="grk">σ</span> &rarr; tương lai/aorist; <span class="grk">κ</span> &rarr; hoàn thành chủ động; <span class="grk">θη</span> &rarr; bị động. Phần còn lại chính là thân từ, tra ngược về cột "Thân chính" của bảng trên.</p>
+      </div>
+    </section>
+
+    <section id="present">
+      <h2>2. Hiện tại &amp; quá khứ chưa hoàn thành</h2>
+      <p class="section-lead">Hiện tại mô tả hành động đang diễn ra; quá khứ chưa hoàn thành (imperfect) kể hành động kéo dài trong quá khứ, tạo bằng cách thêm augment <span class="grk">ἐ-</span> vào thân hiện tại. Bên trung/bị động một bảng dùng chung cho cả hai nghĩa (xem Bài 5, Bài 10).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Hiện tại <small>– <span class="grk">λύω</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Chủ động</th><th>Trung/bị động</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύω</span></td><td><span class="grk">λύομαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύεις</span></td><td><span class="grk">λύει</span> (<span class="grk">λύεσαι</span>)</td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύει</span></td><td><span class="grk">λύεται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύομεν</span></td><td><span class="grk">λυόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύετε</span></td><td><span class="grk">λύεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύουσι(ν)</span></td><td><span class="grk">λύονται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>2 Sg. trung <span class="grk">λύεσαι</span> co âm thành <span class="grk">λύει</span> trong văn viết Attic – cùng hình thức với 3 Sg. chủ động (Bài 10).</p>
+        </div>
+        <div class="card">
+          <h3>Quá khứ chưa hoàn thành <small>– <span class="grk">ἔλυον</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Chủ động</th><th>Trung/bị động</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἔλυον</span></td><td><span class="grk">ἐλυόμην</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">ἔλυες</span></td><td><span class="grk">ἐλύου</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">ἔλυε(ν)</span></td><td><span class="grk">ἐλύετο</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">ἐλύομεν</span></td><td><span class="grk">ἐλυόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">ἐλύετε</span></td><td><span class="grk">ἐλύεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">ἔλυον(ν)</span></td><td><span class="grk">ἐλύοντο</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>1 Sg. và 3 Pl. chủ động giống hệt nhau (<span class="grk">ἔλυον</span>); ngôi được phân biệt bằng chủ từ và ngữ cảnh.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Sau augment, dấu trọng âm lùi về gần thân:</strong> <span class="grk">λύει &rarr; ἔλυε</span>. <strong>ν di động (movable nu)</strong> xuất hiện trước nguyên âm hoặc ở cuối câu: <span class="grk">ἔλυε(ν), ἔλυον(ν), λύουσι(ν)</span>.</p>
+      </div>
+    </section>
+
+    <section id="future-aorist">
+      <h2>3. Tương lai &amp; aorist</h2>
+      <p class="section-lead">Tương lai và aorist chủ động cùng biến tố <span class="grk">-σ-</span>; aorist thêm augment <span class="grk">ἐ-</span> và đuôi quá khứ. Aorist trung nhận diện qua đuôi trung đặc trưng (<span class="grk">ἐλυσάμην, ἐλύσω</span>).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Tương lai <small>– <span class="grk">λύσω, λύσομαι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Chủ động</th><th>Trung</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύσω</span></td><td><span class="grk">λύσομαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύσεις</span></td><td><span class="grk">λύσῃ</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύσει</span></td><td><span class="grk">λύσεται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύσομεν</span></td><td><span class="grk">λυσόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύσετε</span></td><td><span class="grk">λύσεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύσουσι(ν)</span></td><td><span class="grk">λύσονται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Aorist chủ động &amp; trung <small>– <span class="grk">ἔλυσα, ἐλυσάμην</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Chủ động</th><th>Trung</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἔλυσα</span></td><td><span class="grk">ἐλυσάμην</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">ἔλυσας</span></td><td><span class="grk">ἐλύσω</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">ἔλυσε(ν)</span></td><td><span class="grk">ἐλύσατο</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">ἐλύσαμεν</span></td><td><span class="grk">ἐλυσάμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">ἐλύσατε</span></td><td><span class="grk">ἐλύσασθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">ἔλυσαν</span></td><td><span class="grk">ἐλύσαντο</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Cạm bẫy kinh điển:</strong> aorist trung 2 Sg. <span class="grk">ἐλύσω</span> trùng hình thức với tương lai chủ động 1 Sg. <span class="grk">λύσω</span> – augment <span class="grk">ἐ-</span> và ngôi mới phân biệt được. Aorist biến tố -σ- là loại aorist phổ biến nhất; các aorist khác (mạnh, chưa học) gặp ở phần sau khóa học.</p>
+      </div>
+    </section>
+
+    <section id="passive-perfect">
+      <h2>4. Bị động &amp; hoàn thành</h2>
+      <p class="section-lead">Bị động gắn <span class="grk">-θη-</span> vào thân; hoàn thành lặp âm tiết đầu (reduplication <span class="grk">λε-</span>). Hoàn thành trung/bị động dùng một bảng cho cả hai nghĩa; hoàn thành chủ động được Bài 14 giới thiệu để tra nhanh.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Aorist &amp; tương lai bị động <small>– <span class="grk">ἐλύθην, λυθήσομαι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Aorist</th><th>Tương lai</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἐλύθην</span></td><td><span class="grk">λυθήσομαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">ἐλύθης</span></td><td><span class="grk">λυθήσῃ</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">ἐλύθη</span></td><td><span class="grk">λυθήσεται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">ἐλύθημεν</span></td><td><span class="grk">λυθησόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">ἐλύθητε</span></td><td><span class="grk">λυθήσεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">ἐλύθησαν</span></td><td><span class="grk">λυθήσονται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Hoàn thành trung/bị động <small>– <span class="grk">λέλυμαι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Dạng</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λέλυμαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λέλυσαι</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λέλυται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λελύμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λέλυσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λέλυνται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Hoàn thành chủ động <small>– <span class="grk">λέλυκα</span> (giới thiệu)</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Dạng</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λέλυκα</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λέλυκας</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λέλυκε(ν)</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λελύκαμεν</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λελύκατε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λέλυκασι(ν)</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>Bài 14 chỉ giới thiệu hoàn thành chủ động; bảng đây phục vụ tra nhanh, giải phẫu đầy đủ ở phần sau khóa học.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Đọc một bảng hoàn thành trung/bị động theo cách chia nhỏ:</strong> tách <span class="grk">λε-</span> (lặp) + <span class="grk">λυ-</span> (thân) + đuôi (<span class="grk">-μαι, -σαι, -ται, -μεθα, -σθε, -νται</span>). Làm vậy với <span class="grk">τέθνημαι</span> hay <span class="grk">οἶδα</span> cũng đỡ sợ: bộ đuôi vẫn là bộ đuôi quen thuộc này.</p>
+      </div>
+    </section>
+
+    <section id="moods">
+      <h2>5. Giả định, cầu mong &amp; mệnh lệnh</h2>
+      <p class="section-lead">Hai thức ngoài chỉ định hay gặp nhất: giả định (subjunctive) mang nguyên âm dài <span class="grk">ω/η</span> và iota hạ ký (<span class="grk">λύῃ</span>); cầu mong (optative) mang <span class="grk">-οι-/-αι-</span> (<span class="grk">λύοι, λύσαι</span>). Mệnh lệnh có bảng đuôi riêng. Lý thuyết: Bài 16 (giả định), Bài 17 (cầu mong), Bài 7 (mệnh lệnh).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Giả định – chủ động <small>– hiện tại <span class="grk">λύω</span>, aorist <span class="grk">λύσω</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Hiện tại</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύω</span></td><td><span class="grk">λύσω</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύῃς</span></td><td><span class="grk">λύσῃς</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύῃ</span></td><td><span class="grk">λύσῃ</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύωμεν</span></td><td><span class="grk">λύσωμεν</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύητε</span></td><td><span class="grk">λύσητε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύωσι(ν)</span></td><td><span class="grk">λύσωσι(ν)</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Giả định – trung/bị động</h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Hiện tại</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύωμαι</span></td><td><span class="grk">λύσωμαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύῃ</span></td><td><span class="grk">λύσῃ</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύηται</span></td><td><span class="grk">λύσηται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λυώμεθα</span></td><td><span class="grk">λυσώμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύησθε</span></td><td><span class="grk">λύσησθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύωνται</span></td><td><span class="grk">λύσωνται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Cầu mong – chủ động <small>– hiện tại <span class="grk">λύοιμι</span>, aorist <span class="grk">λύσαιμι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Hiện tại</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύοιμι</span></td><td><span class="grk">λύσαιμι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύοις</span></td><td><span class="grk">λύσαις</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύοι</span></td><td><span class="grk">λύσαι</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύοιμεν</span></td><td><span class="grk">λύσαιμεν</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύοιτε</span></td><td><span class="grk">λύσαιτε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύοιεν</span></td><td><span class="grk">λύσαιεν</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Cầu mong – trung/bị động</h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Ngôi</th><th>Hiện tại</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύοιμην</span></td><td><span class="grk">λυσαίμην</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύοιο</span></td><td><span class="grk">λύσαιο</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύοιτο</span></td><td><span class="grk">λύσαιτο</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λυοίμεθα</span></td><td><span class="grk">λυσαίμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύοισθε</span></td><td><span class="grk">λύσασθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύοιντο</span></td><td><span class="grk">λύσαιντο</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Mệnh lệnh – hiện tại &amp; aorist, chủ động &amp; trung</caption>
+      <thead><tr><th>Ngôi</th><th>Hiện tại chủ động</th><th>Hiện tại trung</th><th>Aorist chủ động</th><th>Aorist trung</th></tr></thead>
+      <tbody>
+      <tr><th>2 Sg.</th><td><span class="grk">λῦε</span></td><td><span class="grk">λύου</span></td><td><span class="grk">λῦσαι</span></td><td><span class="grk">λῦσαι</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">λύετε</span></td><td><span class="grk">λύεσθε</span></td><td><span class="grk">λύσατε</span></td><td><span class="grk">λύσασθε</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">λυέτω</span></td><td><span class="grk">λυέσθω</span></td><td><span class="grk">λυσάτω</span></td><td><span class="grk">λυσάσθω</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">λυέτωσαν</span></td><td><span class="grk">λυέσθωσαν</span></td><td><span class="grk">λυσάτωσαν</span></td><td><span class="grk">λυσάσθωσαν</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Bộ ba dễ lầm:</strong> <span class="grk">λύσει</span> tương lai chỉ định 3 Sg.; <span class="grk">λύσῃ</span> aorist giả định 2/3 Sg. (iota hạ ký là dấu giả định); <span class="grk">λύσαι</span> aorist cầu mong 2/3 Sg. hoặc mệnh lệnh aorist 2 Sg. Gặp dạng, hỏi theo thứ tự: có iota hạ ký không? có augment không? có đuôi mệnh lệnh không?</p>
+      </div>
+    </section>
+
+    <section id="athematic">
+      <h2>6. Athematic &amp; <span class="grk">εἰμί</span></h2>
+      <p class="section-lead">Bốn động từ lớn <span class="grk">τίθημι</span> (đặt), <span class="grk">ἵστημι</span> (đứng), <span class="grk">δίδωμι</span> (cho), <span class="grk">ἵημι</span> (thả) gắn đuôi thẳng vào thân, không có nguyên âm biến tố ở giữa, nên gọi là athematic (không biến tố) – và đều lặp âm tiết đầu (<span class="grk">τι-, ἱ-, δι-</span>). Bài 23 có đầy đủ các thức khác (aorist, giả định, mệnh lệnh, nguyên mẫu, phân từ); đây là ba bảng cốt lõi để tra nhanh.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Chủ động – hiện tại</caption>
+      <thead><tr><th>Ngôi</th><th><span class="grk">τίθημι</span></th><th><span class="grk">ἵστημι</span></th><th><span class="grk">δίδωμι</span></th><th><span class="grk">ἵημι</span></th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">τίθημι</span></td><td><span class="grk">ἵστημι</span></td><td><span class="grk">δίδωμι</span></td><td><span class="grk">ἵημι</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">τίθης</span></td><td><span class="grk">ἵστης</span></td><td><span class="grk">δίδως</span></td><td><span class="grk">ἵης</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">τίθησι(ν)</span></td><td><span class="grk">ἵστησι(ν)</span></td><td><span class="grk">δίδωσι(ν)</span></td><td><span class="grk">ἵησι(ν)</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">τιθέμεν</span></td><td><span class="grk">ἵσταμεν</span></td><td><span class="grk">διδόμεν</span></td><td><span class="grk">ἵεμεν</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">τιθέτε</span></td><td><span class="grk">ἵστατε</span></td><td><span class="grk">διδότε</span></td><td><span class="grk">ἵετε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">τιθέασι(ν)</span></td><td><span class="grk">ἱστᾶσι(ν)</span></td><td><span class="grk">διδόασι(ν)</span></td><td><span class="grk">ἱᾶσι(ν)</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Chủ động – quá khứ chưa hoàn thành</caption>
+      <thead><tr><th>Ngôi</th><th><span class="grk">τίθημι</span></th><th><span class="grk">ἵστημι</span></th><th><span class="grk">δίδωμι</span></th><th><span class="grk">ἵημι</span></th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">ἐτίθην</span></td><td><span class="grk">ἵστην</span></td><td><span class="grk">ἐδίδουν</span></td><td><span class="grk">ἵην</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">ἐτίθεις</span></td><td><span class="grk">ἵστης</span></td><td><span class="grk">ἐδίδους</span></td><td><span class="grk">ἵεις</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">ἐτίθει</span></td><td><span class="grk">ἵστη</span></td><td><span class="grk">ἐδίδου</span></td><td><span class="grk">ἵει</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">ἐτιθέμεν</span></td><td><span class="grk">ἵσταμεν</span></td><td><span class="grk">ἐδιδόμεν</span></td><td><span class="grk">ἵεμεν</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">ἐτιθέτε</span></td><td><span class="grk">ἵστατε</span></td><td><span class="grk">ἐδιδότε</span></td><td><span class="grk">ἵετε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">ἐτίθεσαν</span></td><td><span class="grk">ἵστασαν</span></td><td><span class="grk">ἐδίδοσαν</span></td><td><span class="grk">ἵεσαν</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Trung/bị động – hiện tại</caption>
+      <thead><tr><th>Ngôi</th><th><span class="grk">τίθημι</span></th><th><span class="grk">ἵστημι</span></th><th><span class="grk">δίδωμι</span></th><th><span class="grk">ἵημι</span></th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">τίθεμαι</span></td><td><span class="grk">ἵσταμαι</span></td><td><span class="grk">δίδομαι</span></td><td><span class="grk">ἵεμαι</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">τίθεσαι</span></td><td><span class="grk">ἵστασαι</span></td><td><span class="grk">δίδοσαι</span></td><td><span class="grk">ἵεσαι</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">τίθεται</span></td><td><span class="grk">ἵσταται</span></td><td><span class="grk">δίδοται</span></td><td><span class="grk">ἵεται</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">τιθέμεθα</span></td><td><span class="grk">ἱστάμεθα</span></td><td><span class="grk">διδόμεθα</span></td><td><span class="grk">ἱέμεθα</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">τίθεσθε</span></td><td><span class="grk">ἵστασθε</span></td><td><span class="grk">δίδοσθε</span></td><td><span class="grk">ἵεσθε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">τιθένται</span></td><td><span class="grk">ἵστανται</span></td><td><span class="grk">διδόνται</span></td><td><span class="grk">ἵενται</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption><span class="grk">εἰμί</span> – động từ "là": hiện tại, quá khứ chưa hoàn thành, tương lai</caption>
+      <thead><tr><th>Ngôi</th><th>Hiện tại</th><th>Quá khứ chưa hoàn thành</th><th>Tương lai</th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">εἰμί</span></td><td><span class="grk">ἦν</span></td><td><span class="grk">ἔσομαι</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">εἶ</span></td><td><span class="grk">ἦς</span></td><td><span class="grk">ἔσῃ</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">ἐστί(ν)</span></td><td><span class="grk">ἦ</span></td><td><span class="grk">ἔσται</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">ἐσμέν</span></td><td><span class="grk">ἦμεν</span></td><td><span class="grk">ἐσόμεθα</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">ἐστέ</span></td><td><span class="grk">ἦτε</span></td><td><span class="grk">ἔσεσθε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">εἰσί(ν)</span></td><td><span class="grk">ἦσαν</span></td><td><span class="grk">ἔσονται</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Cặp dễ lầm của <span class="grk">ἵστημι</span>:</strong> <span class="grk">ἵστην</span> là quá khứ chưa hoàn thành (còn nguyên phần lặp <span class="grk">ἵ-</span>), còn <span class="grk">ἔστην</span> là aorist (thấy augment <span class="grk">ἐ-</span>). Quan sát chữ mở đầu: còn nguyên <span class="grk">ἵ-</span> thì là quá khứ chưa hoàn thành; có augment thì là aorist. Bài 23 có bảng phân biệt đầy đủ.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>7. Tự kiểm tra</h2>
+      <details>
+        <summary>Phân biệt <span class="grk">λύσει</span>, <span class="grk">λύσῃ</span>, <span class="grk">λύσαι</span>.</summary>
+        <p><span class="grk">λύσει</span>: tương lai chỉ định 3 Sg. (không iota hạ ký, không augment). <span class="grk">λύσῃ</span>: aorist giả định 2/3 Sg. (iota hạ ký là dấu giả định). <span class="grk">λύσαι</span>: aorist cầu mong 2/3 Sg., hoặc mệnh lệnh aorist 2 Sg. – ngữ cảnh và chủ từ quyết định.</p>
+      </details>
+      <details>
+        <summary><span class="grk">ἐλύσατο</span> và <span class="grk">ἐλύθη</span> khác nhau thế nào?</summary>
+        <p><span class="grk">ἐλύσατο</span> là aorist trung: chủ từ làm gì đó cho mình, hướng về phía mình. <span class="grk">ἐλύθη</span> là aorist bị động: chủ từ chịu tác động. Trung giữ khối <span class="grk">-σα-</span> của aorist chủ động, bị động gắn <span class="grk">-θη-</span>.</p>
+      </details>
+      <details>
+        <summary>Vì sao <span class="grk">ἔλυσας</span> là quá khứ mà <span class="grk">λύσεις</span> lại là tương lai, dù cả hai đều có <span class="grk">-σ-</span>?</summary>
+        <p><span class="grk">-σ-</span> chỉ ra họ tương lai/aorist; thì được báo hiệu bởi augment: có <span class="grk">ἐ-</span> mở đầu (<span class="grk">ἔλυσας</span>) là aorist, không có (<span class="grk">λύσεις</span>) là tương lai. Dấu hiệu phụ: đuôi ngôi (<span class="grk">-σας</span> quá khứ, <span class="grk">-σεις</span> tương lai).</p>
+      </details>
+      <details>
+        <summary><span class="grk">τίθησι(ν)</span> thiếu gì so với <span class="grk">λύει</span>?</summary>
+        <p>Nguyên âm biến tố <span class="grk">-ε-</span>: <span class="grk">λύ-ε-ι</span> gắn đuôi qua nguyên âm trung gian, còn <span class="grk">τι-θη-σι</span> gắn đuôi thẳng vào thân. Đó là lý do gọi <span class="grk">τίθημι</span> là athematic (không biến tố), và cũng là lý do nó lặp âm tiết đầu <span class="grk">τι-</span>.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>8. Nguồn đối chiếu</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink và de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, các chương về động từ: verb morphology và các bảng paradigm.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, ấn bản 2, các phần về động từ (Verbum) và bảng biến tố động từ.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, các mục về sự chia của động từ (inflection of the verb). Các dạng không xuất hiện nguyên văn trong bài giảng được đối chiếu theo Smyth.</li>
+        <li>Bảng thuật ngữ của portal: <a href="../terminology.html">định nghĩa "aorist", "thức giả định (Konjunktiv)" và "thức cầu mong (Optativ)"</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Động từ – Ngữ pháp tóm lược – Graecum VN – Biên soạn bởi Trần Quốc Tân – Nội dung CC BY-SA 4.0. Khi trích dẫn hoặc tái sử dụng, ghi công: <em>"Graecum VN - Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="../grammar.html">← Ngữ pháp tóm lược</a> · <a href="../index.html">← Về portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>
