@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phân từ &amp; nguyên mẫu – Ngữ pháp tóm lược – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Phân từ &amp; nguyên mẫu – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Hai hình thức "trung gian" của động từ</strong>: phân từ khoác áo tính từ (biến cách, giống, số như danh từ), nguyên mẫu đóng vai danh từ trung tính (làm tân ngữ, sau mạo từ, sau động từ dẫn). Trang gom mười khuôn phân từ, các cấu trúc tình huống/thuộc ngữ/danh hóa, sở hữu cách tuyệt đối, AcI, thời tương đối của nguyên mẫu và nguyên mẫu có mạo từ.</p>
+        <p>Đối chiếu bài giảng: <a href="../lessons/18-aci-indirect-questions/index.html">Bài 18 (AcI, câu hỏi gián tiếp)</a> · <a href="../lessons/19-participle-1/index.html">Bài 19 (phân từ I: khuôn, tình huống, thuộc ngữ, AccP)</a> · <a href="../lessons/20-participle-2/index.html">Bài 20 (phân từ II: sở hữu cách tuyệt đối)</a> · <a href="../lessons/25-indirect-speech-sequence-of-tenses/index.html">Bài 25 (tường thuật gián tiếp, thời tương đối)</a> · <a href="../lessons/26-result-clauses-indirect-speech-hos/index.html">Bài 26 (ὡς + nguyên mẫu)</a> · <a href="../lessons/27-articular-infinitive-apollodor/index.html">Bài 27 (nguyên mẫu có mạo từ)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Mục lục">
+      <h2>Mục lục</h2>
+      <ul>
+        <li><a href="#map">1. Phân từ: bản đồ mười khuôn</a></li>
+        <li><a href="#decl">2. Biến cách của phân từ</a></li>
+        <li><a href="#irregular">3. Thân từ bất quy tắc &amp; bẫy accent</a></li>
+        <li><a href="#circumstantial">4. Phân từ tình huống: bốn nghĩa</a></li>
+        <li><a href="#attributive">5. Thuộc ngữ, danh hóa &amp; đối cách + phân từ</a></li>
+        <li><a href="#genabs">6. Sở hữu cách tuyệt đối</a></li>
+        <li><a href="#channels">7. Nguyên mẫu: AcI &amp; các kênh</a></li>
+        <li><a href="#time">8. Thời tương đối &amp; phủ định</a></li>
+        <li><a href="#articular">9. Nguyên mẫu có mạo từ</a></li>
+        <li><a href="#quiz">10. Tự kiểm tra</a></li>
+        <li><a href="#sources">11. Nguồn đối chiếu</a></li>
+      </ul>
+    </nav>
+
+    <section id="map">
+      <h2>1. Phân từ: bản đồ mười khuôn</h2>
+      <p class="section-lead"><strong>Mỗi thì và mỗi giọng một khuôn</strong> (Bài 19), đều chia biến cách III cho giống đực/nữ, biến cách I &amp; II cho giống cái. Chủ động chỉ có hiện tại, aorist, tương lai, hoàn thành; trung/bị động gộp chung một hệ đuôi <span class="grk">-μενος</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bốn thì của phân từ (Bài 19)</caption>
+      <thead><tr><th>Thì</th><th>Chủ động</th><th>Trung</th><th>Bị động</th><th>Dịch khái niệm</th></tr></thead>
+      <tbody>
+      <tr><td>Hiện tại</td><td class="grk">λύων</td><td class="grk">λυόμενος</td><td class="em">= trung</td><td>đang cởi</td></tr>
+      <tr><td>Aorist</td><td class="grk">λύσας</td><td class="grk">λυσάμενος</td><td class="grk">λυθείς</td><td>đã cởi / đã tự cởi / đã bị cởi</td></tr>
+      <tr><td>Tương lai</td><td class="grk">λύσων</td><td class="grk">λυσόμενος</td><td class="em">λυσθήσων (hiếm)</td><td>sắp cởi / để cởi</td></tr>
+      <tr><td>Hoàn thành</td><td class="grk">λελυκώς</td><td class="grk">λελυμένος</td><td class="em">= trung</td><td>đã cởi xong rồi</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Trung/bị động &amp; hoàn thành: chủ cách nam + sở hữu cách nam (Bài 19)</caption>
+      <thead><tr><th>Khuôn</th><th>Nam (chủ / sở)</th><th>Nữ</th><th>Trung</th><th>Nghĩa khái niệm</th></tr></thead>
+      <tbody>
+      <tr><td>Hiện tại trung/bị động</td><td class="grk">λυόμενος / λυομένου</td><td class="grk">λυομένη</td><td class="grk">λυόμενον</td><td>đang cởi cho mình / đang bị cởi</td></tr>
+      <tr><td>Aorist trung</td><td class="grk">λυσάμενος / λυσαμένου</td><td class="grk">λυσαμένη</td><td class="grk">λυσάμενον</td><td>đã cởi cho mình (một lần)</td></tr>
+      <tr><td>Aorist bị động</td><td class="grk">λυθείς / λυθέντος</td><td class="grk">λυθεῖσα</td><td class="grk">λυθέν</td><td>đã bị cởi (một lần)</td></tr>
+      <tr><td>Thì hoàn thành chủ động</td><td class="grk">λελυκώς / λελυκότος</td><td class="grk">λελυκυῖα</td><td class="grk">λελυκός</td><td>đã cởi xong (trạng thái còn đó)</td></tr>
+      <tr><td>Thì hoàn thành trung/bị động</td><td class="grk">λελυμένος / λελυμένου</td><td class="grk">λελυμένη</td><td class="grk">λελυμένον</td><td>đã bị cởi rồi (trạng thái còn đó)</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="decl">
+      <h2>2. Biến cách của phân từ</h2>
+      <p class="section-lead"><strong>Giống đực và giống trung chia biến cách III theo thân <span class="grk">-οντ-</span></strong>, giống cái mượn biến cách I với đuôi <span class="grk">-ουσα</span> (Bài 19). Bảng mẫu: phân từ hiện tại chủ động <span class="grk">λύων</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption><span class="grk">λύων, λύουσα, λῦον</span> (Bài 19)</caption>
+      <thead><tr><th></th><th>Nam</th><th>Nữ</th><th>Trung</th></tr></thead>
+      <tbody>
+      <tr><td><em>Số ít</em></td><td class="em"></td><td class="em"></td><td class="em"></td></tr>
+      <tr><td>Chủ</td><td class="grk">λύων</td><td class="grk">λύουσα</td><td class="grk">λῦον</td></tr>
+      <tr><td>Sở</td><td class="grk">λύοντος</td><td class="grk">λυούσης</td><td class="grk">λύοντος</td></tr>
+      <tr><td>Tặng</td><td class="grk">λύοντι</td><td class="grk">λυούσῃ</td><td class="grk">λύοντι</td></tr>
+      <tr><td>Đối</td><td class="grk">λύοντα</td><td class="grk">λύουσαν</td><td class="grk">λῦον</td></tr>
+      <tr><td><em>Số nhiều</em></td><td class="em"></td><td class="em"></td><td class="em"></td></tr>
+      <tr><td>Chủ</td><td class="grk">λύοντες</td><td class="grk">λύουσαι</td><td class="grk">λύοντα</td></tr>
+      <tr><td>Sở</td><td class="grk">λυόντων</td><td class="grk">λυουσῶν</td><td class="grk">λυόντων</td></tr>
+      <tr><td>Tặng</td><td class="grk">λύουσι(ν)</td><td class="grk">λυούσαις</td><td class="grk">λύουσι(ν)</td></tr>
+      <tr><td>Đối</td><td class="grk">λύοντας</td><td class="grk">λυούσας</td><td class="grk">λύοντα</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Cặp nguy hiểm nhất</strong>: <span class="grk">λύων</span> (nam chủ cách) vs <span class="grk">λῦον</span> (trung chủ cách/đối cách) – khác nhau chỉ ở một vạch accent và đuôi <span class="grk">-ων/-ον</span>. Tra danh từ mà phân từ chia theo: giống đực <span class="grk">ὁ</span> thì <span class="grk">-ων</span>, giống trung <span class="grk">τὸ</span> thì <span class="grk">-ον</span>.</p>
+      </div>
+    </section>
+
+    <section id="irregular">
+      <h2>3. Thân từ bất quy tắc &amp; bẫy accent</h2>
+      <p class="section-lead"><strong>Phân từ aorist loại hai gột augment</strong> (Bài 19): aorist kể chuyện có augment, phân từ lấy lại thân từ trần. Năm động từ thuộc nhóm "đã học mặt" từ các bài trước:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Aorist có augment vs phân từ không augment (Bài 19)</caption>
+      <thead><tr><th>Động từ</th><th>Aorist (có augment)</th><th>Participle (không augment)</th><th>Sở hữu cách nam</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">λαμβάνω "lấy"</td><td class="grk">ἔλαβον</td><td class="grk">λαβών, λαβοῦσα, λαβόν</td><td class="grk">λαβόντος</td></tr>
+      <tr><td class="grk">φημί "nói"</td><td class="grk">εἶπον</td><td class="grk">εἰπών, εἰποῦσα, εἰπόν</td><td class="grk">εἰπόντος</td></tr>
+      <tr><td class="grk">ὁράω "thấy"</td><td class="grk">εἶδον</td><td class="grk">ἰδών, ἰδοῦσα, ἰδόν</td><td class="grk">ἰδόντος</td></tr>
+      <tr><td class="grk">ἔρχομαι "đến"</td><td class="grk">ἦλθον</td><td class="grk">ἐλθών, ἐλθοῦσα, ἐλθόν</td><td class="grk">ἐλθόντος</td></tr>
+      <tr><td class="grk">ἄγω "dẫn"</td><td class="grk">ἤγαγον</td><td class="grk">ἀγαγών, ἀγαγοῦσα, ἀγαγόν</td><td class="grk">ἀγαγόντος</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong><span class="grk">λάβων</span> vs <span class="grk">λαβών</span></strong>: cùng ba chữ, khác mỗi vị trí accent – hiện tại chủ động "kẻ đang lấy" (accent trên thân từ <span class="grk">λάβ-</span>) vs aorist chủ động "sau khi lấy" (accent trơn trên <span class="grk">-ών</span>). Hỏi đồng hồ: hành động cùng lúc động từ chính là <span class="grk">λάβων</span>; trước động từ chính là <span class="grk">λαβών</span>.</p>
+      </div>
+    </section>
+
+    <section id="circumstantial">
+      <h2>4. Phân từ tình huống: bốn nghĩa</h2>
+      <p class="section-lead"><strong>Một mệnh đề phụ rút gọn</strong> (Bài 19): phân từ tình huống đứng giữa chủ ngữ và động từ chính, không có mạo từ, chia khớp giống-cách-số với chủ thể của mình. Bốn nghĩa đọc ra từ ngữ cảnh:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bốn nghĩa của phân từ tình huống (Bài 19)</caption>
+      <thead><tr><th>Nghĩa</th><th>Ví dụ nguyên văn</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Thời gian</strong> (khi / sau khi)</td><td class="grk">Δευτέρας δὴ διαμαρτὼν ὁ Δόρκων ἐλπίδος … ἔγνω</td><td>"Dorcon, <em>sau khi</em> hụt mất hy vọng lần thứ hai, quyết định..."</td></tr>
+      <tr><td><strong>Nguyên nhân</strong> (vì)</td><td class="grk">τὸν ἔλεγχον αἰδούμενος … ἔκειτο σιωπῶν</td><td>"<em>vì</em> e dè cái bị vạch trần, hắn còn nằm im..."</td></tr>
+      <tr><td><strong>Nhượng bộ</strong> (mặc dù)</td><td class="grk">ποιμενικὴν παιδιὰν νομίζοντες … οὐδὲν ὀργισθέντες</td><td>"<em>dù</em> việc đến thế, họ coi là trò đùa chăn cừu, không hề nổi giận"</td></tr>
+      <tr><td><strong>Phương tiện</strong> (bằng cách)</td><td class="grk">πολλὴν εἶχεν ἐλπίδα τῷ σχήματι φοβήσας λαβεῖν</td><td>"hắn nuôi hy vọng lớn: <em>bằng</em> bộ dạng đó, sau khi dọa cho sợ, sẽ lấy được (nàng)"</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="attributive">
+      <h2>5. Thuộc ngữ, danh hóa &amp; đối cách + phân từ</h2>
+      <p class="section-lead"><strong>Mạo từ là trọng tài</strong> (Bài 19): cùng một phân từ, có mạo từ lặp phía trước là thuộc ngữ, mạo từ + phân từ đứng một mình là danh hóa, còn không có mạo từ nào là tình huống.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Ba vai theo mạo từ (Bài 19)</caption>
+      <thead><tr><th>Câu</th><th>Trọng tài</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ὁ κύων φυλάσσων τὰ πρόβατα</td><td>không mạo từ trước participle</td><td><strong>hoàn cảnh:</strong> "con chó, <em>vì/khi</em> canh đàn cừu, ..."</td></tr>
+      <tr><td class="grk">ὁ κύων ὁ φυλάσσων τὰ πρόβατα</td><td>mạo từ lặp trước participle</td><td><strong>thuộc ngữ:</strong> "con chó <em>(mà) canh</em> đàn cừu"</td></tr>
+      <tr><td class="grk">ὁ φυλάσσων τὰ πρόβατα</td><td>mạo từ + participle, không danh từ</td><td><strong>danh hóa:</strong> "<em>kẻ</em> canh đàn cừu" – một danh từ hoàn chỉnh</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p><strong>Đối cách + phân từ (AccP)</strong>: chủ thể AcI khoác phân từ (Bài 19), hay gặp sau động từ cảm nhận ("thấy ai đang làm gì") và sau động từ chuyển động (phân từ tương lai, nghĩa mục đích):</p>
+      <div class="table-wrap">
+      <table>
+      <caption>AccP: ba khuôn gặp trong văn (Bài 19)</caption>
+      <thead><tr><th>Nguyên văn</th><th>Bóc</th><th>Dịch</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">τὴν καταιδεσθεῖσαν τῇ διαμαρτίᾳ ὑποχωρεῖν</td><td>đối cách <span class="grk">τὴν</span> + aorist bị động <span class="grk">καταιδεσθεῖσαν</span> (bà mẹ) + nguyên mẫu <span class="grk">ὑποχωρεῖν</span></td><td>"trình bày bà mẹ – <em>kẻ-đang-hổ-thẹn-vì-lầm-lỗi</em> – lùi lại"</td></tr>
+      <tr><td class="grk">ἰδών τινα… βαδίζοντα</td><td>động từ cảm nhận <span class="grk">ἰδών</span> + đối cách + phân từ hiện tại <span class="grk">βαδίζοντα</span></td><td>"thấy ai đó đang đi"</td></tr>
+      <tr><td class="grk">πέμπε τινὰς τῶν φίλων τὰ πιστὰ ληψομένους</td><td>động từ chuyển động <span class="grk">πέμπε</span> "hãy sai đi" + đối cách + phân từ thì tương lai trung <span class="grk">ληψομένους</span></td><td>"hãy sai một vài người bạn đi <em>để nhận</em> cam kết"</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="genabs">
+      <h2>6. Sở hữu cách tuyệt đối</h2>
+      <p class="section-lead"><strong>Một mệnh đề tự do</strong> (Bài 20): chủ thể riêng + phân từ, cả hai khoác sở hữu cách, đứng lơ lửng ngoài câu chính. Mười khuôn của Bài 19 dùng lại nguyên vẹn. Bốn nghĩa mở lại thành mệnh đề:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bốn nghĩa của sở hữu cách tuyệt đối (Bài 20)</caption>
+      <thead><tr><th>Nghĩa</th><th>Câu hỏi kiểm tra</th><th>Mở lại thành</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Khi</strong> (thời gian)</td><td>"lúc nào?"</td><td><span class="grk">ἐπεί / ὅτε</span> + mệnh đề</td></tr>
+      <tr><td><strong>Vì</strong> (nguyên nhân)</td><td>"vì sao?"</td><td><span class="grk">ἐπεί</span> + mệnh đề</td></tr>
+      <tr><td><strong>Mặc dù</strong> (nhượng bộ)</td><td>"nghe có vẻ ngược, mà vẫn...?"</td><td><span class="grk">καίπερ</span> + ptcp (đôi khi) hoặc hiểu ngầm</td></tr>
+      <tr><td><strong>Bằng cách</strong> (phương thức)</td><td>"làm thế nào?"</td><td>dùng như phương thức, hiếm gặp trong GA</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Quy tắc vàng: hai chủ thể bắt buộc khác nhau.</strong> Chủ thể của phân từ <em>khác</em> chủ thể câu chính thì dùng sở hữu cách tuyệt đối (<span class="grk">Ἀλεξάνδρου ὄντος</span>, <span class="grk">κατέβη</span> – Alexandros "là", người khác đi xuống). Trùng nhau thì dùng phân từ tình huống chủ cách (<span class="grk">ἰδὼν τὸν λύκον ὁ κύων ὥρμησεν</span> – cùng con chó vừa thấy vừa lao). Đây là câu hỏi chẩn đoán số một.</p>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Ba cấu trúc "mệnh đề rút gọn" so sánh (Bài 20)</caption>
+      <thead><tr><th>Cấu trúc</th><th>Hình dạng</th><th>Chủ thể mệnh đề phụ</th><th>Đã học</th></tr></thead>
+      <tbody>
+      <tr><td><strong>AcI</strong> (đối cách + nguyên mẫu)</td><td>tân ngữ đối cách + nguyên mẫu</td><td>chính tân ngữ đó</td><td>bài 4, 18</td></tr>
+      <tr><td><strong>AccP</strong> (đối cách + phân từ)</td><td>tân ngữ đối cách + ptcp đối cách</td><td>chính tân ngữ đó</td><td>bài 19</td></tr>
+      <tr><td><strong>Genitive absolute</strong></td><td>GN + ptcp GN, trơ trụi</td><td>chính GN đó, <em>không có trong câu chính</em></td><td><strong>bài 20</strong></td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="channels">
+      <h2>7. Nguyên mẫu: AcI &amp; các kênh</h2>
+      <p class="section-lead"><strong>Mỗi động từ dẫn mở một kênh</strong> (Bài 25): nói-nghĩ đi với <span class="grk">ὅτι</span> + động từ chia hoặc AcI; hỏi đi với <span class="grk">εἰ/ὅστις/τίς</span>; ra lệnh và nài xin đi với nguyên mẫu; hứa-hy vọng đi với <span class="grk">ὡς</span> + nguyên mẫu (Bài 26).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Động từ dẫn và kênh tường thuật (Bài 25)</caption>
+      <thead><tr><th>Động từ dẫn</th><th>Kênh</th><th>Ví dụ</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">εἶπον, ἔφη, ἔφασκεν, ὡμολόγησε</td><td><span class="grk">ὅτι</span> + động từ chia, hoặc AcI</td><td class="grk">εἶπον ὅτι ἕτοιμος εἴην δοῦναι</td></tr>
+      <tr><td class="grk">ἠρώτων ("tôi hỏi")</td><td>câu hỏi gián tiếp: <span class="grk">εἰ/ὅστις/τίς</span> + động từ chia</td><td class="grk">ἠρώτων εἰ βούλοιτό με σῶσαι</td></tr>
+      <tr><td class="grk">ἐκέλευσεν ("y ra lệnh")</td><td>nguyên mẫu</td><td class="grk">τὰ ἐν τῇ κιβωτῷ λαβεῖν ἐκέλευσεν</td></tr>
+      <tr><td class="grk">ἐδεόμην ("tôi nài")</td><td>nguyên mẫu</td><td class="grk">ἐδεόμην αὐτοῦ ἐφόδιά μοι δοῦναι</td></tr>
+      <tr><td class="grk">ἠπιστάμην ("tôi biết")</td><td><span class="grk">ὅτι</span> + động từ chia</td><td class="grk">ἠπιστάμην μὲν οὖν ὅτι οὔτε θεοὺς οὔτʼ ἀνθρώπους νομίζει</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Ý muốn nói và cửa đúng (Bài 20)</caption>
+      <thead><tr><th>Ý muốn nói</th><th>Cửa đúng</th><th>Ví dụ</th><th>Sai lầm kinh điển</th></tr></thead>
+      <tbody>
+      <tr><td>Nghĩ / nói / truyền lệnh rằng X làm gì</td><td><strong>AcI</strong> – nguyên mẫu làm tân ngữ câu phụ</td><td><span class="grk">νομίζω τὸν ἄνδρα σοφὸν εἶναι</span> "tôi nghĩ người kia khôn ngoan"</td><td>*ptcp: <span class="grk">νομίζω τὸν ἄνδρα σοφὸν ὄντα</span> – hiểu được nhưng không phải văn phong chuẩn Attic</td></tr>
+      <tr><td>Cảm nhận thấy X đang làm gì (thấy, nghe, bắt quả tang)</td><td><strong>AccP</strong> – ptcp đối cách theo sau động từ cảm nhận</td><td><span class="grk">ἰδών τινα… βαδίζοντα</span> "thấy ai đó đang đi"</td><td>*nguyên mẫu: <span class="grk">ἰδεῖν τινα βαδίζειν</span> – sai cửa! Cảm nhận đi với ptcp</td></tr>
+      <tr><td>Mục đích của chuyển động (đi để làm gì)</td><td><strong>Future ptcp</strong> sau động từ chuyển động, hoặc <span class="grk">ἵνα</span> + subjunctive</td><td><span class="grk">ἀφίκοντο δεησόμενοι</span> (bài 18); <span class="grk">ἵνα μὴ φανῶσιν</span> (bài 16)</td><td>*nguyên mẫu: Hy Lạp <em>không dùng</em> nguyên mẫu mục đích kiểu Anh <em>come to see</em> sau động từ chuyển động</td></tr>
+      <tr><td>Hoàn cảnh / thuộc ngữ / GA</td><td><strong>Chỉ ptcp</strong> – nguyên mẫu không thể</td><td><span class="grk">ἰδὼν τὸν λύκον ὁ κύων ὥρμησεν</span> (bài 19); <span class="grk">Ἰσθμίων ὄντων</span> (bài 20)</td><td>không có cửa nào khác: đây là đất riêng của phân từ</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Kênh 3 sau động từ hứa-hy vọng dùng <span class="grk">ὡς</span> + nguyên mẫu (Bài 26): <span class="grk">ἤλπισεν ὡς ἐλεύσεσθαι</span> "y hy vọng sẽ đến"; cùng một <span class="grk">ὡς</span> sau động từ chuyển động lại là mục đích: <span class="grk">ἦλθεν ὡς ἰδεῖν</span> "y đến để xem".</p>
+    </section>
+
+    <section id="time">
+      <h2>8. Thời tương đối &amp; phủ định</h2>
+      <p class="section-lead"><strong>Nguyên mẫu không có augment nên không chỉ thời điểm, chỉ chỉ <em>tư thế</em> so với động từ dẫn</strong> (Bài 25): hiện tại cùng lúc, aorist trước đó hoặc một việc đơn lẻ, tương lai sau đó, hoàn thành "xong rồi". Phủ định của nguyên mẫu (và mọi thức non-indicative) là <span class="grk">μή</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bốn dạng nguyên mẫu theo thời tương đối (Bài 25)</caption>
+      <thead><tr><th>Nguyên mẫu</th><th>Thời tương đối</th><th>Trong gián tiếp</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">λύειν</td><td>cùng lúc với động từ dẫn</td><td>lệnh kéo dài, phủ định tiếp diễn: <span class="grk">μὴ διαλέγεσθαι</span> "đừng tiếp tục bàn chuyện..." (Bài 18, Arrian)</td></tr>
+      <tr><td class="grk">λῦσαι</td><td>trước đó (hay: một việc đơn lẻ)</td><td>lệnh cụ thể: <span class="grk">τὰ ἐν τῇ κιβωτῷ λαβεῖν ἐκέλευσεν</span> "y ra lệnh lấy những thứ trong rương"; nài xin: <span class="grk">ἐφόδιά μοι δοῦναι</span> "cho tôi tiền lộ phí"</td></tr>
+      <tr><td class="grk">λύσειν</td><td>sau đó (tương lai)</td><td>lời hứa, nhận lời: <span class="grk">ταῦτα ποιήσειν</span> "sẽ làm điều đó", <span class="grk">με σώσειν</span> "sẽ cứu tôi", <span class="grk">ἀγαπήσειν</span> "sẽ hài lòng"</td></tr>
+      <tr><td class="grk">λελυκέναι</td><td>trước đó, nhấn "xong rồi"</td><td>hiếm trong lệnh; gặp nhất sau các động từ nói-nghĩ ở kênh AcI</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="articular">
+      <h2>9. Nguyên mẫu có mạo từ</h2>
+      <p class="section-lead"><strong>Động từ khoác áo danh từ</strong> (Bài 27): <span class="grk">τὸ</span> + nguyên mẫu là một danh từ trung tính "cái việc làm", chia cả bốn cách; chủ ngữ bên trong đứng đối cách. Thời tương đối và phủ định <span class="grk">μή</span> giữ nguyên luật của mục 8.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Bốn cách của <span class="grk">τὸ ποιεῖν</span> (Bài 27)</caption>
+      <thead><tr><th>Cách</th><th>Hình thức</th><th>Nghĩa đen</th><th>Nghĩa học được</th></tr></thead>
+      <tbody>
+      <tr><td>Chủ cách</td><td class="grk">τὸ ποιεῖν</td><td>"cái việc làm"</td><td>làm (như khái niệm)</td></tr>
+      <tr><td>Sở hữu cách</td><td class="grk">τοῦ ποιεῖν</td><td>"của việc làm"</td><td>của/làm việc... (giới hạn, sau giới từ)</td></tr>
+      <tr><td>Tặng cách</td><td class="grk">τῷ ποιεῖν</td><td>"cho việc làm"</td><td>bằng việc làm, cùng lúc với việc làm</td></tr>
+      <tr><td>Đối cách</td><td class="grk">τὸ ποιεῖν</td><td>"cái việc làm" (làm tân ngữ)</td><td>làm (làm tân ngữ của động từ)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Giới từ + mạo từ + nguyên mẫu (Bài 27)</caption>
+      <thead><tr><th>Khuôn</th><th>Cách</th><th>Nghĩa gốc</th><th>Chuyển sang tiếng Việt</th><th>Ví dụ</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">διὰ τὸ + nguyên mẫu</td><td>đối</td><td>xuyên qua "cái việc"</td><td>vì / nhờ việc...</td><td class="grk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</td></tr>
+      <tr><td class="grk">διὰ τοῦ + nguyên mẫu</td><td>sở hữu</td><td>nhờ "cái việc"</td><td>bằng cách...</td><td class="grk">διὰ τοῦ λέγειν πείθει</td></tr>
+      <tr><td class="grk">ἐν τῷ + nguyên mẫu (hiện tại)</td><td>tặng</td><td>trong "cái việc" đang diễn ra</td><td>khi đang..., trong lúc...</td><td class="grk">ἐν τῷ φεύγειν ἐκραύγαζεν</td></tr>
+      <tr><td class="grk">ἐν τῷ + nguyên mẫu (aorist)</td><td>tặng</td><td>trong "cái việc" đã xong</td><td>sau khi...</td><td class="grk">ἐν τῷ βασιλεῦσαι Κέκροπα</td></tr>
+      <tr><td class="grk">ἐπὶ τῷ + nguyên mẫu</td><td>tặng</td><td>dựa trên "cái việc"</td><td>với điều kiện là..., sau khi đã...</td><td class="grk">ἐπὶ τῷ νικᾶν ἀνεχώρησεν</td></tr>
+      <tr><td class="grk">μετὰ τὸ + nguyên mẫu</td><td>đối</td><td>sau "cái việc"</td><td>sau khi...</td><td class="grk">μετὰ τὸ ἀνοῖξαι ἔφυγον</td></tr>
+      <tr><td class="grk">μετὰ τοῦ + nguyên mẫu</td><td>sở hữu</td><td>cùng với "cái việc"</td><td>kèm theo việc..., đồng thời...</td><td class="grk">μετὰ τοῦ γελᾶν</td></tr>
+      <tr><td class="grk">πρὸς τὸ + nguyên mẫu</td><td>đối</td><td>hướng về "cái việc"</td><td>cho để..., nhằm việc...</td><td class="grk">πρὸς τὸ ἴχνος λαβεῖν</td></tr>
+      <tr><td class="grk">πρό / ἕνεκα / ὑπὲρ τοῦ + nguyên mẫu</td><td>sở hữu</td><td>trước / vì "cái việc"</td><td>để..., cho khỏi...</td><td class="grk">ὑπὲρ τοῦ σῴζειν τοὺς παῖδας</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Chủ ngữ bên trong nguyên mẫu: đối cách (Bài 27)</caption>
+      <thead><tr><th>Ví dụ</th><th>Chủ ngữ trong nguyên mẫu</th><th>Nghĩa</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ἐν τῷ τὸν πατέρα ἀπαγγεῖλαι πάντες ἔφυγον.</td><td><span class="grk">τὸν πατέρα</span></td><td>Khi cha báo tin, mọi người đều bỏ trốn.</td></tr>
+      <tr><td class="grk">διὰ τὸ τοὺς θεοὺς οὕτω βουλεύειν θαυμάζομεν.</td><td><span class="grk">τοὺς θεούς</span></td><td>Vì các thần bàn tính thế đấy, ta hết sức ngưỡng mộ.</td></tr>
+      <tr><td class="grk">ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι.</td><td><span class="grk">τοῖς θεοῖς</span> (tặng cách của động từ chính, kéo lên làm chủ thể)</td><td>Các thần quyết định chiếm lấy các thành.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Bẫy mạo từ phân tách (hyperbaton).</strong> <span class="grk">τὸ</span> và nguyên mẫu có thể bị vài từ ném vào giữa: đừng gắn mạo từ với danh từ ngay sau nó mà quét tìm nguyên mẫu trước khi phán xét. Thời của nguyên mẫu vẫn đọc theo thời tương đối: hiện tại "khi đang..." (<span class="grk">ἐν τῷ φεύγειν ἐκραύγαζεν</span>), aorist "sau khi..." (<span class="grk">ἐν τῷ βασιλεῦσαι Κέκροπα</span>).</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>10. Tự kiểm tra</h2>
+      <details>
+        <summary>Tam thể <span class="grk">λύσας / λύσαι / λῦσαι</span> – phân biệt bằng gì?</summary>
+        <p>Ba dạng cùng gốc <span class="grk">λυσ-</span>: phân từ aorist chủ động "kẻ đã cởi" (đuôi <span class="grk">-ας</span>, accent trắc); optative "cởi vậy thì" (<span class="grk">-σαι</span> trắc); nguyên mẫu "một lần cởi" (<span class="grk">-σαι</span> tròn). Bóc từ phải sang trái: thấy mạo từ hoặc danh từ chia khớp phía sau là phân từ; thấy <span class="grk">ἄν</span> hoặc <span class="grk">εἴθε</span> là optative; thấy động từ dẫn phía trước là nguyên mẫu.</p>
+      </details>
+      <details>
+        <summary><span class="grk">λάβων</span> hay <span class="grk">λαβών</span> – khác nhau ở đâu?</summary>
+        <p>Cùng ba chữ, khác mỗi vị trí accent: hiện tại chủ động "kẻ đang lấy" (accent trên thân từ <span class="grk">λάβ-</span>) vs aorist chủ động "sau khi lấy" (accent trơn trên <span class="grk">-ών</span>). Hỏi đồng hồ: hành động cùng lúc động từ chính thì <span class="grk">λάβων</span>, trước động từ chính thì <span class="grk">λαβών</span>.</p>
+      </details>
+      <details>
+        <summary>Khi nào phải dùng sở hữu cách tuyệt đối thay vì phân từ tình huống?</summary>
+        <p>Khi chủ thể của phân từ <strong>khác</strong> chủ thể câu chính: <span class="grk">Ἀλεξάνδρου ὄντος</span> "Alexandros là (vua)" – người đi xuống là kẻ khác. Trùng chủ thể thì dùng phân từ tình huống chủ cách: <span class="grk">ἰδὼν τὸν λύκον ὁ κύων ὥρμησεν</span> – cùng con chó vừa thấy vừa lao.</p>
+      </details>
+      <details>
+        <summary>"Đi để làm gì" – vì sao không dịch kiểu Anh <em>come to see</em> bằng nguyên mẫu?</summary>
+        <p>Hy Lạp <em>không dùng</em> nguyên mẫu mục đích sau động từ chuyển động. Cửa đúng là phân từ tương lai (<span class="grk">ἀφίκοντο δεησόμενοι</span> "họ đến để xin") hoặc mệnh đề mục đích <span class="grk">ἵνα</span> + giả định (<span class="grk">ἵνα μὴ φανῶσιν</span>). Sau động từ chuyển động, <span class="grk">ὡς</span> + nguyên mẫu cũng có thể mang nghĩa mục đích: <span class="grk">ἦλθεν ὡς ἰδεῖν</span>.</p>
+      </details>
+      <details>
+        <summary><span class="grk">ἐν τῷ</span> + nguyên mẫu hiện tại vs aorist – đọc khác nhau thế nào?</summary>
+        <p>Hiện tại: "khi đang..., trong lúc..." (<span class="grk">ἐν τῷ φεύγειν ἐκραύγαζεν</span>); aorist: "sau khi..." (<span class="grk">ἐν τῷ βασιλεῦσαι Κέκροπα</span>). Cùng một khuôn, thời tương đối quyết định; chủ ngữ bên trong đứng đối cách (<span class="grk">τὸν πατέρα ἀπαγγεῖλαι</span>).</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>11. Nguồn đối chiếu</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink và de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, các mục <em>Participles</em>, <em>Infinitives</em>, <em>Genitive Absolute</em>, <em>Indirect Speech</em>, <em>Articular Infinitive</em>.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, ấn bản 2, các phần <em>Partizipien</em>, <em>Infinitivkonstruktionen</em>, <em>Genitivus absolutus</em>, <em>Indirekte Rede</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, các mục <em>The Participle</em>, <em>Genitive Absolute</em>, <em>The Infinitive</em>, <em>Infinitive with the Article</em>.</li>
+        <li>Bảng thuật ngữ của portal: <a href="../terminology.html">"phân từ (participle)", "nguyên mẫu (infinitive)", "nguyên mẫu có mạo từ (articular infinitive)", "thời tương đối"</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Phân từ &amp; nguyên mẫu – Ngữ pháp tóm lược – Graecum VN – Biên soạn bởi Trần Quốc Tân – Nội dung CC BY-SA 4.0. Khi trích dẫn hoặc tái sử dụng, ghi công: <em>"Graecum VN - Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="../grammar.html">← Ngữ pháp tóm lược</a> · <a href="../index.html">← Về portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>
