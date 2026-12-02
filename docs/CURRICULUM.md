@@ -14,7 +14,7 @@
 ## Trạng thái biên soạn (cập nhật tháng 12/2026)
 
 - ✅ **Graecum I đã xuất bản trọn vẹn:** Bài 1–24 + bài bổ sung 09b + Ôn tập #1–#5.
-- ✅ **Graecum II đang tiến hành:** Bài 25–28 đã xuất bản (bắt đầu từ "Đọc sâu" Platon và Lukian); tiếp theo là Bài 29 + Ôn tập #6.
+- ✅ **Graecum II đang tiến hành:** Bài 25–29 + Ôn tập #6 đã xuất bản (Bài 29: bài thơ đầu tiên của khoá, Babrius choliambic); tiếp theo là Bài 30.
 - 🔄 **Bản tiếng Anh** (portal riêng `en/`): Bài 1–16 + 09b đã dịch đủ, tiếp tục song song cùng lớp tiếng Việt.
 - 📋 Bài 30–48: theo lộ trình dưới đây.
 
@@ -67,8 +67,8 @@ Trong hai bảng dưới đây: ✅ = đã xuất bản, 📋 = trong kế hoạ
 | 26 ✅ | Mệnh đề kết quả (ὥστε); tường thuật với ὡς | Hypothesis zur Antigone; Aesop 143 |
 | 27 ✅ | Nguyên mẫu có mạo từ (articular infinitive) II | Apollodor 3,10; 3,14 |
 | 28 ✅ | Đọc sâu: văn mô tả & lập luận (Plato) | Platon, Politeia 369d–372d; Lukian, Deorum dialogi 4 |
-| 29 📋 | Mệnh đề sợ hãi/nỗ lực (μή, ὅπως); mệnh lệnh gián tiếp | Aesop 282; Euripides, Frg. TrGF 360 |
-| Ôn tập #6 📋 | **Ôn tập #6 – Bài 25–29** (Wiederholung): tóm tắt ngữ pháp chính; bảng tổng quan; file import Anki (`.apkg` + `vocab/anki-25-29.txt`); chiến lược ôn tập nhóm | – |
+| 29 ✅ | Mệnh đề sợ hãi/nỗ lực (μή, ὅπως); mệnh lệnh gián tiếp | Babrius 4 = Perry 282; Euripides, Erechtheus F 360 (qua Lycurgus, Leocrates 100–101) |
+| Ôn tập #6 ✅ | **Ôn tập #6 – Bài 25–29** (Wiederholung): tóm tắt ngữ pháp chính; bảng tổng quan; file import Anki (`.apkg` + `vocab/anki-25-29.txt`); chiến lược ôn tập nhóm | – |
 | 30 📋 | Văn phong câu dài tuần hoàn (periodic style); tu từ quyền lực | Platon, Gorgias 483a–484c; Plutarch, Alexander 12 |
 | 31 📋 | Câu điều kiện II (phản thực); hệ thống ἄν toàn diện | Platon, Kriton 44b–c; 47a–d; Apologie 33a–b |
 | 32 📋 | Koine & tiếng Hy Lạp Kinh Thánh I: đối chiếu với Attic | Evangelium nach Markus 10,17–22; Polyainos 1,16 |
