@@ -776,6 +776,32 @@
       ],
       "status": "published",
       "rev": 1
+    },
+    {
+      "id": "29-fear-effort-indirect-commands",
+      "num": 29,
+      "level": "graecum-2",
+      "title": "Mệnh đề sợ hãi và mệnh đề nỗ lực (μή, ὅπως); mệnh lệnh gián tiếp (Babrius 4; Euripides, Erechtheus F 360)",
+      "topics": [
+        "mở màn: ba mệnh đề quanh ý chí – mệnh đề sợ hãi, mệnh đề nỗ lực, mệnh lệnh gián tiếp; từ mệnh đề mục đích (Bài 16, 25) đến \"e rằng\" và \"làm sao cho\"",
+        "mệnh đề sợ hãi (fear clause): μή + thức giả định (nhịp thì chính) hoặc thức cầu mong (nhịp thì phụ) sau các động từ sợ; μὴ οὐ = \"e rằng... không\", không triệt tiêu nhau; biến thể ὅπως μή / ὥς μή; Latin corner: timeō nē",
+        "mệnh đề nỗ lực (effort clause): ὅπως + tương lai chỉ định sau các động từ chăm lo, phòng bị (σπουδάζω, φυλάττομαι, παρασκευάζω, ἐπιμέλομαι...); ὅπως μή phủ định; đối chiếu mệnh đề sợ và mệnh đề nỗ lực cùng liên từ nhưng khác động từ dẫn",
+        "mệnh lệnh gián tiếp: ἵνα/ὅπως + giả định (thì chính) / cầu mong (thì phụ); κελεύω / ἐντέλλομαι / παραγγέλλω + đối cách + nguyên mẫu (Bài 18); câu hỏi gián tiếp ἄν + cầu mong",
+        "bảng tổng hợp \"một μή ba đời, một ὅπως ba vai\": phủ định ý chí – cấm mệnh lệnh – mở mệnh đề sợ; mục đích – nỗ lực – sợ; nhịp thì chính/phụ theo sự hòa phối thì–thức",
+        "đọc thơ lần đầu: choliambic (scazon, \"chân iamb què\"), trọng âm ≠ nhấn nhịp, elision đọc trọn, câu chạy qua dòng (enjambment), luyện đọc to ba bước",
+        "chiến lược đọc: thơ ngắn (Babrius) và diễn thuyết kịch trích qua văn xuôi (Euripides qua Lycurgus): tách khung kể chuyện và lời thoại kịch, số kép τὼ στρατοπέδω, công thức cầu nguyện εἴθε + cầu mong",
+        "bài đọc 1: Babrius, Mythiambi 4 = Perry 282 – người thợ câu và đàn cá (một khối 8 dòng choliambic C1–C8: βεβλήκει, ἀνείλετʼ· ὄψου, ὑπεξέδυνε δικτύου πολυτρήτου, ἀγρευθεὶς... ἡπλώθη, τὸ μικρὸν εἶναι, σπανίως ἴδοις ἂν)",
+        "bài đọc 2: Euripides, Erechtheus F 360 (TrGF/Kannicht) qua Lycurgus, Against Leocrates 100–101 – Praxithea hiến con (5 khối, 24 câu C1–C24: ἠρώτα τί ποιῶν ἂν νίκην λάβοι, εἰ θύσειε... κρατήσειν, τὼ στρατοπέδω, αὐτόχθονες δʼ ἔφυμεν, θάνατον προταρβοῦσʼ, τὴν οὐκ ἐμὴν πλὴν ἢ φύσει, οὐκ ἔσθʼ ὅπως οὐ τήνδʼ ἐγὼ σώσω πόλιν, εἴθε... φιλοῖεν)",
+        "từ vựng 18 từ (★15): ἁλιεύς, σαγήνη, λεπτός, βυθός, δίκτυον, ἀγρεύω, ὑπεκδύνω, σωτήριον, δόξα, ἐκφεύγω, κίνδυνος, προταρβέω, χάρις, αὐτόχθων, ῥύομαι; từ cũ về đúng chỗ: θύω (Bài 25), νικάω (Bài 18), ἀμφισβητέω (Bài 20)",
+        "cặp dễ nhầm 11 hàng: μὴ οὐ / μή; φοβοῦμαι μὴ ἔλθῃ / mệnh lệnh μὴ ἔλθῃ; ὅπως + tương lai / ὅπως + giả định; ba vai của ὅπως; ἵνα theo nhịp thì; εἰ θύσειε gián tiếp / εἰ θύσῃ trực tiếp; τὼ στρατοπέδω / τὸ στρατόπεδον; εἴθε + cầu mong / cầu mong + ἄν; οὐκ ἔσθʼ ὅπως οὐ; προταρβέω / φοβοῦμαι; δόξα \"vinh quang\" / δόξα \"ý kiến\"",
+        "bài tập 6: gán mệnh đề (sợ/nỗ lực/mệnh lệnh gián tiếp), dịch cặp μὴ οὐ tối giản, tách lời thần khỏi khung kể (C3), chọn dạng động từ theo nhịp thì, đọc thơ và gán hai bị động (C5), đặt câu và đổi nhịp thì phụ"
+      ],
+      "reading": [
+        "Babrius, Mythiambi 4 = Perry 282 (bản tiếng Hy Lạp theo bản Perry, Loeb Babrius and Phaedrus, 1936, public domain, qua bản chép mythfolklore.net)",
+        "Euripides, Erechtheus F 360 (TrGF/Kannicht), qua Lycurgus, Against Leocrates §§100–101 (bản tiếng Hy Lạp Perseus, public domain)"
+      ],
+      "status": "published",
+      "rev": 1
     }
   ]
 }
