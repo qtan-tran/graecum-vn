@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biến cách I &amp; II – Ngữ pháp tóm lược – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Biến cách I &amp; II – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Hai họ biến cách lớn nhất tiếng Hy Lạp</strong>: nhóm o (biến cách II) với mạo từ <span class="grk">ὁ, ἡ, τό</span>, và nhóm a (biến cách I). Lớp của ta học nhóm o trước ở Bài 1; nhóm a được các bài giới thiệu từng phần (như <span class="grk">ἡ θάλασσα</span>, <span class="grk">ἡ γῆ</span> được ghi "chưa học" ở Bài 1) – trang này gom đủ bảng của cả hai để tra và tự ôn.</p>
+        <p>Đối chiếu bài giảng: <a href="../lessons/01-foundations/index.html">Bài 1 (nhóm o, mạo từ giống đực, tặng cách sở hữu)</a> · <a href="../lessons/02-verbs-present-vocative/index.html">Bài 2 (hô cách)</a> · <a href="../lessons/09-adjectives-two-three-endings-adverbs/index.html">Bài 9 (tính từ ba đuôi, trạng từ)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Mục lục">
+      <h2>Mục lục</h2>
+      <ul>
+        <li><a href="#start">1. Mạo từ &amp; cách nhận diện</a></li>
+        <li><a href="#o">2. Nhóm o: đực &amp; trung</a></li>
+        <li><a href="#a">3. Nhóm a dài: α &amp; η</a></li>
+        <li><a href="#short">4. Nhóm a ngắn &amp; đực nhóm a</a></li>
+        <li><a href="#adj">5. Tính từ khớp theo giống</a></li>
+        <li><a href="#quiz">6. Tự kiểm tra</a></li>
+        <li><a href="#sources">7. Nguồn đối chiếu</a></li>
+      </ul>
+    </nav>
+
+    <section id="start">
+      <h2>1. Mạo từ &amp; cách nhận diện</h2>
+      <p class="section-lead"><strong>Mạo từ là tấm hộ chiếu của danh từ</strong>: nó cho biết giống (đực/cái/trung), số và cách. Học từ mới luôn kèm mạo từ, ví dụ <span class="grk">ἡ ἀγορά, ἀγορᾶς</span> – nhìn <span class="grk">ἡ</span> là biết giống cái, nhìn đuôi sở hữu cách là biết thuộc họ nào.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Mạo từ – số ít</caption>
+      <thead><tr><th>Cách</th><th>Giống đực (m.)</th><th>Giống cái (f.)</th><th>Giống trung (n.)</th></tr></thead>
+      <tbody>
+      <tr><th>Chủ cách (Nom.)</th><td><span class="grk">ὁ</span></td><td><span class="grk">ἡ</span></td><td><span class="grk">τό</span></td></tr>
+      <tr><th>Sở hữu cách (Gen.)</th><td><span class="grk">τοῦ</span></td><td><span class="grk">τῆς</span></td><td><span class="grk">τοῦ</span></td></tr>
+      <tr><th>Tặng cách (Dat.)</th><td><span class="grk">τῷ</span></td><td><span class="grk">τῇ</span></td><td><span class="grk">τῷ</span></td></tr>
+      <tr><th>Đối cách (Acc.)</th><td><span class="grk">τόν</span></td><td><span class="grk">τήν</span></td><td><span class="grk">τό</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Mạo từ – số nhiều</caption>
+      <thead><tr><th>Cách</th><th>Giống đực (m.)</th><th>Giống cái (f.)</th><th>Giống trung (n.)</th></tr></thead>
+      <tbody>
+      <tr><th>Chủ cách (Nom.)</th><td><span class="grk">οἱ</span></td><td><span class="grk">αἱ</span></td><td><span class="grk">τά</span></td></tr>
+      <tr><th>Sở hữu cách (Gen.)</th><td><span class="grk">τῶν</span></td><td><span class="grk">τῶν</span></td><td><span class="grk">τῶν</span></td></tr>
+      <tr><th>Tặng cách (Dat.)</th><td><span class="grk">τοῖς</span></td><td><span class="grk">ταῖς</span></td><td><span class="grk">τοῖς</span></td></tr>
+      <tr><th>Đối cách (Acc.)</th><td><span class="grk">τούς</span></td><td><span class="grk">τάς</span></td><td><span class="grk">τά</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Trước danh từ, dạng có dấu sắc của bảng đổi thành dấu huyền: <span class="grk">τὸν λόγον</span>, <span class="grk">τὴν ἀγοράν</span>, <span class="grk">τὰ ἔργα</span>. Hô cách không có mạo từ: <span class="grk">ὦ ἄνθρωπε</span>.</p>
+      <div class="tipp">
+        <p><strong>Hai họ lớn.</strong> Danh từ đực và trung chia <strong>nhóm o (o-declension, biến cách II)</strong>: đực kết thúc <span class="grk">-ος</span>, trung kết thúc <span class="grk">-ον</span>. Danh từ cái (và một số đực) chia <strong>nhóm a (a-declension, biến cách I)</strong>: kết thúc <span class="grk">-α</span> hoặc <span class="grk">-η</span>. Số nhiều của nhóm a dùng một bộ đuôi cho cả đực lẫn cái: <span class="grk">-αι, -ων, -αις, -ας</span>; số nhiều của nhóm o mới chia theo đuôi <span class="grk">-οι/-α</span>.</p>
+      </div>
+    </section>
+
+    <section id="o">
+      <h2>2. Nhóm o: đực &amp; trung</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ὁ δῆμος</span> <small>cộng đồng, dân</small></h3>
+          <p class="stem">Thân từ <span class="grk">δημο-</span></p>
+          <p>Hô cách bỏ đuôi, giữ thân: <span class="grk">ὦ δῆμε</span>. So sánh với <span class="grk">ὁ ἄνθρωπος</span> (Bài 1) – cùng một bộ đuôi. Danh từ <span class="grk">ὁ θεός</span>, <span class="grk">ὁ ἵππος</span>, <span class="grk">ὁ οἶκος</span> cũng chia như bảng này.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">ὁ δῆμος</span></td><td><span class="grk">οἱ δῆμοι</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τοῦ δήμου</span></td><td><span class="grk">τῶν δήμων</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῷ δήμῳ</span></td><td><span class="grk">τοῖς δήμοις</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὸν δῆμον</span></td><td><span class="grk">τοὺς δήμους</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ δῆμε</span></td><td><span class="grk">ὦ δῆμοι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">τὸ ἔργον</span> <small>việc, công việc</small></h3>
+          <p class="stem">Thân từ <span class="grk">ἐργο-</span></p>
+          <p>Giống trung luôn có chủ cách = đối cách = hô cách. Số nhiều mượn đuôi <span class="grk">-α</span> của biến cách I – một trong hai chỗ hai họ "bắt tay" nhau (chỗ còn lại: sở hữu cách số nhiều <span class="grk">-ων</span>).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">τὸ ἔργον</span></td><td><span class="grk">τὰ ἔργα</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τοῦ ἔργου</span></td><td><span class="grk">τῶν ἔργων</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῷ ἔργῳ</span></td><td><span class="grk">τοῖς ἔργοις</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὸ ἔργον</span></td><td><span class="grk">τὰ ἔργα</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ ἔργον</span></td><td><span class="grk">ὦ ἔργα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Dấu trọng âm.</strong> Danh từ có dấu sắc ở âm tiết cuối (như <span class="grk">ὁ θεός</span>) giữ dấu huyền ở những dạng có đuôi dài không chịu dấu mũ: <span class="grk">τοῦ θεοῦ</span> nhưng <span class="grk">τὸν θεόν</span>. Sở hữu cách số nhiều của nhóm o viết <span class="grk">-ων</span> không dấu: <span class="grk">τῶν δήμων</span>, <span class="grk">τῶν ἔργων</span>; riêng từ dấu sắc ở cuối như <span class="grk">θεός</span> co thành <span class="grk">θεῶν</span> mang dấu mũ. Riêng nhóm a, sở hữu cách số nhiều luôn là <span class="grk">-ῶν</span> có dấu mũ: <span class="grk">ἡμερῶν</span>, <span class="grk">θαλαττῶν</span>.</p>
+      </div>
+    </section>
+
+    <section id="a">
+      <h2>3. Nhóm a dài: α &amp; η</h2>
+      <p class="section-lead">Đuôi sở hữu cách số ít quyết định bạn thấy <span class="grk">-ης</span> hay <span class="grk">-ας</span>: sau <span class="grk">ε, ι, ρ</span> thì α giữ nguyên (<span class="grk">ἡ ἡμέρας, τῆς οἰκίας, τῆς ἀγορᾶς</span>); sau phụ âm khác thì α đổi thành η (<span class="grk">τῆς θαλάττης, τῆς δόξης</span>). Tặng cách số ít luôn là <span class="grk">ᾳ/ῃ</span> với iota hạ ký.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ἡ θάλασσα</span> <small>biển</small></h3>
+          <p class="stem">Thân từ <span class="grk">θαλαττ-</span></p>
+          <p>Số nhiều trở về α thuần: <span class="grk">θαλάτται, θαλαττῶν, θαλάτταις</span>. Cùng kiểu: <span class="grk">ἡ γλῶσσα, γλώσσης</span> (môi σσ kép), <span class="grk">ἡ θάλαττα</span> (biến thể chính tả).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">ἡ θάλασσα</span></td><td><span class="grk">αἱ θαλάτται</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τῆς θαλάττης</span></td><td><span class="grk">τῶν θαλαττῶν</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῇ θαλάττῃ</span></td><td><span class="grk">ταῖς θαλάτταις</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὴν θάλατταν</span></td><td><span class="grk">τὰς θαλάττας</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ θάλασσα</span></td><td><span class="grk">ὦ θαλάτται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ ἡμέρα</span> <small>ngày</small></h3>
+          <p class="stem">Thân từ <span class="grk">ἡμερ-</span></p>
+          <p>α đứng sau ρ nên giữ nguyên suốt số ít. Cùng kiểu: <span class="grk">ἡ οἰκία, οἰκίας</span> (sau ι), <span class="grk">ἡ ἀγορά, ἀγορᾶς</span> (sau ρ, đuôi mang dấu mũ).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">ἡ ἡμέρα</span></td><td><span class="grk">αἱ ἡμέραι</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τῆς ἡμέρας</span></td><td><span class="grk">τῶν ἡμερῶν</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῇ ἡμέρᾳ</span></td><td><span class="grk">ταῖς ἡμέραις</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὴν ἡμέραν</span></td><td><span class="grk">τὰς ἡμέρας</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ ἡμέρα</span></td><td><span class="grk">ὦ ἡμέραι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ δόξα</span> <small>danh tiếng, ý kiến</small></h3>
+          <p class="stem">Thân từ <span class="grk">δοξ-</span></p>
+          <p>Thân từ <span class="grk">δοξ-</span> (κ + σ hàn thành ξ). Cùng kiểu: <span class="grk">ἡ γνώμη, γνώμης</span> (thân từ γνώμεν- rụng ν trước σ).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">ἡ δόξα</span></td><td><span class="grk">αἱ δόξαι</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τῆς δόξης</span></td><td><span class="grk">τῶν δοξῶν</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῇ δόξῃ</span></td><td><span class="grk">ταῖς δόξαις</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὴν δόξαν</span></td><td><span class="grk">τὰς δόξας</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ δόξα</span></td><td><span class="grk">ὦ δόξαι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="short">
+      <h2>4. Nhóm a ngắn &amp; đực nhóm a</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ἡ γῆ</span> <small>đất, mặt đất</small></h3>
+          <p class="stem">Thân từ <span class="grk">γῆ-</span></p>
+          <p>Họ a ngắn: α dài của giai đoạn sớm rút thành η trong Attic, nhưng số nhiều còn giữ α cũ: <span class="grk">γαί, γάς</span>. Học theo từng dạng, đừng suy đoán: <span class="grk">ἡ γῆ, γῆς, γῇ, γῆν</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">ἡ γῆ</span></td><td><span class="grk">αἱ γαί</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τῆς γῆς</span></td><td><span class="grk">τῶν γῶν</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῇ γῇ</span></td><td><span class="grk">ταῖς γαῖς</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὴν γῆν</span></td><td><span class="grk">τὰς γάς</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ γῆ</span></td><td><span class="grk">ὦ γαί</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ὁ νεανίας</span> <small>người trẻ</small></h3>
+          <p class="stem">Thân từ <span class="grk">νεανι-</span></p>
+          <p>Danh từ giống đực cũng có thể thuộc nhóm a – mạo từ <span class="grk">ὁ</span> tiết lộ giống, còn đuôi <span class="grk">-ας/-ης</span> tiết lộ họ. Cùng kiểu: <span class="grk">ὁ μαθητής, μαθητοῦ</span>, <span class="grk">ὁ στρατιώτης, στρατιώτου</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">ὁ νεανίας</span></td><td><span class="grk">οἱ νεανίαι</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">τοῦ νεανίου</span></td><td><span class="grk">τῶν νεανιῶν</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">τῷ νεανίᾳ</span></td><td><span class="grk">τοῖς νεανίαις</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">τὸν νεανίαν</span></td><td><span class="grk">τοὺς νεανίας</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">ὦ νεανία</span></td><td><span class="grk">ὦ νεανίαι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Nhận diện đực nhóm a.</strong> Quy tắc nhanh: mạo từ là <span class="grk">ὁ</span> mà đuôi chủ cách là <span class="grk">-ας/-ης</span> thì thuộc nhóm a; đuôi <span class="grk">-ος</span> thì thuộc nhóm o. Sở hữu cách luôn phân xử dứt khoát: <span class="grk">τοῦ νεανίου</span> (nhóm a) vs <span class="grk">τοῦ δήμου</span> (nhóm o).</p>
+      </div>
+    </section>
+
+    <section id="adj">
+      <h2>5. Tính từ khớp theo giống</h2>
+      <p class="section-lead">Tính từ "một đuôi chủ đề" dùng thẳng hai họ vừa học: đực nhóm o, cái nhóm a, trung nhóm o. Bảng dưới là <span class="grk">σοφός</span> (khôn ngoan) – khuôn của Bài 9. Hô cách: <span class="grk">ὦ σοφέ</span>.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">σοφός, σοφή, σοφόν</span> <small>khôn ngoan</small></h3>
+          <div class="table-wrap">
+          <table>
+          <caption>Số ít</caption>
+          <thead><tr><th>Cách</th><th>Giống đực (m.)</th><th>Giống cái (f.)</th><th>Giống trung (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">σοφός</span></td><td><span class="grk">σοφή</span></td><td><span class="grk">σοφόν</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">σοφοῦ</span></td><td><span class="grk">σοφῆς</span></td><td><span class="grk">σοφοῦ</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">σοφῷ</span></td><td><span class="grk">σοφῇ</span></td><td><span class="grk">σοφῷ</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">σοφόν</span></td><td><span class="grk">σοφήν</span></td><td><span class="grk">σοφόν</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">σοφέ</span></td><td><span class="grk">σοφή</span></td><td><span class="grk">σοφόν</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <div class="table-wrap">
+          <table>
+          <caption>Số nhiều</caption>
+          <thead><tr><th>Cách</th><th>Giống đực (m.)</th><th>Giống cái (f.)</th><th>Giống trung (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Chủ cách</th><td><span class="grk">σοφοί</span></td><td><span class="grk">σοφαί</span></td><td><span class="grk">σοφά</span></td></tr>
+          <tr><th>Sở hữu cách</th><td><span class="grk">σοφῶν</span></td><td><span class="grk">σοφῶν</span></td><td><span class="grk">σοφῶν</span></td></tr>
+          <tr><th>Tặng cách</th><td><span class="grk">σοφοῖς</span></td><td><span class="grk">σοφαῖς</span></td><td><span class="grk">σοφοῖς</span></td></tr>
+          <tr><th>Đối cách</th><td><span class="grk">σοφούς</span></td><td><span class="grk">σοφάς</span></td><td><span class="grk">σοφά</span></td></tr>
+          <tr><th>Hô cách</th><td><span class="grk">σοφοί</span></td><td><span class="grk">σοφαί</span></td><td><span class="grk">σοφά</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <p>Cùng khuôn: <span class="grk">ἀγαθός, ἀγαθή, ἀγαθόν</span> (tốt), <span class="grk">μικρός, μικρά, μικρόν</span> (nhỏ). Tính từ chỉ cần một bảng σοφός là chạm được hầu hết từ điển, vì phần đực/trung đã là nhóm o quen thuộc.</p>
+    </section>
+
+    <section id="quiz">
+      <h2>6. Tự kiểm tra</h2>
+      <details>
+        <summary>Cho <span class="grk">τῆς ἡμέρας</span>, hãy suy ra tặng cách số nhiều.</summary>
+        <p>Thân từ <span class="grk">ἡμερ-</span> + đuôi <span class="grk">-αις</span> = <span class="grk">ταῖς ἡμέραις</span>. Iota hạ ký chỉ xuất hiện ở tặng cách số ít; số nhiều không có.</p>
+      </details>
+      <details>
+        <summary>Vì sao <span class="grk">ὁ νεανίας</span> thuộc nhóm a dù mang mạo từ đực?</summary>
+        <p>Biến cách gắn với <strong>thân từ</strong>, không phải với giống. Thân <span class="grk">νεανι-</span> kết thúc bằng nguyên âm a nên lấy đuôi nhóm a; giống đực chỉ quyết định mạo từ <span class="grk">ὁ</span> và việc dịch "người/món/việc" như thế nào.</p>
+      </details>
+      <details>
+        <summary>Điền: <span class="grk">τὸν ____, τῶν ____, τὰ ____</span> của <span class="grk">τὸ ἔργον</span>.</summary>
+        <p><span class="grk">τὸν ἔργον, τῶν ἔργων, τὰ ἔργα</span>. Giống trung: chủ = đối = hô; số nhiều mượn đuôi <span class="grk">-α</span>.</p>
+      </details>
+      <details>
+        <summary>Phân tích <span class="grk">σοφόν</span> trong <span class="grk">τὸν σοφὸν ἄνθρωπον</span> và <span class="grk">τὸ σοφὸν ἔργον</span>.</summary>
+        <p>Cả hai đều là đối cách số ít; <span class="grk">σοφόν</span> đực trong <span class="grk">τὸν σοφὸν ἄνθρωπον</span> vì tính từ khớp giống với danh từ; trung trong <span class="grk">τὸ σοφὸν ἔργον</span>. Dạng chữ giống nhau, giống khác nhau – mạo từ và danh từ quyết định.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>7. Nguồn đối chiếu</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink và de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, chương danh từ, các mục về first &amp; second declension.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, ấn bản 2, các phần <em>1. Deklination</em> và <em>2. Deklination</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, các mục <em>First Declension</em> và <em>Second Declension</em>.</li>
+        <li>Bảng thuật ngữ của portal: <a href="../terminology.html">định nghĩa "biến cách / hệ biến cách (declension)"</a> và tương ứng Latin 1, 2, 3.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Biến cách I &amp; II – Ngữ pháp tóm lược – Graecum VN – Biên soạn bởi Trần Quốc Tân – Nội dung CC BY-SA 4.0. Khi trích dẫn hoặc tái sử dụng, ghi công: <em>"Graecum VN - Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="../grammar.html">← Ngữ pháp tóm lược</a> · <a href="../index.html">← Về portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>
