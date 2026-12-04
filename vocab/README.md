@@ -4,16 +4,18 @@ Từ vựng trọng tâm của **Lesson 1–24**, trích từ mục "Từ vựng
 
 | File | Nội dung |
 | --- | --- |
-| `vocab-01-10.tsv` | 186 dòng từ vựng, TSV (UTF-8, tab-separated) – xem chi tiết cột bên dưới |
-| `anki-01-05.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #1** (Bài 1–5): 114 thẻ (102 từ + 12 **thẻ chia dạng**) |
-| `anki-06-10.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #2** (Bài 6–10): 84 thẻ (69 từ + 15 **thẻ chia dạng**) |
+| `vocab-01-10.tsv` | 197 dòng từ vựng, TSV (UTF-8, tab-separated) – xem chi tiết cột bên dưới |
+| `anki-01-05.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #1** (Bài 1–5): 116 thẻ (104 từ + 12 **thẻ chia dạng**) |
+| `anki-06-10.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #2** (Bài 6–10): 93 thẻ (78 từ + 15 **thẻ chia dạng**) |
 | `vocab-11-15.tsv` | 111 dòng (96 từ + 15 **thẻ chia dạng**), TSV (UTF-8, tab-separated) – cùng định dạng 8 cột như `vocab-01-10.tsv` |
 | `anki-11-15.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #3** (Bài 11–15): 111 thẻ (96 từ + 15 **thẻ chia dạng**) |
-| `vocab-11-20.tsv` | 216 dòng (từ vựng Bài 11–20: 90 từ mới của Bài 16–20 + 15 **thẻ chia dạng** cộng vào cụm 10 bài 11–20), TSV (UTF-8, tab-separated) – cùng định dạng 8 cột như `vocab-01-10.tsv` |
-| `anki-16-20.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #4** (Bài 16–20): 104 thẻ (89 từ, từ trùng giữa các bài đã gộp + 15 **thẻ chia dạng**) |
+| `vocab-11-20.tsv` | 217 dòng (từ vựng Bài 11–20: 90 từ mới của Bài 16–20 + 15 **thẻ chia dạng** cộng vào cụm 10 bài 11–20), TSV (UTF-8, tab-separated) – cùng định dạng 8 cột như `vocab-01-10.tsv` |
+| `anki-16-20.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #4** (Bài 16–20): 105 thẻ (90 từ, từ trùng giữa các bài đã gộp + 15 **thẻ chia dạng**) |
 | `vocab-21-24.tsv` | 88 dòng (từ vựng Bài 21–24: 72 từ của Bài 21–24 + 15 **thẻ chia dạng**), TSV (UTF-8, tab-separated) – cùng định dạng 8 cột như `vocab-01-10.tsv` |
 | `anki-21-24.txt` | File import Anki (định dạng text đơn giản) cho **Ôn tập #5** (Bài 21–24, kết Graecum I): 87 thẻ (72 từ + 15 **thẻ chia dạng**) |
-| `../tools/gen_anki_deck.py` | Script sinh Anki deck `.apkg` (169 thẻ, từ trùng giữa các bài đã gộp, tag theo bài) từ TSV – thuần thư viện chuẩn Python, không cần cài gói ngoài |
+| `../tools/gen_anki_deck.py` | Script sinh Anki deck `.apkg` (180 thẻ, từ trùng giữa các bài đã gộp, tag theo bài) từ TSV – thuần thư viện chuẩn Python, không cần cài gói ngoài |
+
+Từ vựng bổ sung ngữ pháp (ἡ νῆσος, ἡ βίβλος ở Bài 1; ἡ ἐλπίς, ἡ ἔρις, ἡ χάρις, ὁ πούς ở Bài 7; πᾶς, ἑκών, κάμνω, ἡ κεφαλή, ἡ ῥώμη ở Bài 9; ἄχαρι ở Bài 18 – phát sinh từ các bổ sung ngữ pháp của portal) đã được cộng vào đúng cụm bài của nó.
 
 Deck `.apkg` không commit dạng binary vào repo; thay vào đó được nhúng base64 ngay trong trang bài ôn tập tương ứng, trình duyệt dựng lại file thật khi người đọc bấm tải về (repo vẫn giữ đúng triết lý "toàn text, inspect được").
 
@@ -25,7 +27,7 @@ Deck `.apkg` không commit dạng binary vào repo; thay vào đó được nhú
 python3 tools/gen_anki_deck.py
 ```
 
-Deck `Graecum VN – Graecum I (Bài 1–10)` xuất hiện với 169 thẻ mặt trước là từ Hy Lạp, mặt sau là phiên âm + nghĩa Anh + nghĩa Việt + ghi chú + số bài.
+Deck `Graecum VN – Graecum I (Bài 1–10)` xuất hiện với 180 thẻ mặt trước là từ Hy Lạp, mặt sau là phiên âm + nghĩa Anh + nghĩa Việt + ghi chú + số bài.
 
 Tag gợi ý khi lọc học:
 
@@ -77,7 +79,7 @@ File mới nhất: `anki-21-24.txt` ra cùng **Ôn tập #5** (Bài 21–24, k�
 
 ## Quy ước gộp từ trùng
 
-Từ ôn tập xuất hiện lại ở bài sau (ví dụ ὁ ἐχθρός, -οῦ gặp ở bài 1, 3, 6, 7) được gộp thành **một** thẻ Anki: nội dung giữ theo lần xuất hiện đầu, thẻ mang tag của mọi bài chứa nó. Vì vậy 186 dòng TSV → 169 thẻ. Headword giữ nguyên như trong từng bài giảng (ví dụ bài 1 ghi `θεραπεύω, -ει, -ουσι(ν), -ειν`, bài 2–5 ghi `θεραπεύω` – hai headword khác nhau nên thành hai thẻ riêng).
+Từ ôn tập xuất hiện lại ở bài sau (ví dụ ὁ ἐχθρός, -οῦ gặp ở bài 1, 3, 6, 7) được gộp thành **một** thẻ Anki: nội dung giữ theo lần xuất hiện đầu, thẻ mang tag của mọi bài chứa nó. Vì vậy 197 dòng TSV → 180 thẻ. Headword giữ nguyên như trong từng bài giảng (ví dụ bài 1 ghi `θεραπεύω, -ει, -ουσι(ν), -ειν`, bài 2–5 ghi `θεραπεύω` – hai headword khác nhau nên thành hai thẻ riêng).
 
 ## Sinh lại deck
 

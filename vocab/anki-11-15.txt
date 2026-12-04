@@ -86,7 +86,7 @@
 σός, σή, σόν	<i>sós, sḗ, són</i><br>của ngươi (your (sg.))<br><small>như ἐμός; thường nói σου</small>	graecum-vn graecum-1 bài-15 ưu-tiên
 ἡμέτερος, -α, -ον	<i>hēméteros</i><br>của chúng ta (our)<br><small>thường nói ἡμῶν</small>	graecum-vn graecum-1 bài-15
 ὑμέτερος, -α, -ον	<i>hyméteros</i><br>của các bạn (your (pl.))<br><small>thường nói ὑμῶν</small>	graecum-vn graecum-1 bài-15
-αὐτός, αὐτή, αὐτό	<i>autós, autḗ, autó</i><br>hắn/cô ấy; chính; cùng một (he/she/it; -self; the same)<br><small>ba dụng pháp theo vị trí (mục 6); chia như ἐκεῖνος; sở hữu cách = "của hắn/của cô ấy"</small>	graecum-vn graecum-1 bài-15 ưu-tiên
+αὐτός, αὐτή, αὐτό	<i>autós, autḗ, autó</i><br>hắn/cô ấy; chính; cùng một (he/she/it; -self; the same)<br><small>bốn dụng pháp theo vị trí (mục 6; danh hóa: ὁ αὐτὸς = "cùng một (người) ấy"); krasis: αὑτός = ὁ αὐτὸς, ταὐτό = τὸ αὐτό; chia như ἐκεῖνος; sở hữu cách = "của hắn/của cô ấy"</small>	graecum-vn graecum-1 bài-15 ưu-tiên
 ἑαυτοῦ / ἑαυτῷ / ἑαυτόν	<i>heautoû / heautô(i) / heautón</i><br>chính mình (sở hữu/tặng/đối cách) (of / to / (-self) oneself)<br><small>phản thân ngôi 3; không chủ cách; ngôi 1/2: ἐμαυτοῦ, σεαυτοῦ; sau danh từ = "của chính mình"; dạng co αὑτοῦ dễ lẫn với αὐτοῦ (mục 7)</small>	graecum-vn graecum-1 bài-15 ưu-tiên
 ζητέω	<i>zetéō</i><br>tìm kiếm (seek, look for)<br><small>động từ co -έω (bài 12) + đối cách</small>	graecum-vn graecum-1 bài-15 ưu-tiên
 ἀκολουθέω	<i>akolouthéō</i><br>đi theo, theo sau (follow)<br><small>+ tặng cách (bài 4: như πιστεύω); gốc tiếng Anh "acolyte"</small>	graecum-vn graecum-1 bài-15 ưu-tiên

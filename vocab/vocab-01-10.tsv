@@ -9,6 +9,8 @@ bài	greek	phiên âm	english	tiếng việt	ghi chú	nhóm	ưu tiên
 1	ὁ ἐχθρός, -οῦ	ho echthrós, -oû	the enemy	kẻ thù	đực, nhóm o		0
 1	ἡ θάλασσα, -ης	hē thálassa, -ēs	the sea	biển	cái, nhóm a (chưa học)		0
 1	ἡ γῆ, γῆς	hē gê, gês	the earth	đất, mặt đất	cái, nhóm a (chưa học)		0
+1	ἡ νῆσος, -ου	hē nêsos, -ou	the island	hòn đảo	cái, nhóm o (nữ – đèn hiệu: mạo từ ἡ)		1
+1	ἡ βίβλος, -ου	hē bíblos, -ou	the book	cuốn sách	cái, nhóm o (nữ)		0
 1	θεραπεύω, -ει, -ουσι(ν), -ειν	therapeúō, -ei, -ousi(n), -ein	to worship; to tend, care for, heal	tôn thờ; chăm sóc, chữa	+ đối cách		1
 1	εἶναι, ἐστί(ν), εἰσί(ν)	eînai, estí(n), eisí(n)	to be, is, are	là; có	bất quy tắc		1
 1	δεῖ + nguyên mẫu	deî	it is necessary (one must)	cần phải	một hình duy nhất		1
@@ -135,6 +137,10 @@ bài	greek	phiên âm	english	tiếng việt	ghi chú	nhóm	ưu tiên
 7	ὁ ποιμήν, ποιμένος	ho poimḗn, poiménos	the shepherd	người chăn dê	đực, mẫu -ήν	Danh từ chia thứ ba	0
 7	ὁ ῥήτωρ, ῥήτορος	ho rhḗtōr, rhḗtoros	the orator	nhà hùng biện	đực, mẫu -ωρ	Danh từ chia thứ ba	0
 7	ἡ αἴξ, αἰγός	hē aíx, aigós	the goat	con dê	cái, bất quy tắc nhẹ (bài đọc)	Danh từ chia thứ ba	0
+7	ἡ ἐλπίς, -ίδος	hē elpís, -ídos	the hope	hy vọng	cái, dental: thân ἐλπιδ- chỉ mất dental trước ς (chủ cách ἐλπίς, tặng cách số nhiều ἐλπίσι)	Danh từ chia thứ ba	1
+7	ἡ ἔρις, -ιδος	hē éris, -idos	the strife, quarrel	sự tranh chấp	cái, dental; đối cách số ít -ιν (ngoại lệ): τὴν ἔριν	Danh từ chia thứ ba	0
+7	ἡ χάρις, -ιτος	hē cháris, -itos	grace, favour; gratitude	duyên dáng, ân huệ; lòng biết ơn	cái, dental; đối cách số ít -ιν (ngoại lệ): τὴν χάριν; χάριν ἔχομεν "chúng ta mang lòng biết ơn"	Danh từ chia thứ ba	1
+7	ὁ πούς, τοῦ ποδός	ho poús, toû podós	the foot	bàn chân	đực, chủ cách rút gọn cổ: gốc ποδ- + ς (δ rơi, ο kéo dài thành ου); Latin pēs, pedis	Danh từ chia thứ ba	1
 7	ἡ αὐλή, -ῆς	hē aulḗ, -ês	the farmyard	sân chuồng	cái, nhóm a (bài đọc)	Danh từ nhóm o/a ôn tập	1
 7	ἡ εἰρήνη, -ης	hē eirḗnē, -ēs	the peace	hòa bình	cái, nhóm a (bài 6)	Danh từ nhóm o/a ôn tập	0
 7	ὁ ἐχθρός, -οῦ	ho echthrós, -oû	the enemy	kẻ thù	đực, nhóm o (bài 5)	Danh từ nhóm o/a ôn tập	0
@@ -160,13 +166,18 @@ bài	greek	phiên âm	english	tiếng việt	ghi chú	nhóm	ưu tiên
 9	σώφρων, σῶφρον (2 đuôi, thân ν)	sṓphrōn	moderate, self-controlled	điều độ, biết tự chủ			1
 9	μέλας, μέλαινα, μέλαν (3 đuôi)	mélas	black	đen			1
 9	μέγας, μεγάλη, μέγα (bất quy tắc)	mégas	big, great, large	to, lớn			1
+9	πᾶς, πᾶσα, πᾶν	pâs, pâsa, pân	all, every, whole	toàn, mỗi, tất cả	tính từ 3 đuôi; đực/trung giữ thân παντ-, giống cái rẽ nhóm a với thân πασ-		1
+9	ἑκών, ἑκοῦσα, ἑκόν	hekṓn, hekoûsa, hekón	willing, of one's own accord	tự nguyện	tính từ 3 đuôi (đuôi kiểu phân từ); chủ cách số nhiều: ἑκόντες		0
 9	μικρός, -ά, -όν	mikrós	small, little	nhỏ			1
 9	μόνος, -η, -ον	mónos	alone, only	riêng một mình			0
 9	ἡ ψυχή, -ῆς	psychḗ	soul	tâm hồn			0
 9	ὁ στρατηγός, -οῦ	stratēgós	general, commander	tướng lĩnh			0
+9	ἡ κεφαλή, -ῆς	hē kephalḗ, -ês	the head	cái đầu	cái, nhóm a; trong κάμνω τὴν κεφαλήν "tôi đau đầu" (đối cách chỉ quan hệ)		0
+9	ἡ ῥώμη, -ης	hē rhṓmē, -ēs	strength, might	sức mạnh	cái, nhóm a; ἡ θεά ἐστι φοβερὰ τὴν ῥώμην "nữ thần đáng sợ về sức mạnh" (đối cách chỉ quan hệ)		0
 9	σώζω	sṓzō	I save, I keep safe	(tôi) giữ gìn, cứu			1
 9	ἀγαπάω	agapáō	I love	(tôi) yêu mến (động từ co, bài sau)			0
 9	πράττω	práttō	I do, accomplish	(tôi) làm, hành động			0
+9	κάμνω	kámnō	to suffer, be weary	khó chịu, đau	+ đối cách chỉ quan hệ: κάμνω τὴν κεφαλήν "tôi đau đầu"		0
 9	εὖ (trạng từ)	eû	well	một cách tốt			1
 10	ἔρχομαι (deponent)	érkhomai	I come, I go	(tôi) đi, đến			1
 10	ἀπέρχομαι (deponent)	apérkhomai	I go away	(tôi) rời đi, ra đi			1

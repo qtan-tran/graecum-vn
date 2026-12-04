@@ -13,6 +13,8 @@
 ὁ ἐχθρός, -οῦ	<i>ho echthrós, -oû</i><br>kẻ thù (the enemy)<br><small>đực, nhóm o</small>	graecum-vn graecum-1 bài-01 bài-03
 ἡ θάλασσα, -ης	<i>hē thálassa, -ēs</i><br>biển (the sea)<br><small>cái, nhóm a (chưa học)</small>	graecum-vn graecum-1 bài-01
 ἡ γῆ, γῆς	<i>hē gê, gês</i><br>đất, mặt đất (the earth)<br><small>cái, nhóm a (chưa học)</small>	graecum-vn graecum-1 bài-01
+ἡ νῆσος, -ου	<i>hē nêsos, -ou</i><br>hòn đảo (the island)<br><small>cái, nhóm o (nữ – đèn hiệu: mạo từ ἡ)</small>	graecum-vn graecum-1 bài-01 ưu-tiên
+ἡ βίβλος, -ου	<i>hē bíblos, -ou</i><br>cuốn sách (the book)<br><small>cái, nhóm o (nữ)</small>	graecum-vn graecum-1 bài-01
 θεραπεύω, -ει, -ουσι(ν), -ειν	<i>therapeúō, -ei, -ousi(n), -ein</i><br>tôn thờ; chăm sóc, chữa (to worship; to tend, care for, heal)<br><small>+ đối cách</small>	graecum-vn graecum-1 bài-01 ưu-tiên
 εἶναι, ἐστί(ν), εἰσί(ν)	<i>eînai, estí(n), eisí(n)</i><br>là; có (to be, is, are)<br><small>bất quy tắc</small>	graecum-vn graecum-1 bài-01 ưu-tiên
 δεῖ + nguyên mẫu	<i>deî</i><br>cần phải (it is necessary (one must))<br><small>một hình duy nhất</small>	graecum-vn graecum-1 bài-01 bài-02 ưu-tiên

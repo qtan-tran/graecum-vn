@@ -25,6 +25,10 @@
 ὁ ποιμήν, ποιμένος	<i>ho poimḗn, poiménos</i><br>người chăn dê (the shepherd)<br><small>đực, mẫu -ήν</small>	graecum-vn graecum-1 bài-07
 ὁ ῥήτωρ, ῥήτορος	<i>ho rhḗtōr, rhḗtoros</i><br>nhà hùng biện (the orator)<br><small>đực, mẫu -ωρ</small>	graecum-vn graecum-1 bài-07
 ἡ αἴξ, αἰγός	<i>hē aíx, aigós</i><br>con dê (the goat)<br><small>cái, bất quy tắc nhẹ (bài đọc)</small>	graecum-vn graecum-1 bài-07
+ἡ ἐλπίς, -ίδος	<i>hē elpís, -ídos</i><br>hy vọng (the hope)<br><small>cái, dental: thân ἐλπιδ- chỉ mất dental trước ς</small>	graecum-vn graecum-1 bài-07 ưu-tiên
+ἡ ἔρις, -ιδος	<i>hē éris, -idos</i><br>sự tranh chấp (the strife, quarrel)<br><small>cái, dental; đối cách số ít -ιν (ngoại lệ): τὴν ἔριν</small>	graecum-vn graecum-1 bài-07
+ἡ χάρις, -ιτος	<i>hē cháris, -itos</i><br>duyên dáng, ân huệ; lòng biết ơn (grace, favour; gratitude)<br><small>cái, dental; đối cách số ít -ιν (ngoại lệ): τὴν χάριν; χάριν ἔχομεν "chúng ta mang lòng biết ơn"</small>	graecum-vn graecum-1 bài-07 ưu-tiên
+ὁ πούς, τοῦ ποδός	<i>ho poús, toû podós</i><br>bàn chân (the foot)<br><small>đực, chủ cách rút gọn cổ: gốc ποδ- + ς (δ rơi, ο kéo dài thành ου); Latin pēs, pedis</small>	graecum-vn graecum-1 bài-07 ưu-tiên
 ἡ αὐλή, -ῆς	<i>hē aulḗ, -ês</i><br>sân chuồng (the farmyard)<br><small>cái, nhóm a (bài đọc)</small>	graecum-vn graecum-1 bài-07 ưu-tiên
 φιλέω, -ει, -ουσι(ν), -ειν	<i>philéō, -ei, -ousi(n), -ein</i><br>yêu quý (to love)<br><small>+ đối cách</small>	graecum-vn graecum-1 bài-07 ưu-tiên
 φοβέομαι, φοβοῦ, -εῖσθε	<i>phobéomai, phoboû, -eîsthe</i><br>sợ (to fear)<br><small>deponent + đối cách (bài 5 mở rộng)</small>	graecum-vn graecum-1 bài-07
@@ -47,13 +51,18 @@
 σώφρων, σῶφρον (2 đuôi, thân ν)	<i>sṓphrōn</i><br>điều độ, biết tự chủ (moderate, self-controlled)	graecum-vn graecum-1 bài-09 ưu-tiên
 μέλας, μέλαινα, μέλαν (3 đuôi)	<i>mélas</i><br>đen (black)	graecum-vn graecum-1 bài-09 ưu-tiên
 μέγας, μεγάλη, μέγα (bất quy tắc)	<i>mégas</i><br>to, lớn (big, great, large)	graecum-vn graecum-1 bài-09 ưu-tiên
+πᾶς, πᾶσα, πᾶν	<i>pâs, pâsa, pân</i><br>toàn, mỗi, tất cả (all, every, whole)<br><small>tính từ 3 đuôi; đực/trung giữ thân παντ-, giống cái rẽ nhóm a với thân πασ-</small>	graecum-vn graecum-1 bài-09 ưu-tiên
+ἑκών, ἑκοῦσα, ἑκόν	<i>hekṓn, hekoûsa, hekón</i><br>tự nguyện (willing, of one's own accord)<br><small>tính từ 3 đuôi (đuôi kiểu phân từ); chủ cách số nhiều: ἑκόντες</small>	graecum-vn graecum-1 bài-09
 μικρός, -ά, -όν	<i>mikrós</i><br>nhỏ (small, little)	graecum-vn graecum-1 bài-09 ưu-tiên
 μόνος, -η, -ον	<i>mónos</i><br>riêng một mình (alone, only)	graecum-vn graecum-1 bài-09
 ἡ ψυχή, -ῆς	<i>psychḗ</i><br>tâm hồn (soul)	graecum-vn graecum-1 bài-09
 ὁ στρατηγός, -οῦ	<i>stratēgós</i><br>tướng lĩnh (general, commander)	graecum-vn graecum-1 bài-09
+ἡ κεφαλή, -ῆς	<i>hē kephalḗ, -ês</i><br>cái đầu (the head)<br><small>cái, nhóm a; trong κάμνω τὴν κεφαλήν "tôi đau đầu" (đối cách chỉ quan hệ)</small>	graecum-vn graecum-1 bài-09
+ἡ ῥώμη, -ης	<i>hē rhṓmē, -ēs</i><br>sức mạnh (strength, might)<br><small>cái, nhóm a; ἡ θεά ἐστι φοβερὰ τὴν ῥώμην "nữ thần đáng sợ về sức mạnh" (đối cách chỉ quan hệ)</small>	graecum-vn graecum-1 bài-09
 σώζω	<i>sṓzō</i><br>(tôi) giữ gìn, cứu (I save, I keep safe)	graecum-vn graecum-1 bài-09 ưu-tiên
 ἀγαπάω	<i>agapáō</i><br>(tôi) yêu mến (động từ co, bài sau) (I love)	graecum-vn graecum-1 bài-09
 πράττω	<i>práttō</i><br>(tôi) làm, hành động (I do, accomplish)	graecum-vn graecum-1 bài-09
+κάμνω	<i>kámnō</i><br>khó chịu, đau (to suffer, be weary)<br><small>+ đối cách chỉ quan hệ: κάμνω τὴν κεφαλήν "tôi đau đầu"</small>	graecum-vn graecum-1 bài-09
 εὖ (trạng từ)	<i>eû</i><br>một cách tốt (well)	graecum-vn graecum-1 bài-09 ưu-tiên
 ἔρχομαι (deponent)	<i>érkhomai</i><br>(tôi) đi, đến (I come, I go)	graecum-vn graecum-1 bài-10 ưu-tiên
 ἀπέρχομαι (deponent)	<i>apérkhomai</i><br>(tôi) rời đi, ra đi (I go away)	graecum-vn graecum-1 bài-10 ưu-tiên
