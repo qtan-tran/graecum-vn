@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparison of Adjectives &amp; Adverbs – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Comparison of Adjectives &amp; Adverbs – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>More, most and very</strong>: the three grades of comparison for adjectives and adverbs, two sets of endings (long Typ I, short Typ II), a &quot;learn by face&quot; table of irregulars, and two ways of naming the object of comparison (<span class="grk">ἤ</span> + same case, or the genitive of comparison). The superlative also has the elative reading &quot;exceedingly, very&quot; – the key to many Platonic sentences.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/comparison.html">So sánh của tính từ &amp; trạng từ</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/07-third-declension-imperatives/index.html">Lesson 7 (third declension, bare stems)</a> · <a href="../../lessons/09-adjectives-two-three-endings-adverbs/index.html">Lesson 9 (adjectives with 3/2 endings, adverbs in -ως)</a> · <a href="../../lessons/09b-comparison-adjectives-adverbs/index.html">Lesson 09b (comparison: the full theory and the Plato reading, Apologie 21a)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#grades">1. The three grades</a></li>
+        <li><a href="#typ1">2. Typ I: -τερος / -τατος</a></li>
+        <li><a href="#typ2">3. Typ II: -ίων / -ιστος &amp; the irregulars</a></li>
+        <li><a href="#adverbs">4. Comparison of adverbs</a></li>
+        <li><a href="#objects">5. Comparison with an object</a></li>
+        <li><a href="#superlative">6. Superlative &amp; elative</a></li>
+        <li><a href="#quiz">7. Self-test</a></li>
+        <li><a href="#sources">8. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="grades">
+      <h2>1. The three grades</h2>
+      <p class="section-lead"><strong>Greek divides comparison into three grades</strong> (Lesson 09b): the positive, the comparative and the superlative. The model running through this page is <span class="grk">σοφός</span> &quot;wise&quot;.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The three grades, model <span class="grk">σοφός</span> (Lesson 09b)</caption>
+      <thead><tr><th>Grade</th><th>English</th><th>Greek (model <span class="grk">σοφός</span>)</th><th>Meaning in context</th></tr></thead>
+      <tbody>
+      <tr><td><strong>positive</strong></td><td class="em">wise</td><td class="grk">σοφός, σοφή, σοφόν</td><td>&quot;wise&quot; – the quality itself, not yet compared with anyone</td></tr>
+      <tr><td><strong>comparative</strong></td><td class="em">wiser</td><td class="grk">σοφώτερος, -τέρα, -τερον</td><td>&quot;wiser (than someone/something)&quot; – or elative &quot;rather wise&quot;</td></tr>
+      <tr><td><strong>superlative</strong></td><td class="em">wisest</td><td class="grk">σοφώτατος, -τάτη, -τατον</td><td>&quot;wisest (of the group)&quot; – or elative &quot;very wise&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The roundabout way of speaking.</strong> With adjectives that resist the endings (or to stress &quot;more in role&quot;), use the adverb <span class="grk">μᾶλλον</span> + positive: <span class="grk">μᾶλλον φίλος</span> &quot;more than a friend&quot;; likewise <span class="grk">μάλιστα</span> + positive: <span class="grk">μάλιστα φίλος</span> &quot;a friend above all, a true friend&quot;. A mnemonic rhyme: <span class="grk">μᾶλλον</span> is short – &quot;a little more&quot;; <span class="grk">μάλιστα</span> is long – &quot;more than all, above all&quot;.</p>
+      </div>
+    </section>
+
+    <section id="typ1">
+      <h2>2. Typ I: -τερος / -τατος</h2>
+      <p class="section-lead"><strong>The commonest set of endings</strong>: stem + <span class="grk">-τερος</span> (more) / <span class="grk">-τατος</span> (most), inflected like a three-ending adjective of declensions I &amp; II. The accent always stands on the connecting vowel.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The rules of Typ I (Lesson 09b)</caption>
+      <thead><tr><th>Rule</th><th>Positive</th><th>Comparative</th><th>Superlative</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Base rule</strong>: stem + ending; <strong>the accent always stands on the connecting vowel</strong> (<span class="grk">-ο-/-ω-</span>, with third-declension stems <span class="grk">-ε-</span>)</td><td class="grk">δίκαιος, -α, -ον</td><td class="grk">δικαιότερος, -τέρα, -τερον</td><td class="grk">δικαιότατος, -τάτη, -τατον</td></tr>
+      <tr><td><strong>Sub-rule 1</strong>: when the penultimate syllable of the positive is <strong>short</strong>, the <span class="grk">-ο-</span> lengthens to <span class="grk">-ω-</span></td><td class="grk">σοφός, -ή, -όν</td><td class="grk">σοφώτερος, -τέρα, -τερον</td><td class="grk">σοφώτατος, -τάτη, -τατον</td></tr>
+      <tr><td><strong>Sub-rule 2</strong>: <strong>two-ending</strong> adjectives (Lesson 9) become <strong>three-ending</strong> in comparison</td><td class="grk">ἄδικος, ἄδικον</td><td class="grk">ἀδικώτερος, -τέρα, -τερον</td><td class="grk">ἀδικώτατος, -τάτη, -τατον</td></tr>
+      <tr><td>Third-declension group: the ending attaches to the <strong>bare stem</strong> (genitive, Lesson 7), the same &quot;peeling&quot; job as in Lesson 9</td><td class="grk">ἀληθής, ἀληθές</td><td class="grk">ἀληθέστερος, -τέρα, -τερον</td><td class="grk">ἀληθέστατος, -τάτη, -τατον</td></tr>
+      <tr><td><strong>Zusatzregel</strong> (additional rule for <strong>ν-stems</strong>): two-gender adjectives in <span class="grk">-ων/-ον</span> insert <span class="grk">-έσ-</span> between the bare stem and the Typ I ending</td><td class="grk">εὐδαίμων, εὐδαίμον</td><td class="grk">εὐδαιμονέστερος, -τέρα, -τερον</td><td class="grk">εὐδαιμονέστατος, -τάτη, -τατον</td></tr>
+      <tr><td>Rare exception: <span class="grk">φίλος</span> drops the final consonant of the stem before the ending</td><td class="grk">φίλος, -η, -ον</td><td class="grk">φίλτερος, -τέρα, -τερον</td><td class="grk">φίλτατος, -τάτη, -τατον</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Declension of the comparative, model <span class="grk">σοφώτερος</span> (Lesson 09b)</caption>
+      <thead><tr><th></th><th>Singular</th><th>Plural</th><th colspan="2">English gloss</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Nominative</strong></td><td class="grk">σοφώτερος, σοφωτέρα, σοφώτερον</td><td class="grk">σοφώτεροι, σοφώτεραι, σοφώτερα</td><td><em>wiser</em></td><td>wiser than…</td></tr>
+      <tr><td><strong>Genitive</strong></td><td class="grk">σοφωτέρου, σοφωτέρας, σοφωτέρου</td><td class="grk">σοφωτέρων</td><td><em>of a wiser ...</em></td><td>of the wiser one</td></tr>
+      <tr><td><strong>Dative</strong></td><td class="grk">σοφωτέρῳ, σοφωτέρᾳ, σοφωτέρῳ</td><td class="grk">σοφωτέροις, σοφώτεραις, σοφωτέροις</td><td><em>to/for a wiser ...</em></td><td>to/for the wiser one</td></tr>
+      <tr><td><strong>Accusative</strong></td><td class="grk">σοφώτερον, σοφωτέραν, σοφώτερον</td><td class="grk">σοφωτέρους, σοφωτέρας, σοφώτερα</td><td><em>a wiser ...</em></td><td>(I see) the wiser one</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="typ2">
+      <h2>3. Typ II: -ίων / -ιστος &amp; the irregulars</h2>
+      <p class="section-lead">Many familiar adjectives avoid the long Typ I mould and use the short pair of endings: the comparative <span class="grk">-ίων</span> and the superlative <span class="grk">-ιστος</span>. The difference from Typ I: the stem is usually <strong>peeled</strong> (compared with the positive); the comparative inflects like a third-declension noun (<span class="grk">ἡδίων, gen. ἡδίονος</span>), while the superlative returns to the familiar three-ending mould (<span class="grk">ἥδιστος, -η, -ον</span>).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The &quot;learn by face&quot; table of irregulars (Lesson 09b)</caption>
+      <thead><tr><th>Positive</th><th>Comparative</th><th>Superlative</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ἡδύς, ἡδεῖα, ἡδύ</td><td class="grk">ἡδίων, -ον (gen. ἡδίονος)</td><td class="grk">ἥδιστος, -η, -ον</td><td>sweet, pleasant &rarr; sweeter, more pleasant &rarr; sweetest, most pleasant</td></tr>
+      <tr><td class="grk">ταχύς, ταχεῖα, ταχύ</td><td class="grk">θάσσων, -ον</td><td class="grk">τάχιστος, -η, -ον</td><td>swift &rarr; swifter &rarr; swiftest</td></tr>
+      <tr><td class="grk">ἀγαθός, -ή, -όν</td><td class="grk">ἀμείνων, -ον</td><td class="grk">ἄριστος, -η, -ον</td><td>good &rarr; better &rarr; best</td></tr>
+      <tr><td class="grk">κακός, -ή, -όν</td><td class="grk">χείρων, -ον</td><td class="grk">χείριστος, -η, -ον</td><td>bad &rarr; worse &rarr; worst</td></tr>
+      <tr><td class="grk">μέγας, μεγάλη, μέγα</td><td class="grk">μείζων, -ον</td><td class="grk">μέγιστος, -η, -ον</td><td>large &rarr; larger &rarr; largest</td></tr>
+      <tr><td class="grk">πολύς, πολλή, πολύ</td><td class="grk">πλείων, -ον</td><td class="grk">πλείστος, -η, -ον</td><td>much, many &rarr; more &rarr; most</td></tr>
+      <tr><td class="grk">ὀλίγος, -η, -ον</td><td class="grk">ἐλάττων, -ον</td><td class="grk">ἐλάχιστος, -η, -ον</td><td>little, few &rarr; less, fewer &rarr; least, fewest</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Four more forms to learn by face: <span class="grk">ἀμείνων</span> has the variant <span class="grk">ἀρείων</span>; <span class="grk">χεῖρον</span> (neuter singular) serves for &quot;worse&quot; in quality, the regular <span class="grk">κακίων, κάκιστος</span> also exists but is rarer; <span class="grk">βελτίων, βέλτιον</span> &quot;better&quot; and <span class="grk">κρείττων, κρεῖττον</span> &quot;stronger, superior&quot; are the Typ II pair <strong>without a standing positive</strong>; their superlatives are <span class="grk">βέλτιστος</span> and <span class="grk">κράτιστος</span>.</p>
+      <div class="tipp">
+        <p><strong>Do not try to derive, read aloud instead.</strong> The chains: <span class="grk">ἀγαθός</span> &rarr; <span class="grk">ἀμείνων</span> &rarr; <span class="grk">ἄριστος</span>; <span class="grk">κακός</span> &rarr; <span class="grk">χείρων</span> &rarr; <span class="grk">χείριστος</span>; <span class="grk">μέγας</span> &rarr; <span class="grk">μείζων</span> &rarr; <span class="grk">μέγιστος</span>; <span class="grk">πολύς</span> &rarr; <span class="grk">πλείων</span> &rarr; <span class="grk">πλείστος</span>; <span class="grk">ὀλίγος</span> &rarr; <span class="grk">ἐλάττων</span> &rarr; <span class="grk">ἐλάχιστος</span>; <span class="grk">ταχύς</span> &rarr; <span class="grk">θάσσων</span> &rarr; <span class="grk">τάχιστος</span>; <span class="grk">ἡδύς</span> &rarr; <span class="grk">ἡδίων</span> &rarr; <span class="grk">ἥδιστος</span>. The first four pairs belong to the &quot;upper storey&quot; of rhetorical prose.</p>
+      </div>
+      <div class="tipp">
+        <p><strong>Dare to see both storeys of &quot;-ων/-ον&quot;.</strong> The nominative <span class="grk">-ων, -ον</span> appears on both storeys: (1) the positive of two-ending third-declension adjectives (<span class="grk">εὐδαίμων, εὐδαίμον</span> – Lesson 9); (2) the Typ II comparative (<span class="grk">ἡδίων, ἡδίον</span>). Distinguish by three signs: the Typ II comparative usually peels the stem compared with the positive (<span class="grk">ἡδ-</span>, not <span class="grk">ἡδύ-ων</span>); around it usually stands an <span class="grk">ἤ</span> or a genitive of comparison; and the sentence's meaning points toward &quot;more&quot;.</p>
+      </div>
+    </section>
+
+    <section id="adverbs">
+      <h2>4. Comparison of adverbs</h2>
+      <p class="section-lead"><strong>Adverbs borrow the neuter forms of adjectives</strong> (Lesson 09b): the positive takes the neuter stem + <span class="grk">-ως</span> (Lesson 9); the comparative takes the neuter <strong>singular</strong> of the comparative adjective; the superlative takes the neuter <strong>plural</strong> of the superlative adjective.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The three grades of adverbs (Lesson 09b)</caption>
+      <thead><tr><th>Adverb grade</th><th>Where it is taken from</th><th>Model <span class="grk">σοφός</span></th><th>Model <span class="grk">ταχύς</span> (irregular)</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><strong>positive</strong></td><td>neuter stem + <span class="grk">-ως</span> (Lesson 9)</td><td class="grk">σοφῶς</td><td class="grk">ταχέως</td><td>wisely / swiftly</td></tr>
+      <tr><td><strong>comparative</strong></td><td>neuter <strong>singular</strong> of the comparative adjective</td><td class="grk">σοφώτερον</td><td class="grk">θᾶττον</td><td>more wisely / more swiftly</td></tr>
+      <tr><td><strong>superlative</strong></td><td>neuter <strong>plural</strong> of the superlative adjective</td><td class="grk">σοφότατα</td><td class="grk">τάχιστα</td><td>most wisely / most swiftly, quickly</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Adverb or substantivized?</strong> Same shape <span class="grk">-τερον/-τατα</span>: it is an adverb when it modifies a verb (<span class="grk">σφοδρότερον τὸ καῦμα ἐπέτεινεν</span> &quot;the heat grew even fiercer&quot;), and substantivized when the article <span class="grk">τό</span> stands before it (<span class="grk">τὸ σφοδρότερον</span> &quot;the fiercer part&quot;). In letters, <span class="grk">τάχιστα</span> = &quot;at once!&quot; – the elative of the adverb, meaning &quot;as fast as possible&quot;.</p>
+      </div>
+    </section>
+
+    <section id="objects">
+      <h2>5. Comparison with an object</h2>
+      <p class="section-lead"><strong>Two doors for saying &quot;than whom&quot;</strong> (Lesson 09b): <span class="grk">ἤ</span> + a noun/pronoun in the <strong>same case</strong> as the comparative adjective, or the <strong>genitive of comparison</strong> (genitivus comparationis) placed directly after the adjective.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Door 1: <span class="grk">ἤ</span> + same case (Lesson 09b)</caption>
+      <thead><tr><th>Greek sentence</th><th>Analysis of the two sides</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ὁ διδάσκαλος σοφώτερος ἤ σὺ ἐστιν.</td><td><span class="grk">σοφώτερος</span> (nom.) with <span class="grk">σὺ</span> (nom.)</td><td>&quot;The teacher is wiser than <em>you</em>.&quot;</td></tr>
+      <tr><td class="grk">τοῦτον μᾶλλον ἢ ἐκεῖνον ἀγαπῶ.</td><td><span class="grk">τοῦτον</span> (acc.) with <span class="grk">ἐκεῖνον</span> (acc.)</td><td>&quot;I love this man more than that one.&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Door 2: the genitive of comparison (Lesson 09b)</caption>
+      <thead><tr><th>Greek sentence</th><th>Cross-check</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ὁ διδάσκαλος σοφώτερος σοῦ ἐστιν.</td><td>σου = genitive of <span class="grk">σύ</span></td><td>&quot;The teacher is wiser than <em>you</em>.&quot; – same sentence, other door</td></tr>
+      <tr><td class="grk">σοφώτερος τῶν ἄλλων</td><td><span class="grk">τῶν ἄλλων</span> plural genitive</td><td>&quot;wiser than (all) the others&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>One word <span class="grk">ἤ</span>, two jobs.</strong> After a comparative, <span class="grk">ἤ</span> means &quot;than&quot;; between two alternatives, <span class="grk">ἤ</span> means &quot;or&quot;. Quite distinct from <span class="grk">ἦ</span> &quot;in fact, yes&quot; (with a breathing mark). Self-test: after the &quot;than&quot;-<span class="grk">ἤ</span> comes a noun/pronoun in the <em>same case</em> as the comparative adjective.</p>
+      </div>
+    </section>
+
+    <section id="superlative">
+      <h2>6. Superlative &amp; elative</h2>
+      <p class="section-lead">The superlative takes a <strong>partitive genitive</strong> to name the group &quot;among whom&quot;; when no group stands anywhere in the sentence, it is read in the <strong>elative</strong> way &quot;exceedingly, very&quot; (Lesson 09b).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The partitive genitive after the superlative (Lesson 09b)</caption>
+      <thead><tr><th>Mould</th><th>Greek sentence</th><th>Dissection</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td><strong>partitive genitive</strong></td><td class="grk">ὁ διδάσκαλος σοφώτατος πάντων ἐστίν.</td><td><span class="grk">πάντων</span> = genitive of <span class="grk">πᾶς</span> &quot;all&quot;</td><td>&quot;The teacher is the wisest <em>of all</em>.&quot;</td></tr>
+      <tr><td></td><td class="grk">σοφώτατος τῶν πολιτῶν</td><td><span class="grk">τῶν πολιτῶν</span> plural genitive</td><td>&quot;the wisest <em>of the citizens</em>&quot;</td></tr>
+      <tr><td><strong>noun in the same case</strong> (appended attributive)</td><td class="grk">ὁ διδάσκαλος σοφώτατος ἄνθρωπός ἐστιν.</td><td><span class="grk">ἄνθρωπός</span> stands with <span class="grk">σοφώτατος</span> in the same nominative</td><td>&quot;The teacher is the wisest <em>of men</em>.&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>The two readings of the superlative (Lesson 09b)</caption>
+      <thead><tr><th>Reading</th><th>Condition</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td><strong>true superlative</strong></td><td>the context has already established the group (&quot;among the teachers&quot;, &quot;in the city&quot;…), the group simply is not repeated</td><td>&quot;(the) wisest&quot;</td></tr>
+      <tr><td><strong>elative</strong> (absolute grade)</td><td>no group is implied anywhere; the idea is a degree beyond the ordinary</td><td>&quot;exceedingly wise&quot;, &quot;very wise&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The same genitive, two different jobs.</strong> After the <em>comparative</em> the genitive is one &quot;of comparison&quot; (<span class="grk">σοφώτερος τῶν ἄλλων</span> &quot;wiser than the others&quot;); after the <em>superlative</em> it is one &quot;of partition&quot; (<span class="grk">σοφώτατος τῶν ἄλλων</span> &quot;wisest among the others&quot;). Look at the adjective in front to decide, not at the genitive.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>7. Self-test</h2>
+      <details>
+        <summary><span class="grk">-ότερος</span> or <span class="grk">-ώτερος</span>? Why does <span class="grk">δίκαιος</span> become <span class="grk">δικαιότερος</span> but <span class="grk">σοφός</span> become <span class="grk">σοφώτερος</span>?</summary>
+        <p>Count the length of the penultimate syllable of the positive: if long, the connecting vowel keeps <span class="grk">-ο-</span> (<span class="grk">δικαιότερος</span>); if short, it lengthens to <span class="grk">-ω-</span> (<span class="grk">σοφώτερος</span>). The accent always stands on the connecting vowel – the quickest recognition mark of Typ I.</p>
+      </details>
+      <details>
+        <summary>Distinguish <span class="grk">ἤ</span> &quot;than&quot;, <span class="grk">ἤ</span> &quot;or&quot; and <span class="grk">ἦ</span> &quot;in fact&quot;.</summary>
+        <p>After a comparative, <span class="grk">ἤ</span> joins a noun/pronoun in the same case (&quot;than&quot;); between two alternatives <span class="grk">ἤ</span> is &quot;or&quot; (a context of choosing); <span class="grk">ἦ</span> carries a breathing mark and opens with &quot;in fact / so it is&quot;.</p>
+      </details>
+      <details>
+        <summary>How do <span class="grk">σοφώτερος τῶν ἄλλων</span> and <span class="grk">σοφώτατος τῶν ἄλλων</span> differ?</summary>
+        <p>Same genitive <span class="grk">τῶν ἄλλων</span>, two different jobs: after the comparative it is the genitive of comparison, &quot;wiser than the others&quot;; after the superlative it is the partitive genitive, &quot;wisest among the others&quot;. The adjective in front decides.</p>
+      </details>
+      <details>
+        <summary>When is the superlative translated &quot;very, exceedingly&quot; (elative)?</summary>
+        <p>When no group is implied anywhere in the sentence and the idea is simply a degree beyond the ordinary. Self-test: try adding &quot;of what group?&quot; to the sentence – if it fits, it is a true superlative; if no group can be attached, translate elatively &quot;quite, exceedingly, very&quot;.</p>
+      </details>
+      <details>
+        <summary>Write the three adverb grades of <span class="grk">ταχύς</span> and of <span class="grk">σοφός</span>.</summary>
+        <p><span class="grk">ταχέως</span> / <span class="grk">θᾶττον</span> / <span class="grk">τάχιστα</span> (irregular) and <span class="grk">σοφῶς</span> / <span class="grk">σοφώτερον</span> / <span class="grk">σοφότατα</span> (by the mould). Where they are taken from: the positive from the neuter stem + <span class="grk">-ως</span>; the comparative from the neuter singular of the comparative adjective; the superlative from the neuter plural of the superlative adjective.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>8. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, the sections <em>Adjectives</em>, <em>Comparison of Adjectives and Adverbs</em>.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, 2nd edition, the part <em>Komparation der Adjektive und Adverbien</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, the sections <em>Comparison of Adjectives</em>, <em>Comparison of Adverbs</em>, <em>Genitive of Comparison</em>.</li>
+        <li>The portal's terminology table: <a href="../../terminology.html">the definitions of &quot;comparative / superlative / elative&quot;, &quot;genitive of comparison / partitive genitive&quot;</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Comparison of Adjectives &amp; Adverbs – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

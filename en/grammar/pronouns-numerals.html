@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pronouns &amp; Numerals – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Pronouns &amp; Numerals – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Every kind of Attic pronoun on a single page</strong>: personal, possessive, reflexive, demonstrative (near, mid, far), relative, interrogative, indefinite – plus the counting table and the two numeral notation systems used in Attic texts. Every table names the lesson that teaches it in full, so you can read the theory there and come back here to drill with the tables covered.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/pronouns-numerals.html">Đại từ &amp; số đếm</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/04-pronouns-imperative/index.html">Lesson 4 (personal pronouns)</a> · <a href="../../lessons/06-dynamai-demonstratives/index.html">Lesson 6 (near/far demonstratives)</a> · <a href="../../lessons/08-third-declension-neuters-numerals/index.html">Lesson 8 (numerals &amp; numeral notation)</a> · <a href="../../lessons/15-relative-pronouns-clauses/index.html">Lesson 15 (relative, possessive, reflexive, αὐτός)</a> · <a href="../../lessons/18-aci-indirect-questions/index.html">Lesson 18 (interrogative &amp; indefinite in indirect questions)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#personal">1. Personal pronouns</a></li>
+        <li><a href="#possessive">2. Possessive &amp; reflexive</a></li>
+        <li><a href="#demonstrative">3. Demonstrative &amp; <span class="grk">αὐτός</span></a></li>
+        <li><a href="#relative">4. Relative &amp; <span class="grk">ὅστις</span></a></li>
+        <li><a href="#interrogative">5. Interrogative &amp; indefinite</a></li>
+        <li><a href="#numerals">6. Numerals 1–100</a></li>
+        <li><a href="#notation">7. Numeral notation in Attic texts</a></li>
+        <li><a href="#quiz">8. Self-test</a></li>
+        <li><a href="#sources">9. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="personal">
+      <h2>1. Personal pronouns</h2>
+      <p class="section-lead">Greek has personal pronouns only for the 1st and 2nd person; the 3rd person uses <span class="grk">αὐτός</span> (section 3). Each case has <strong>twin forms</strong>: an emphatic form (after a preposition or in contrast) and an enclitic form (the default).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Personal pronouns – emphatic and enclitic forms</caption>
+      <thead><tr><th>Person</th><th>Case</th><th>Emphatic</th><th>Enclitic</th></tr></thead>
+      <tbody>
+      <tr><th rowspan="4">1 Sg.</th><th>Nominative (Nom.)</th><td><span class="grk">ἐγώ</span></td><td>–</td></tr>
+      <tr><th>Genitive (Gen.)</th><td><span class="grk">ἐμοῦ</span></td><td><span class="grk">μου</span></td></tr>
+      <tr><th>Dative (Dat.)</th><td><span class="grk">ἐμοί</span></td><td><span class="grk">μοι</span></td></tr>
+      <tr><th>Accusative (Acc.)</th><td><span class="grk">ἐμέ</span></td><td><span class="grk">με</span></td></tr>
+      <tr><th rowspan="4">2 Sg.</th><th>Nominative (Nom.)</th><td><span class="grk">σύ</span></td><td>–</td></tr>
+      <tr><th>Genitive (Gen.)</th><td><span class="grk">σοῦ</span></td><td><span class="grk">σου</span></td></tr>
+      <tr><th>Dative (Dat.)</th><td><span class="grk">σοί</span></td><td><span class="grk">σοι</span></td></tr>
+      <tr><th>Accusative (Acc.)</th><td><span class="grk">σέ</span></td><td><span class="grk">σε</span></td></tr>
+      <tr><th rowspan="4">1 Pl.</th><th>Nominative (Nom.)</th><td><span class="grk">ἡμεῖς</span></td><td>–</td></tr>
+      <tr><th>Genitive (Gen.)</th><td><span class="grk">ἡμῶν</span></td><td>–</td></tr>
+      <tr><th>Dative (Dat.)</th><td><span class="grk">ἡμῖν</span></td><td>–</td></tr>
+      <tr><th>Accusative (Acc.)</th><td><span class="grk">ἡμᾶς</span></td><td>–</td></tr>
+      <tr><th rowspan="4">2 Pl.</th><th>Nominative (Nom.)</th><td><span class="grk">ὑμεῖς</span></td><td>–</td></tr>
+      <tr><th>Genitive (Gen.)</th><td><span class="grk">ὑμῶν</span></td><td>–</td></tr>
+      <tr><th>Dative (Dat.)</th><td><span class="grk">ὑμῖν</span></td><td>–</td></tr>
+      <tr><th>Accusative (Acc.)</th><td><span class="grk">ὑμᾶς</span></td><td>–</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Which form to choose?</strong> With a contrast &quot;… and not…&quot; or a preposition in front &rarr; the emphatic form; otherwise &rarr; the enclitic. The plural has only one form per case.</p>
+        <p><strong>The confusable pair:</strong> <span class="grk">ἡ-</span> = &quot;we&quot; (ἡμεῖς, ἡμῶν), <span class="grk">ὑ-</span> = &quot;you (pl.)&quot; (ὑμεῖς, ὑμῶν) – underline the differing letter when revising, like French nous/vous.</p>
+      </div>
+    </section>
+
+    <section id="possessive">
+      <h2>2. Possessive &amp; reflexive</h2>
+      <p class="section-lead">&quot;Whose&quot; can be said in two ways: a possessive adjective (emphatic) or the genitive of the personal pronoun (the default, <span class="grk">ὁ πατήρ μου</span>). The reflexive <span class="grk">ἑαυτοῦ</span> is a mirror: it always points back to the subject of its own clause.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Possessive adjectives <small>– attributive position</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Adjective</th><th>Meaning</th><th>Example</th></tr></thead>
+          <tbody>
+          <tr><td><span class="grk">ἐμός, ἐμή, ἐμόν</span></td><td>my</td><td><span class="grk">ὁ ἐμὸς πατήρ</span> / <span class="grk">ὁ πατὴρ ὁ ἐμός</span></td></tr>
+          <tr><td><span class="grk">σός, σή, σόν</span></td><td>your (sg.)</td><td><span class="grk">ὁ σὸς λόγος</span></td></tr>
+          <tr><td><span class="grk">ἡμέτερος, -α, -ον</span></td><td>our</td><td><span class="grk">ἡ ἡμετέρα πόλις</span></td></tr>
+          <tr><td><span class="grk">ὑμέτερος, -α, -ον</span></td><td>your (pl.)</td><td><span class="grk">τὰ ὑμέτερα ἔργα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>In ordinary language the genitive of the pronoun is used: <span class="grk">μου, σου, ἡμῶν, ὑμῶν</span>; the possessive adjectives are weightier and more emphatic (Lesson 15).</p>
+        </div>
+        <div class="card">
+          <h3>Reflexive <small>– &quot;-self&quot;</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Genitive</th><th>Dative</th><th>Accusative</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἐμαυτοῦ</span></td><td><span class="grk">ἐμαυτῷ</span></td><td><span class="grk">ἐμαυτόν</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">σεαυτοῦ</span></td><td><span class="grk">σεαυτῷ</span></td><td><span class="grk">σεαυτόν</span></td></tr>
+          <tr><th>3 Sg. (m./n.)</th><td><span class="grk">ἑαυτοῦ</span></td><td><span class="grk">ἑαυτῷ</span></td><td><span class="grk">ἑαυτόν</span></td></tr>
+          <tr><th>3 Sg. (f.)</th><td><span class="grk">ἑαυτῆς</span></td><td><span class="grk">ἑαυτῇ</span></td><td><span class="grk">ἑαυτήν</span></td></tr>
+          <tr><th>Plural (all persons)</th><td><span class="grk">ἑαυτῶν</span></td><td><span class="grk">ἑαυτοῖς</span></td><td><span class="grk">ἑαυτούς</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>The plural uses one shared table for all persons, inflected like an o-group adjective.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Testing a reflexive:</strong> ask &quot;pointing back to whom?&quot; – it must refer to the subject of the very clause that contains it; if it points to someone outside the clause, use the ordinary pronoun (<span class="grk">αὐτόν</span>), not the reflexive.</p>
+      </div>
+    </section>
+
+    <section id="demonstrative">
+      <h2>3. Demonstrative &amp; <span class="grk">αὐτός</span></h2>
+      <p class="section-lead">Three layers of deixis: <span class="grk">ὅδε</span> points to what is present right now or about to be mentioned (pointing forward); <span class="grk">οὗτος</span> points to what has just been mentioned, not especially near; <span class="grk">ἐκεῖνος</span> points to what lies over there or has dropped out of the thread. Lesson 6 teaches the first two tables in full; <span class="grk">οὗτος</span> recurs across the readings, and the table below is compiled from Smyth for reference.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ὅδε, ἥδε, τόδε</span> <small>– &quot;this (here), as follows&quot;</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th colspan="3">Singular</th><th colspan="3">Plural</th></tr>
+          <tr><th>M.</th><th>F.</th><th>N.</th><th>M.</th><th>F.</th><th>N.</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὅδε</span></td><td><span class="grk">ἥδε</span></td><td><span class="grk">τόδε</span></td><td><span class="grk">οἵδε</span></td><td><span class="grk">αἵδε</span></td><td><span class="grk">τάδε</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦδε</span></td><td><span class="grk">τῆσδε</span></td><td><span class="grk">τοῦδε</span></td><td><span class="grk">τῶνδε</span></td><td><span class="grk">τῶνδε</span></td><td><span class="grk">τῶνδε</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷδε</span></td><td><span class="grk">τῇδε</span></td><td><span class="grk">τῷδε</span></td><td><span class="grk">τοῖσδε</span></td><td><span class="grk">ταῖσδε</span></td><td><span class="grk">τοῖσδε</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τόνδε</span></td><td><span class="grk">τήνδε</span></td><td><span class="grk">τόδε</span></td><td><span class="grk">τούσδε</span></td><td><span class="grk">τάσδε</span></td><td><span class="grk">τάδε</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>= article + <span class="grk">-δε</span>; the ending <span class="grk">-δε</span> is invariable.</p>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἐκεῖνος, ἐκείνη, ἐκεῖνο</span> <small>– &quot;that (over there)&quot;</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th colspan="3">Singular</th><th colspan="3">Plural</th></tr>
+          <tr><th>M.</th><th>F.</th><th>N.</th><th>M.</th><th>F.</th><th>N.</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἐκεῖνος</span></td><td><span class="grk">ἐκείνη</span></td><td><span class="grk">ἐκεῖνο</span></td><td><span class="grk">ἐκεῖνοι</span></td><td><span class="grk">ἐκεῖναι</span></td><td><span class="grk">ἐκεῖνα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">ἐκείνου</span></td><td><span class="grk">ἐκείνης</span></td><td><span class="grk">ἐκείνου</span></td><td><span class="grk">ἐκείνων</span></td><td><span class="grk">ἐκείνων</span></td><td><span class="grk">ἐκείνων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">ἐκείνῳ</span></td><td><span class="grk">ἐκείνῃ</span></td><td><span class="grk">ἐκείνῳ</span></td><td><span class="grk">ἐκείνοις</span></td><td><span class="grk">ἐκείναις</span></td><td><span class="grk">ἐκείνοις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">ἐκεῖνον</span></td><td><span class="grk">ἐκείνην</span></td><td><span class="grk">ἐκεῖνο</span></td><td><span class="grk">ἐκείνους</span></td><td><span class="grk">ἐκεῖνας</span></td><td><span class="grk">ἐκεῖνα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>Inflected like a three-ending adjective – Lesson 6.</p>
+        </div>
+        <div class="card">
+          <h3><span class="grk">οὗτος, αὕτη, τοῦτο</span> <small>– &quot;this / the aforementioned&quot;</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th colspan="3">Singular</th><th colspan="3">Plural</th></tr>
+          <tr><th>M.</th><th>F.</th><th>N.</th><th>M.</th><th>F.</th><th>N.</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">οὗτος</span></td><td><span class="grk">αὕτη</span></td><td><span class="grk">τοῦτο</span></td><td><span class="grk">οὗτοι</span></td><td><span class="grk">αὗται</span></td><td><span class="grk">ταῦτα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τούτου</span></td><td><span class="grk">ταύτης</span></td><td><span class="grk">τούτου</span></td><td><span class="grk">τούτων</span></td><td><span class="grk">τούτων</span></td><td><span class="grk">τούτων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τούτῳ</span></td><td><span class="grk">ταύτῃ</span></td><td><span class="grk">τούτῳ</span></td><td><span class="grk">τούτοις</span></td><td><span class="grk">ταύταις</span></td><td><span class="grk">τούτοις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τοῦτον</span></td><td><span class="grk">ταύτην</span></td><td><span class="grk">τοῦτο</span></td><td><span class="grk">τούτους</span></td><td><span class="grk">ταύτας</span></td><td><span class="grk">ταῦτα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>The first syllable always carries the rough breathing and the circumflex (<span class="grk">οὗ-, αὕ-, ταῦ-</span>) – a quick recognition mark on the page.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption><span class="grk">αὐτός, αὐτή, αὐτό</span> – four uses by position (inflected like <span class="grk">ἐκεῖνος</span>)</caption>
+      <thead><tr><th>Use</th><th>In which position?</th><th>Example</th><th>Meaning</th><th>Latin</th></tr></thead>
+      <tbody>
+      <tr><th>1. Intensive &quot;-self&quot;</th><td>predicate (before the article or after the noun)</td><td><span class="grk">αὐτὸς ὁ βασιλεὺς λέγει</span> / <span class="grk">ὁ βασιλεὺς αὐτός</span></td><td>the king himself speaks</td><td>ipse</td></tr>
+      <tr><th>2. &quot;The same&quot; (identical)</th><td>attributive (article directly before it)</td><td><span class="grk">ὁ αὐτὸς βασιλεύς</span></td><td>the same king (not another king)</td><td>idem</td></tr>
+      <tr><th>3. 3rd person pronoun (unemphatic)</th><td>standing alone in the oblique cases (not with article + noun)</td><td><span class="grk">βλέπω αὐτόν</span></td><td>I see him</td><td>is / eum</td></tr>
+      <tr><th>4. Substantivized</th><td>article directly before it, with no accompanying noun</td><td><span class="grk">ὁ αὐτὸς ἔρχεται.</span> / <span class="grk">αὑτὴ ἔρχεται.</span></td><td>the same man comes – the second form with crasis: the same woman comes</td><td>idem</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The genitive <span class="grk">αὐτοῦ, αὐτῆς</span> = &quot;his / her&quot;</strong> – this is precisely the &quot;3rd person pronoun&quot; that Greek has no dedicated form for: for &quot;he&quot; the 3rd person borrows <span class="grk">αὐτός</span>, while <span class="grk">ἑαυτοῦ</span> (section 2) is used only when he points back at himself.</p>
+      </div>
+      <div class="tipp">
+        <p><strong>Crasis – the article fused into <span class="grk">αὐτός</span> (Lesson 15).</strong> An article ending in a vowel standing before a form beginning with <span class="grk">αὐ-</span> can merge into one word; the article's breathing becomes the coronis: <span class="grk">αὑτός</span> = <span class="grk">ὁ αὐτός</span>, <span class="grk">αὑτή</span> = <span class="grk">ἡ αὐτή</span>, <span class="grk">ταὐτό / ταὐτόν</span> = <span class="grk">τὸ αὐτό</span>. Careful: <span class="grk">αὑτοῦ</span> – the contracted variant of the reflexive <span class="grk">ἑαυτοῦ</span> – wears exactly that face but means &quot;himself&quot;.</p>
+      </div>
+    </section>
+
+    <section id="relative">
+      <h2>4. Relative &amp; <span class="grk">ὅστις</span></h2>
+      <p class="section-lead"><span class="grk">ὅς, ἥ, ὅ</span> opens a subordinate clause and ties it to its antecedent (Lesson 15). Inside the subordinate clause the case of the relative is decided by its own function there, not by agreement with the antecedent.</p>
+      <div class="table-wrap">
+      <table>
+      <caption><span class="grk">ὅς, ἥ, ὅ</span> – &quot;who/which…&quot;</caption>
+      <thead><tr><th colspan="3">Singular</th><th colspan="3">Plural</th></tr>
+      <tr><th>M.</th><th>F.</th><th>N.</th><th>M.</th><th>F.</th><th>N.</th></tr></thead>
+      <tbody>
+      <tr><th>Nominative</th><td><span class="grk">ὅς</span></td><td><span class="grk">ἥ</span></td><td><span class="grk">ὅ</span></td><td><span class="grk">οἵ</span></td><td><span class="grk">αἵ</span></td><td><span class="grk">ἅ</span></td></tr>
+      <tr><th>Genitive</th><td><span class="grk">οὗ</span></td><td><span class="grk">ἥς</span></td><td><span class="grk">οὗ</span></td><td><span class="grk">ὧν</span></td><td><span class="grk">ὧν</span></td><td><span class="grk">ὧν</span></td></tr>
+      <tr><th>Dative</th><td><span class="grk">ᾧ</span></td><td><span class="grk">ᾗ</span></td><td><span class="grk">ᾧ</span></td><td><span class="grk">οἷς</span></td><td><span class="grk">αἷς</span></td><td><span class="grk">οἷς</span></td></tr>
+      <tr><th>Accusative</th><td><span class="grk">ὅν</span></td><td><span class="grk">ἥν</span></td><td><span class="grk">ὅ</span></td><td><span class="grk">οὕς</span></td><td><span class="grk">ἅς</span></td><td><span class="grk">ἅ</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Relative vs article:</strong> the relative always carries rough breathing + accent (<span class="grk">ὅς, ἥ, ὅ, ὅν, οὗ</span>); the article has smooth breathing and no accent (<span class="grk">ὁ, ἥ, τὸ, τοῦ</span>). The clearest pair: <span class="grk">τοῦ</span> (article) vs <span class="grk">οὗ</span> (relative); in the plural <span class="grk">οἵ, αἵ, ἅ</span> vs <span class="grk">οἱ, αἱ, τά</span>.</p>
+        <p><strong>The indefinite relative <span class="grk">ὅστις, ἥτις, ὅ τι</span></strong> = <span class="grk">ὅς</span> + <span class="grk">τις</span> fused into one word, &quot;whoever / whatever&quot;, usually with a trailing <span class="grk">ἄν</span>; it also opens indirect questions (<span class="grk">πυθέσθαι αἵτινες γυναῖκες</span>, Lesson 18). The neuter is written separately as <span class="grk">ὅ,τι</span> (with a comma) when it means &quot;that which&quot;.</p>
+      </div>
+    </section>
+
+    <section id="interrogative">
+      <h2>5. Interrogative &amp; indefinite</h2>
+      <p class="section-lead">One word, two jobs: with the accent it is the <strong>interrogative</strong> &quot;who? what?&quot; (<span class="grk">τίς, τί</span>); without the accent it is <strong>indefinite</strong> &quot;someone, something&quot; (<span class="grk">τις, τι</span>) – an enclitic, a &quot;glue&quot; that leans back onto the word before it (Lesson 18).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Interrogative <span class="grk">τίς, τί</span> <small>– always accented</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Sg. m./f.</th><th>Sg. n.</th><th>Pl. m./f.</th><th>Pl. n.</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">τίς</span></td><td><span class="grk">τί</span></td><td><span class="grk">τίνες</span></td><td><span class="grk">τίνα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τίνος</span></td><td><span class="grk">τίνος</span></td><td><span class="grk">τίνων</span></td><td><span class="grk">τίνων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τίνι</span></td><td><span class="grk">τίνι</span></td><td><span class="grk">τίσι(ν)</span></td><td><span class="grk">τίσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τίνα</span></td><td><span class="grk">τί</span></td><td><span class="grk">τίνας</span></td><td><span class="grk">τίνα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Indefinite <span class="grk">τις, τι</span> <small>– enclitic, unaccented</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Sg. m./f.</th><th>Sg. n.</th><th>Pl. m./f.</th><th>Pl. n.</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">τις</span></td><td><span class="grk">τι</span></td><td><span class="grk">τινες</span></td><td><span class="grk">τινα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">του</span></td><td><span class="grk">του</span></td><td><span class="grk">τινων</span></td><td><span class="grk">τινων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῳ</span></td><td><span class="grk">τῳ</span></td><td><span class="grk">τισι(ν)</span></td><td><span class="grk">τισι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τινα</span></td><td><span class="grk">τι</span></td><td><span class="grk">τινας</span></td><td><span class="grk">τινα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>In indirect questions the interrogative keeps its accent: <span class="grk">ἐρωτῶ τί ποιεῖς</span> &quot;I ask what you are doing&quot;.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Pairs cast from the same mould:</strong> <span class="grk">πῶς</span> &quot;how?&quot; vs <span class="grk">πως</span> &quot;somehow&quot;; <span class="grk">ποῦ</span> &quot;where?&quot; vs <span class="grk">που</span> &quot;somewhere&quot;; <span class="grk">πότε</span> &quot;when?&quot; vs <span class="grk">ποτε</span> &quot;at some time&quot;. Test by adding a question mark to the translation: if it reads &quot;…who? / …what?&quot; there is an accent; if it just means &quot;someone&quot; there is none.</p>
+      </div>
+    </section>
+
+    <section id="numerals">
+      <h2>6. Numerals 1–100</h2>
+      <p class="section-lead">The numerals fall into three groups by behaviour: <strong>fully inflected</strong> (1), <strong>inflecting m./f. vs n.</strong> (3, 4), <strong>invariable</strong> (2, 5–10, 11–100). Gender and case always follow the noun beside them (Lesson 8).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>One <span class="grk">εἷς, μία, ἕν</span> <small>– inflected in all 3 genders</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th></tr></thead>
+          <tbody>
+          <tr><th>Nom.</th><td><span class="grk">εἷς</span></td><td><span class="grk">μία</span></td><td><span class="grk">ἕν</span></td></tr>
+          <tr><th>Gen.</th><td><span class="grk">ἑνός</span></td><td><span class="grk">μιᾶς</span></td><td><span class="grk">ἑνός</span></td></tr>
+          <tr><th>Dat.</th><td><span class="grk">ἑνί</span></td><td><span class="grk">μιᾷ</span></td><td><span class="grk">ἑνί</span></td></tr>
+          <tr><th>Acc.</th><td><span class="grk">ἕνα</span></td><td><span class="grk">μίαν</span></td><td><span class="grk">ἕν</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>Stands like an attributive adjective: <span class="grk">εἷς κλῆρος</span>, <span class="grk">μία μερίς</span>, <span class="grk">ἑνὸς κλήρου</span>.</p>
+        </div>
+        <div class="card">
+          <h3>Three &amp; four <span class="grk">τρεῖς, τέτταρες</span> <small>– m./f. vs n.</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>3 m./f.</th><th>3 n.</th><th>4 m./f.</th><th>4 n.</th></tr></thead>
+          <tbody>
+          <tr><th>Nom.</th><td><span class="grk">τρεῖς</span></td><td><span class="grk">τρία</span></td><td><span class="grk">τέτταρες</span></td><td><span class="grk">τέτταρα</span></td></tr>
+          <tr><th>Gen.</th><td><span class="grk">τριῶν</span></td><td><span class="grk">τριῶν</span></td><td><span class="grk">τεττάρων</span></td><td><span class="grk">τεττάρων</span></td></tr>
+          <tr><th>Dat.</th><td><span class="grk">τρισί(ν)</span></td><td><span class="grk">τρισί(ν)</span></td><td><span class="grk">τεττάροις</span></td><td><span class="grk">τεττάροις</span></td></tr>
+          <tr><th>Acc.</th><td><span class="grk">τρεῖς</span></td><td><span class="grk">τρία</span></td><td><span class="grk">τέτταρας</span></td><td><span class="grk">τέτταρα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>The neuter follows the noun: <span class="grk">τρία τέκνα</span>. <span class="grk">τέτταρες</span> is the Attic form; <span class="grk">τέσσαρες</span> is the later Koine form – recognizing both is enough.</p>
+        </div>
+        <div class="card">
+          <h3>Invariable <small>– 2, 5–10</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Greek</th><th>Meaning</th><th>Greek</th><th>Meaning</th></tr></thead>
+          <tbody>
+          <tr><td><span class="grk">δύο</span></td><td>two</td><td><span class="grk">ἑπτά</span></td><td>seven</td></tr>
+          <tr><td><span class="grk">πέντε</span></td><td>five</td><td><span class="grk">ὀκτώ</span></td><td>eight</td></tr>
+          <tr><td><span class="grk">ἕξ</span></td><td>six</td><td><span class="grk">ἐννέα</span></td><td>nine</td></tr>
+          <tr><td><span class="grk">δέκα</span></td><td>ten</td><td></td><td></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>One form for every case; the accompanying noun is always plural: <span class="grk">δύο βασιλεῖς</span>, <span class="grk">ἑπτὰ παῖδες</span>.</p>
+        </div>
+        <div class="card">
+          <h3>Tens &amp; hundreds <small>– 11–100</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Greek</th><th>Meaning</th><th>Note</th></tr></thead>
+          <tbody>
+          <tr><td><span class="grk">ἑνδέκα</span></td><td>11</td><td>invariable</td></tr>
+          <tr><td><span class="grk">δώδεκα</span></td><td>12</td><td>invariable: <span class="grk">δώδεκα μερίδας</span></td></tr>
+          <tr><td><span class="grk">τρεῖς καὶ δέκα</span></td><td>13</td><td>pattern &quot;units + and 10&quot; for 13–19</td></tr>
+          <tr><td><span class="grk">εἴκοσι</span></td><td>20</td><td>the tens 20–90 take the ending <span class="grk">-κόντα</span></td></tr>
+          <tr><td><span class="grk">εἷς καὶ εἴκοσι</span></td><td>21</td><td>pattern &quot;units + and tens&quot;</td></tr>
+          <tr><td><span class="grk">πεντήκοντα</span></td><td>50</td><td><span class="grk">πεντήκοντα ἰχθύας</span></td></tr>
+          <tr><td><span class="grk">ἑκατόν</span></td><td>100</td><td>invariable: <span class="grk">ἑκατὸν ἄστη</span></td></tr>
+          <tr><td><span class="grk">διακόσιοι, -αι, -α</span></td><td>200+</td><td>200–900 inflect like o-group adjectives: <span class="grk">διακόσιαι μερίδες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Confusable pairs:</strong> <span class="grk">εἷς</span> (one) vs <span class="grk">εἰς</span> (the preposition &quot;into&quot;, taking the accusative): εἷς has the rough breathing + the round circumflex, and counts things (<span class="grk">εἷς κλῆρος</span>); while <span class="grk">δέκα</span> (10) vs <span class="grk">δώδεκα</span> (12) differ by a single syllable – read carefully.</p>
+      </div>
+    </section>
+
+    <section id="notation">
+      <h2>7. Numeral notation in Attic texts</h2>
+      <p class="section-lead">On stone inscriptions, papyri and manuscripts the Greeks used symbols more compact than words; depending on the period there are <strong>two parallel systems</strong> (Lesson 8, section 11).</p>
+      <p><strong>The classical age: the acrophonic system.</strong> The symbols take the first letter of each number's name, stand side by side and add by rank, in exactly the spirit of Roman numerals:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The classical acrophonic system</caption>
+      <thead><tr><th>Symbol</th><th>Taken from</th><th>Value</th></tr></thead>
+      <tbody>
+      <tr><td><span class="grk">Ι</span></td><td>a counting stroke</td><td>1</td></tr>
+      <tr><td><span class="grk">Π</span></td><td><span class="grk">πέντε</span></td><td>5</td></tr>
+      <tr><td><span class="grk">Δ</span></td><td><span class="grk">δέκα</span></td><td>10</td></tr>
+      <tr><td><span class="grk">Η</span></td><td><span class="grk">ἑκατόν</span></td><td>100</td></tr>
+      <tr><td><span class="grk">Χ</span></td><td><span class="grk">χίλιοι</span></td><td>1.000</td></tr>
+      <tr><td><span class="grk">Μ</span></td><td><span class="grk">μύριοι</span></td><td>10.000</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>The letters stand side by side and add: <span class="grk">ΔΙ</span> = 10 + 1 = 11; like the Roman XI, read from large to small.</p>
+      <p><strong>Later: the alphabetic (Milesian) system, alive into the Byzantine era.</strong> The 27 letters split into three tiers by rank: units 1–9 take <span class="grk">α</span>–<span class="grk">θ</span>, tens 10–90 take <span class="grk">ι</span>–<span class="grk">ϙ</span>, hundreds 100–900 take <span class="grk">ρ</span>–<span class="grk">ϡ</span>. At the upper right of each numeral stands the <strong>keraia</strong> (&quot;little horn&quot;) marking &quot;this is a number&quot;: <span class="grk">αʹ</span> = 1, <span class="grk">βʹ</span> = 2, <span class="grk">γʹ</span> = 3, <span class="grk">δʹ</span> = 4, <span class="grk">εʹ</span> = 5, <span class="grk">ϛʹ</span> = 6, <span class="grk">ζʹ</span> = 7, <span class="grk">ηʹ</span> = 8, <span class="grk">θʹ</span> = 9; then: <span class="grk">ιʹ</span> = 10, <span class="grk">κʹ</span> = 20, <span class="grk">ρʹ</span> = 100.</p>
+      <p>Three &quot;off-alphabet&quot; cells: <span class="grk">ϛ</span> (6), <span class="grk">ϙ</span> (90) and <span class="grk">ϡ</span> (900) are three archaic letters (stigma continuing digamma; koppa; sampi) that long left the alphabet but were kept for exactly one job: serving as numerals. Assemble from large to small and add: <span class="grk">χξϛ</span> = 600 + 60 + 6 = 666, the &quot;number of the beast&quot; of Revelation 13,18 written in precisely this system.</p>
+      <div class="tipp">
+        <p><strong>Two confusable pairs:</strong> (1) <span class="grk">ϛ</span> (the numeral 6) looks almost exactly like <span class="grk">ς</span> (final sigma) – in a numeral row it always has a keraia after it (<span class="grk">ϛʹ</span>). (2) The keraia stands high at the upper right and is reserved for numbers (<span class="grk">ιʹ</span> = 10); the coronis sits midway up the letter and is followed by the initial vowel of the next word.</p>
+        <p><strong>The three-tier &quot;α–ι–ρ&quot; key:</strong> for units think alpha (<span class="grk">αʹ</span> = 1), for tens iota (<span class="grk">ιʹ</span> = 10), for hundreds rho (<span class="grk">ρʹ</span> = 100); peel from left to right and add: <span class="grk">ιβʹ</span> = 12, <span class="grk">κγʹ</span> = 23, <span class="grk">χξϛ</span> = 666.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>8. Self-test</h2>
+      <details>
+        <summary>How do <span class="grk">ἡμεῖς</span> and <span class="grk">ὑμεῖς</span> differ?</summary>
+        <p><span class="grk">ἡ-</span> = &quot;we&quot; (ἡμεῖς, ἡμῶν, ἡμῖν, ἡμᾶς); <span class="grk">ὑ-</span> = &quot;you (pl.)&quot; (ὑμεῖς, ὑμῶν, ὑμῖν, ὑμᾶς) – they differ by a single letter, like French nous/vous. Underline the differing letter when revising and read each pair aloud.</p>
+      </details>
+      <details>
+        <summary><span class="grk">τίς</span> and <span class="grk">τις</span>: one word or two?</summary>
+        <p>Two words. With the accent on the first syllable (<span class="grk">τίς, τί</span>) it is the interrogative &quot;who? what?&quot;; without the accent (<span class="grk">τις, τι</span>) it is the indefinite &quot;someone, something&quot;, an enclitic leaning on the word before it. Test by translation: if it reads &quot;…who?&quot; there is an accent; if it just means &quot;someone&quot; there is none.</p>
+      </details>
+      <details>
+        <summary><span class="grk">οἵ, αἵ, ἅ</span> and <span class="grk">οἱ, αἱ, τά</span> look cast from the same mould – how to tell them apart?</summary>
+        <p>The masculine/feminine/neuter plural of the relative always carries the accent on the iota/alpha (<span class="grk">οἵ, αἵ, ἅ</span>); the article does not (<span class="grk">οἱ, αἱ, τά</span>). <span class="grk">αἳ μάχονται</span> &quot;the (Amazons) who fight&quot; ≠ <span class="grk">αἱ Ἀμαζόνες</span> &quot;the Amazons&quot;.</p>
+      </details>
+      <details>
+        <summary>Distinguish <span class="grk">εἷς</span> and <span class="grk">εἰς</span>.</summary>
+        <p><span class="grk">εἷς</span> &quot;one&quot; is a numeral, with rough breathing + circumflex, standing with a noun (<span class="grk">εἷς κλῆρος</span>); <span class="grk">εἰς</span> &quot;into&quot; is a preposition, without the rough breathing, always demanding an accusative object after it.</p>
+      </details>
+      <details>
+        <summary><span class="grk">αὐτός</span> has three meanings – what decides?</summary>
+        <p>Position. Before the article or after the noun (predicate) = &quot;-self&quot;: <span class="grk">αὐτὸς ὁ βασιλεύς</span>. Article directly before it (attributive) = &quot;the same&quot;: <span class="grk">ὁ αὐτὸς βασιλεύς</span>. Standing alone in an oblique case = the 3rd person pronoun: <span class="grk">βλέπω αὐτόν</span> &quot;I see him&quot;.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>9. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, the chapters on pronouns and numerals.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, 2nd edition, the parts on pronouns (Pronomen) and numerals (Zahlwörter).</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, the sections on pronouns and numerals. Tables not quoted verbatim in the lessons (<span class="grk">οὗτος</span>, the full tables of <span class="grk">τίς</span> and <span class="grk">τις</span>, the plural of the reflexive) were compiled against Smyth.</li>
+        <li>The portal's terminology table: <a href="../../terminology.html">the definitions of &quot;enclitic&quot;, &quot;accent&quot; and &quot;deixis&quot;</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Pronouns &amp; Numerals – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

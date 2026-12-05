@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Declension I &amp; II – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Declension I &amp; II – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>The two largest declension families of Greek</strong>: the o-group (declension II) with the article <span class="grk">ὁ, ἡ, τό</span>, and the a-group (declension I). Our course meets the o-group first in Lesson 1; the a-group is introduced piece by piece across the lessons (e.g. <span class="grk">ἡ θάλασσα</span>, <span class="grk">ἡ γῆ</span> marked &quot;not yet covered&quot; in Lesson 1) – this page gathers the full tables of both, for reference and revision.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/declension-i-ii.html">Biến cách I &amp; II</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/01-foundations/index.html">Lesson 1 (the o-group, the masculine article, the genitive)</a> · <a href="../../lessons/02-verbs-present-vocative/index.html">Lesson 2 (the vocative)</a> · <a href="../../lessons/09-adjectives-two-three-endings-adverbs/index.html">Lesson 9 (three-ending adjectives, adverbs)</a>.</p>
+        <p>Cross-reference all three families: section 1 of the <a href="declension-iii.html">Declension III</a> page has a classification table of nouns by Gen. Sg. covering the o/a-groups and the consonant families.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#start">1. The article &amp; recognition</a></li>
+        <li><a href="#o">2. The o-group: masculine, neuter &amp; o-group feminines</a></li>
+        <li><a href="#a">3. The long-a group: α &amp; η</a></li>
+        <li><a href="#short">4. The short-a group &amp; a-group masculines</a></li>
+        <li><a href="#adj">5. Adjectives agreeing in gender</a></li>
+        <li><a href="#quiz">6. Self-test</a></li>
+        <li><a href="#sources">7. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="start">
+      <h2>1. The article &amp; recognition</h2>
+      <p class="section-lead"><strong>The article is the noun's passport</strong>: it tells you the gender (masculine/feminine/neuter), the number and the case. Always learn a new word with its article, e.g. <span class="grk">ἡ ἀγορά, ἀγορᾶς</span> – the <span class="grk">ἡ</span> shows the feminine gender, the genitive ending shows the family.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The article – singular</caption>
+      <thead><tr><th>Case</th><th>Masculine (m.)</th><th>Feminine (f.)</th><th>Neuter (n.)</th></tr></thead>
+      <tbody>
+      <tr><th>Nominative (Nom.)</th><td><span class="grk">ὁ</span></td><td><span class="grk">ἡ</span></td><td><span class="grk">τό</span></td></tr>
+      <tr><th>Genitive (Gen.)</th><td><span class="grk">τοῦ</span></td><td><span class="grk">τῆς</span></td><td><span class="grk">τοῦ</span></td></tr>
+      <tr><th>Dative (Dat.)</th><td><span class="grk">τῷ</span></td><td><span class="grk">τῇ</span></td><td><span class="grk">τῷ</span></td></tr>
+      <tr><th>Accusative (Acc.)</th><td><span class="grk">τόν</span></td><td><span class="grk">τήν</span></td><td><span class="grk">τό</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>The article – plural</caption>
+      <thead><tr><th>Case</th><th>Masculine (m.)</th><th>Feminine (f.)</th><th>Neuter (n.)</th></tr></thead>
+      <tbody>
+      <tr><th>Nominative (Nom.)</th><td><span class="grk">οἱ</span></td><td><span class="grk">αἱ</span></td><td><span class="grk">τά</span></td></tr>
+      <tr><th>Genitive (Gen.)</th><td><span class="grk">τῶν</span></td><td><span class="grk">τῶν</span></td><td><span class="grk">τῶν</span></td></tr>
+      <tr><th>Dative (Dat.)</th><td><span class="grk">τοῖς</span></td><td><span class="grk">ταῖς</span></td><td><span class="grk">τοῖς</span></td></tr>
+      <tr><th>Accusative (Acc.)</th><td><span class="grk">τούς</span></td><td><span class="grk">τάς</span></td><td><span class="grk">τά</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Before a noun, the acute-accented forms of the table switch to the grave: <span class="grk">τὸν λόγον</span>, <span class="grk">τὴν ἀγοράν</span>, <span class="grk">τὰ ἔργα</span>. The vocative takes no article: <span class="grk">ὦ ἄνθρωπε</span>.</p>
+      <div class="tipp">
+        <p><strong>The two big families.</strong> Masculine and neuter nouns follow the <strong>o-group (o-declension, declension II)</strong>: masculines end in <span class="grk">-ος</span>, neuters in <span class="grk">-ον</span>. Feminine nouns (and a few masculines) follow the <strong>a-group (a-declension, declension I)</strong>: they end in <span class="grk">-α</span> or <span class="grk">-η</span>. The a-group plural uses one set of endings for both masculine and feminine: <span class="grk">-αι, -ων, -αις, -ας</span>; only the o-group plural splits into <span class="grk">-οι/-α</span>. A few feminine nouns sidestep into the o-group while keeping the article <span class="grk">ἡ</span>: <span class="grk">ἡ νῆσος</span> (section 2).</p>
+      </div>
+    </section>
+
+    <section id="o">
+      <h2>2. The o-group: masculine, neuter &amp; o-group feminines</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ὁ δῆμος</span> <small>the people, community</small></h3>
+          <p class="stem">Stem <span class="grk">δημο-</span></p>
+          <p>The vocative drops the ending and keeps the stem: <span class="grk">ὦ δῆμε</span>. Compare <span class="grk">ὁ ἄνθρωπος</span> (Lesson 1) – the same set of endings. The nouns <span class="grk">ὁ θεός</span>, <span class="grk">ὁ ἵππος</span>, <span class="grk">ὁ οἶκος</span> decline like this table too.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ δῆμος</span></td><td><span class="grk">οἱ δῆμοι</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ δήμου</span></td><td><span class="grk">τῶν δήμων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ δήμῳ</span></td><td><span class="grk">τοῖς δήμοις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν δῆμον</span></td><td><span class="grk">τοὺς δήμους</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ δῆμε</span></td><td><span class="grk">ὦ δῆμοι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">τὸ ἔργον</span> <small>work, deed</small></h3>
+          <p class="stem">Stem <span class="grk">ἐργο-</span></p>
+          <p>A neuter always has nominative = accusative = vocative. The plural borrows the <span class="grk">-α</span> endings of declension I – one of the two places where the big families &quot;shake hands&quot; (the other: the plural genitive <span class="grk">-ων</span>).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">τὸ ἔργον</span></td><td><span class="grk">τὰ ἔργα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ ἔργου</span></td><td><span class="grk">τῶν ἔργων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ ἔργῳ</span></td><td><span class="grk">τοῖς ἔργοις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸ ἔργον</span></td><td><span class="grk">τὰ ἔργα</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ ἔργον</span></td><td><span class="grk">ὦ ἔργα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ νῆσος</span> <small>island</small></h3>
+          <p class="stem">Stem <span class="grk">νησο-</span></p>
+          <p>An <strong>feminine</strong> noun of the o-group is recognizable only by its article <span class="grk">ἡ</span>; every ending is identical to the masculine nouns: <span class="grk">ἡ νόσος</span> &quot;illness&quot;, <span class="grk">ἡ ὁδός</span> &quot;road&quot;, <span class="grk">ἡ βίβλος</span> &quot;book&quot;, <span class="grk">ἡ παρθένος</span> &quot;girl&quot; (Lesson 1). Adjectives still take the feminine a-group endings: <span class="grk">ἡ ἀγαθὴ νῆσος</span> (Lesson 9).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ νῆσος</span></td><td><span class="grk">αἱ νῆσοι</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς νήσου</span></td><td><span class="grk">τῶν νήσων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ νήσῳ</span></td><td><span class="grk">ταῖς νήσοις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν νῆσον</span></td><td><span class="grk">τὰς νήσους</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ νῆσε</span></td><td><span class="grk">ὦ νῆσοι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Accents.</strong> A noun accented on the final syllable (like <span class="grk">ὁ θεός</span>) keeps the grave in the forms with long endings that cannot take the circumflex: <span class="grk">τοῦ θεοῦ</span> but <span class="grk">τὸν θεόν</span>. The o-group plural genitive is written <span class="grk">-ων</span> without any accent mark: <span class="grk">τῶν δήμων</span>, <span class="grk">τῶν ἔργων</span>; only final-acute words like <span class="grk">θεός</span> contract into <span class="grk">θεῶν</span> with the circumflex. In the a-group, by contrast, the plural genitive is always <span class="grk">-ῶν</span> with the circumflex: <span class="grk">ἡμερῶν</span>, <span class="grk">θαλαττῶν</span>.</p>
+      </div>
+    </section>
+
+    <section id="a">
+      <h2>3. The long-a group: α &amp; η</h2>
+      <p class="section-lead">The singular genitive ending decides whether you see <span class="grk">-ης</span> or <span class="grk">-ας</span>: after <span class="grk">ε, ι, ρ</span> the α stays (<span class="grk">ἡ ἡμέρας, τῆς οἰκίας, τῆς ἀγορᾶς</span>); after any other consonant the α changes to η (<span class="grk">τῆς θαλάττης, τῆς δόξης</span>). The singular dative is always <span class="grk">ᾳ/ῃ</span> with the iota subscript.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ἡ θάλασσα</span> <small>sea</small></h3>
+          <p class="stem">Stem <span class="grk">θαλαττ-</span></p>
+          <p>The plural reverts to pure α: <span class="grk">θαλάτται, θαλαττῶν, θαλάτταις</span>. Same pattern: <span class="grk">ἡ γλῶσσα, γλώσσης</span> (double <span class="grk">σσ</span>), <span class="grk">ἡ θάλαττα</span> (a spelling variant).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ θάλασσα</span></td><td><span class="grk">αἱ θαλάτται</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς θαλάττης</span></td><td><span class="grk">τῶν θαλαττῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ θαλάττῃ</span></td><td><span class="grk">ταῖς θαλάτταις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν θάλατταν</span></td><td><span class="grk">τὰς θαλάττας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ θάλασσα</span></td><td><span class="grk">ὦ θαλάτται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ ἡμέρα</span> <small>day</small></h3>
+          <p class="stem">Stem <span class="grk">ἡμερ-</span></p>
+          <p>The α stands after ρ and so stays α throughout the singular. Same pattern: <span class="grk">ἡ οἰκία, οἰκίας</span> (after ι), <span class="grk">ἡ ἀγορά, ἀγορᾶς</span> (after ρ; the ending carries the circumflex).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ ἡμέρα</span></td><td><span class="grk">αἱ ἡμέραι</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς ἡμέρας</span></td><td><span class="grk">τῶν ἡμερῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ ἡμέρᾳ</span></td><td><span class="grk">ταῖς ἡμέραις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν ἡμέραν</span></td><td><span class="grk">τὰς ἡμέρας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ ἡμέρα</span></td><td><span class="grk">ὦ ἡμέραι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ δόξα</span> <small>glory, opinion</small></h3>
+          <p class="stem">Stem <span class="grk">δοξ-</span></p>
+          <p>Stem <span class="grk">δοξ-</span> (κ + σ fused into ξ). Same pattern: <span class="grk">ἡ γνώμη, γνώμης</span> (the stem <span class="grk">γνώμεν-</span> drops ν before σ).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ δόξα</span></td><td><span class="grk">αἱ δόξαι</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς δόξης</span></td><td><span class="grk">τῶν δοξῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ δόξῃ</span></td><td><span class="grk">ταῖς δόξαις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν δόξαν</span></td><td><span class="grk">τὰς δόξας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ δόξα</span></td><td><span class="grk">ὦ δόξαι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="short">
+      <h2>4. The short-a group &amp; a-group masculines</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ἡ γῆ</span> <small>earth, land</small></h3>
+          <p class="stem">Stem <span class="grk">γῆ-</span></p>
+          <p>The short-a family: an early long α contracted into η in Attic, but the plural still keeps the old α: <span class="grk">γαί, γάς</span>. Learn these forms one by one, do not guess: <span class="grk">ἡ γῆ, γῆς, γῇ, γῆν</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ γῆ</span></td><td><span class="grk">αἱ γαί</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς γῆς</span></td><td><span class="grk">τῶν γῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ γῇ</span></td><td><span class="grk">ταῖς γαῖς</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν γῆν</span></td><td><span class="grk">τὰς γάς</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ γῆ</span></td><td><span class="grk">ὦ γαί</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ὁ νεανίας</span> <small>young man</small></h3>
+          <p class="stem">Stem <span class="grk">νεανι-</span></p>
+          <p>A masculine noun can also belong to the a-group – the article <span class="grk">ὁ</span> reveals the gender, while the ending <span class="grk">-ας/-ης</span> reveals the family. Same pattern: <span class="grk">ὁ μαθητής, μαθητοῦ</span>, <span class="grk">ὁ στρατιώτης, στρατιώτου</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ νεανίας</span></td><td><span class="grk">οἱ νεανίαι</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ νεανίου</span></td><td><span class="grk">τῶν νεανιῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ νεανίᾳ</span></td><td><span class="grk">τοῖς νεανίαις</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν νεανίαν</span></td><td><span class="grk">τοὺς νεανίας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ νεανία</span></td><td><span class="grk">ὦ νεανίαι</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Spotting an a-group masculine.</strong> Quick rule: if the article is <span class="grk">ὁ</span> and the nominative ending is <span class="grk">-ας/-ης</span>, the noun belongs to the a-group; the ending <span class="grk">-ος</span> means the o-group. The genitive always settles the question: <span class="grk">τοῦ νεανίου</span> (a-group) vs <span class="grk">τοῦ δήμου</span> (o-group).</p>
+      </div>
+    </section>
+
+    <section id="adj">
+      <h2>5. Adjectives agreeing in gender</h2>
+      <p class="section-lead">An adjective of the &quot;one ending per stem-vowel&quot; type uses exactly the two families just learned: masculine o-group, feminine a-group, neuter o-group. The table below is <span class="grk">σοφός</span> (wise) – the mould of Lesson 9. Vocative: <span class="grk">ὦ σοφέ</span>.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">σοφός, σοφή, σοφόν</span> <small>wise</small></h3>
+          <div class="table-wrap">
+          <table>
+          <caption>Singular</caption>
+          <thead><tr><th>Case</th><th>Masculine (m.)</th><th>Feminine (f.)</th><th>Neuter (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">σοφός</span></td><td><span class="grk">σοφή</span></td><td><span class="grk">σοφόν</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">σοφοῦ</span></td><td><span class="grk">σοφῆς</span></td><td><span class="grk">σοφοῦ</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">σοφῷ</span></td><td><span class="grk">σοφῇ</span></td><td><span class="grk">σοφῷ</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">σοφόν</span></td><td><span class="grk">σοφήν</span></td><td><span class="grk">σοφόν</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">σοφέ</span></td><td><span class="grk">σοφή</span></td><td><span class="grk">σοφόν</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <div class="table-wrap">
+          <table>
+          <caption>Plural</caption>
+          <thead><tr><th>Case</th><th>Masculine (m.)</th><th>Feminine (f.)</th><th>Neuter (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">σοφοί</span></td><td><span class="grk">σοφαί</span></td><td><span class="grk">σοφά</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">σοφῶν</span></td><td><span class="grk">σοφῶν</span></td><td><span class="grk">σοφῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">σοφοῖς</span></td><td><span class="grk">σοφαῖς</span></td><td><span class="grk">σοφοῖς</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">σοφούς</span></td><td><span class="grk">σοφάς</span></td><td><span class="grk">σοφά</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">σοφοί</span></td><td><span class="grk">σοφαί</span></td><td><span class="grk">σοφά</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <p>Same mould: <span class="grk">ἀγαθός, ἀγαθή, ἀγαθόν</span> (good), <span class="grk">μικρός, μικρά, μικρόν</span> (small). One <span class="grk">σοφός</span> table already unlocks most dictionaries, because the masculine/neuter side is the familiar o-group.</p>
+    </section>
+
+    <section id="quiz">
+      <h2>6. Self-test</h2>
+      <details>
+        <summary>From <span class="grk">τῆς ἡμέρας</span>, derive the plural dative.</summary>
+        <p>Stem <span class="grk">ἡμερ-</span> + ending <span class="grk">-αις</span> = <span class="grk">ταῖς ἡμέραις</span>. The iota subscript appears only in the singular dative; the plural has none.</p>
+      </details>
+      <details>
+        <summary>Why does <span class="grk">ὁ νεανίας</span> belong to the a-group despite its masculine article?</summary>
+        <p>Declension attaches to the <strong>stem</strong>, not to the gender. The stem <span class="grk">νεανι-</span> ends in the vowel a and so takes the a-group endings; the masculine gender only decides the article <span class="grk">ὁ</span> and how the word translates (&quot;man / thing / deed&quot;).</p>
+      </details>
+      <details>
+        <summary>Fill in: <span class="grk">τὸν ____, τῶν ____, τὰ ____</span> of <span class="grk">τὸ ἔργον</span>.</summary>
+        <p><span class="grk">τὸν ἔργον, τῶν ἔργων, τὰ ἔργα</span>. Neuter: nominative = accusative = vocative; the plural borrows the <span class="grk">-α</span> endings.</p>
+      </details>
+      <details>
+        <summary>Analyse <span class="grk">σοφόν</span> in <span class="grk">τὸν σοφὸν ἄνθρωπον</span> and <span class="grk">τὸ σοφὸν ἔργον</span>.</summary>
+        <p>Both are singular accusatives; <span class="grk">σοφόν</span> is masculine in <span class="grk">τὸν σοφὸν ἄνθρωπον</span> because the adjective agrees with the noun's gender, neuter in <span class="grk">τὸ σοφὸν ἔργον</span>. The written form is identical, the gender differs – the article and the noun decide.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>7. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, the noun chapters, the sections on the first &amp; second declension.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, 2nd edition, the parts <em>1. Deklination</em> and <em>2. Deklination</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, the sections <em>First Declension</em> and <em>Second Declension</em>.</li>
+        <li>The portal's terminology table: <a href="../../terminology.html">the definition of &quot;declension&quot;</a> and the Latin correspondence 1, 2, 3.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Declension I &amp; II – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

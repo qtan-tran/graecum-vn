@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Declension III – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Declension III – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Use the genitive singular (Gen. Sg.) to identify the stem</strong>, then watch how that stem combines with each ending. The tables take classical Attic as the standard and give the full singular and plural.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/declension-iii.html">Biến cách III</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/07-third-declension-imperatives/index.html">Lesson 7 (declension III + three more consonant-stem families)</a> · <a href="../../lessons/09b-comparison-adjectives-adverbs/index.html">Lesson 09b (comparative/superlative, the εὐδαίμων mould)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#start">1. Recognition</a></li>
+        <li><a href="#stops">2. Stop consonants</a></li>
+        <li><a href="#liquids">3. ρ-stems and ν-stems</a></li>
+        <li><a href="#special">4. ι-, ευ- and σ-stems</a></li>
+        <li><a href="#adj">5. Two-nominative adjectives</a></li>
+        <li><a href="#quiz">6. Self-test</a></li>
+        <li><a href="#sources">7. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="start">
+      <h2>1. Recognition</h2>
+      <ol>
+        <li><strong>Learn each word with its article and Gen. Sg.</strong> The article gives the gender. Compare <span class="grk">ἡ ἐλπίς, ἐλπίδος</span> with <span class="grk">ἡ πόλις, πόλεως</span>. The two nominative singulars (Nom. Sg.) both end in <span class="grk">-ις</span>, yet the words decline differently.</li>
+        <li><strong>Find the stem.</strong> With many consonant patterns, drop the <span class="grk">-ος</span> of the Gen. Sg.: <span class="grk">φύλακος</span> &rarr; <span class="grk">φυλακ-</span>. With <span class="grk">πόλεως, βασιλέως, γένους</span>, use the Gen. Sg. to recognize the special pattern and look up the matching table.</li>
+        <li><strong>Choose the endings, then check the sound changes and accents.</strong> The two cells worth checking first are Nom. Sg. and the dative plural (Dat. Pl.). Also memorize the vocative singular (Voc. Sg.) if the pattern has a form of its own.</li>
+      </ol>
+      <div class="table-wrap">
+      <table>
+      <caption>Basic endings of the consonant patterns</caption>
+      <thead><tr><th>Case</th><th>Masculine/feminine (m./f.) · Sg.</th><th>Masculine/feminine (m./f.) · Pl.</th><th>Neuter (n.) · Sg.</th><th>Neuter (n.) · Pl.</th></tr></thead>
+      <tbody>
+      <tr><th>Nominative (Nom.)</th><td>-ς or ∅</td><td>-ες</td><td>∅</td><td>-α</td></tr>
+      <tr><th>Genitive (Gen.)</th><td>-ος</td><td>-ων</td><td>-ος</td><td>-ων</td></tr>
+      <tr><th>Dative (Dat.)</th><td>-ι</td><td>-σι(ν)</td><td>-ι</td><td>-σι(ν)</td></tr>
+      <tr><th>Accusative (Acc.)</th><td>usually -α, some patterns -ν</td><td>-ας</td><td>as Nom.</td><td>as Nom.</td></tr>
+      <tr><th>Vocative (Voc.)</th><td>depends on the pattern</td><td>as Nom.</td><td>as Nom.</td><td>as Nom.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p><strong>Notation.</strong> Nom. = nominative, Gen. = genitive, Dat. = dative, Acc. = accusative, Voc. = vocative. Sg. = singular, Pl. = plural, ∅ = no ending. In the vocative row, <span class="grk">ὦ</span> is the interjection used when calling out to someone.</p>
+      <p><strong>Look up the family by Gen. Sg.</strong> The table below covers both the o/a-groups (page <a href="declension-i-ii.html">Declension I &amp; II</a>) and the consonant families of this page: the singular genitive ending tells you which table to consult; the article gives the gender, including exceptions like the o-group feminines.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Classification of nouns by Gen. Sg.</caption>
+      <thead><tr><th>Gen. Sg. ends in</th><th>Family</th><th>Example (Nom. Sg., Gen. Sg.)</th></tr></thead>
+      <tbody>
+<tr><th>-ου</th><td>o-group, masculine</td><td><span class="grk">ὁ δῆμος, δήμου</span></td></tr>
+<tr><th>-ου</th><td>o-group, neuter</td><td><span class="grk">τὸ ἔργον, ἔργου</span></td></tr>
+<tr><th>-ου (Nom. -ος)</th><td>o-group feminines</td><td><span class="grk">ἡ νόσος, ἡ ὁδός, ἡ βίβλος, ἡ παρθένος</span></td></tr>
+<tr><th>-ου (Nom. -ας)</th><td>a-group masculines</td><td><span class="grk">ὁ νεανίας, νεανίου</span></td></tr>
+<tr><th>-ης / -ας</th><td>long-a group</td><td><span class="grk">ἡ ἡμέρα, ἡμέρας</span> · <span class="grk">ἡ δόξα, δόξης</span></td></tr>
+<tr><th>-ης (Nom. short -α)</th><td>short-a group</td><td><span class="grk">ἡ γῆ, γῆς</span></td></tr>
+<tr><th>-ος (drop -ς to get the stem)</th><td>III: stop consonants</td><td><span class="grk">ὁ φύλαξ, φύλακος</span> · <span class="grk">ἡ ἐλπίς, ἐλπίδος</span></td></tr>
+<tr><th>-ος</th><td>III: ρ-stems and ν-stems</td><td><span class="grk">ὁ ῥήτωρ, ῥήτορος</span> · <span class="grk">ὁ σωτήρ, σωτῆρος</span> · <span class="grk">ὁ ἀγών, ἀγῶνος</span></td></tr>
+<tr><th>-εως</th><td>III: ι- and ευ-stems</td><td><span class="grk">ἡ πόλις, πόλεως</span> · <span class="grk">ὁ βασιλεύς, βασιλέως</span></td></tr>
+<tr><th>-ους</th><td>III: σ-stems</td><td><span class="grk">τὸ γένος, γένους</span></td></tr>
+<tr><th>-ος (Nom. = Acc.)</th><td>III: neuters</td><td><span class="grk">τὸ σῶμα, σώματος</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Neuters.</strong> Nom. = Acc. = Voc. within the same number. The plural <span class="grk">-α</span> of many patterns can shift through contraction, as <span class="grk">γένεα</span> &rarr; <span class="grk">γένη</span>. In Attic, a plural neuter subject usually takes a singular verb.</p>
+      </div>
+      <p><strong>Accents.</strong> The long ending <span class="grk">-ων</span> usually forces the acute back to the second syllable from the end (recessive accent), as <span class="grk">φύλακος</span> &rarr; <span class="grk">φυλάκων</span>. The circumflex stands only on a long vowel or diphthong, within the limit of the last two syllables. With <span class="grk">-σι(ν)</span>, the bracketed <span class="grk">ν</span> is the <strong>movable nu</strong>, usual before a vowel or at a pause.</p>
+    </section>
+
+    <section id="stops">
+      <h2>2. Stop consonants (stops)</h2>
+      <div class="tipp">
+        <p><span class="grk">κ/γ/χ + σ &rarr; ξ</span> (velars) · <span class="grk">π/β/φ + σ &rarr; ψ</span> (labials) · <span class="grk">τ/δ/θ + σ &rarr; σ</span> (dentals).</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ὁ φύλαξ</span> <small>guard</small></h3>
+          <p class="stem">Stem <span class="grk">φυλακ-</span></p>
+          <p>κ + σ &rarr; ξ. Compare <span class="grk">φύλακος</span> with <span class="grk">φύλαξ</span> and <span class="grk">φύλαξι(ν)</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ φύλαξ</span></td><td><span class="grk">οἱ φύλακες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ φύλακος</span></td><td><span class="grk">τῶν φυλάκων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ φύλακι</span></td><td><span class="grk">τοῖς φύλαξι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν φύλακα</span></td><td><span class="grk">τοὺς φύλακας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ φύλαξ</span></td><td><span class="grk">ὦ φύλακες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ὁ γύψ</span> <small>vulture</small></h3>
+          <p class="stem">Stem <span class="grk">γυπ-</span></p>
+          <p>π + σ &rarr; ψ. The accent must be learned with the word: <span class="grk">γύψ</span> (also printed <span class="grk">γῦψ</span>), but <span class="grk">γυπός</span> and <span class="grk">γυψί(ν)</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ γύψ</span></td><td><span class="grk">οἱ γῦπες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ γυπός</span></td><td><span class="grk">τῶν γυπῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ γυπί</span></td><td><span class="grk">τοῖς γυψί(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν γῦπα</span></td><td><span class="grk">τοὺς γῦπας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ γύψ</span></td><td><span class="grk">ὦ γῦπες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ ἐλπίς</span> <small>hope</small></h3>
+          <p class="stem">Stem <span class="grk">ἐλπιδ-</span></p>
+          <p>δ drops before σ. The Attic Dat. Pl. is <span class="grk">ἐλπίσι(ν)</span>. This word's singular accusative is <span class="grk">ἐλπίδα</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ ἐλπίς</span></td><td><span class="grk">αἱ ἐλπίδες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς ἐλπίδος</span></td><td><span class="grk">τῶν ἐλπίδων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ ἐλπίδι</span></td><td><span class="grk">ταῖς ἐλπίσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν ἐλπίδα</span></td><td><span class="grk">τὰς ἐλπίδας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ ἐλπίς</span></td><td><span class="grk">ὦ ἐλπίδες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">τὸ σῶμα</span> <small>body</small></h3>
+          <p class="stem">Stem <span class="grk">σωματ-</span></p>
+          <p>τ drops at the word end in <span class="grk">σῶμα</span> and before σ in <span class="grk">σώμασι(ν)</span>. τ stands clearly in <span class="grk">σώματος</span> and <span class="grk">σώματα</span>. The words <span class="grk">ὄνομα, γράμμα</span> and <span class="grk">πρᾶγμα</span> follow the same <span class="grk">-ματ-</span> pattern.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">τὸ σῶμα</span></td><td><span class="grk">τὰ σώματα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ σώματος</span></td><td><span class="grk">τῶν σωμάτων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ σώματι</span></td><td><span class="grk">τοῖς σώμασι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸ σῶμα</span></td><td><span class="grk">τὰ σώματα</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ σῶμα</span></td><td><span class="grk">ὦ σώματα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Exceptions &amp; relatives of the dental family (Lesson 7).</strong> (1) <span class="grk">ἡ ἔρις, τῆς ἔριδος</span> &quot;strife&quot; and <span class="grk">ἡ χάρις, τῆς χάριτος</span> &quot;grace, favour&quot; take the irregular singular accusative <span class="grk">-ιν</span>: <span class="grk">τὴν ἔριν, τὴν χάριν</span> – ready-made in the phrase <span class="grk">χάριν ἔχομεν</span> &quot;we are grateful&quot;. (2) <span class="grk">τὸ φῶς, τοῦ φωτός</span> &quot;light&quot; – a neuter outside the <span class="grk">-μα</span> group. (3) Nouns with an anciently &quot;syncopated&quot; nominative, the stem differing completely from the visible forms: <span class="grk">ὁ πούς, τοῦ ποδός</span> &quot;foot&quot; (stem <span class="grk">ποδ-</span>: the dental drops before ς, the vowel ο lengthens into ου), the remaining cases decline evenly: <span class="grk">τοῦ ποδός, τῷ ποδί, τὸν πόδα</span>. Remember: <strong>the genitive is the identity card</strong> – it reveals the true stem, so vocabulary is always learned with it (<span class="grk">ἡ ἐλπίς, ἐλπίδος</span>…).</p>
+      </div>
+    </section>
+
+    <section id="liquids">
+      <h2>3. ρ-stems and ν-stems</h2>
+      <p class="section-lead">In many patterns with a stem ending in <span class="grk">ρ</span> or <span class="grk">ν</span>, the Nom. Sg. has the ∅ ending. Compare the long vowel with the short vowel within one table before calling the phenomenon <strong>vowel gradation (Ablaut)</strong>: <span class="grk">ῥήτωρ / ῥήτορος</span> shows the <em>lengthened grade</em> (Dehnstufe) and the <em>full grade</em> (Vollstufe); <span class="grk">ἀγών / ἀγῶνος</span> keeps <span class="grk">ω</span> in both forms. The <em>zero grade</em> (Nullstufe) is the missing grade, like the <span class="grk">πατρ-</span> part in <span class="grk">πατρός</span> compared with <span class="grk">πάτερ</span>.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ὁ ῥήτωρ</span> <small>orator</small></h3>
+          <p class="stem">Stem <span class="grk">ῥητορ-</span></p>
+          <p>The Nom. Sg. has ω; the remaining forms use ο. ρ stands unchanged before σ in <span class="grk">ῥήτορσι(ν)</span>. The Voc. Sg. <span class="grk">ῥῆτορ</span> carries the circumflex.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ ῥήτωρ</span></td><td><span class="grk">οἱ ῥήτορες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ ῥήτορος</span></td><td><span class="grk">τῶν ῥητόρων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ ῥήτορι</span></td><td><span class="grk">τοῖς ῥήτορσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν ῥήτορα</span></td><td><span class="grk">τοὺς ῥήτορας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ ῥῆτορ</span></td><td><span class="grk">ὦ ῥήτορες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ὁ σωτήρ</span> <small>saviour</small></h3>
+          <p class="stem">Stem <span class="grk">σωτηρ-</span></p>
+          <p>η appears through most of the table. The Dat. Pl. is <span class="grk">σωτῆρσι(ν)</span>. The Voc. Sg. is a form of its own, usually printed <span class="grk">σῶτερ</span> (also found as <span class="grk">σώτερ</span>).</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ σωτήρ</span></td><td><span class="grk">οἱ σωτῆρες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ σωτῆρος</span></td><td><span class="grk">τῶν σωτήρων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ σωτῆρι</span></td><td><span class="grk">τοῖς σωτῆρσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν σωτῆρα</span></td><td><span class="grk">τοὺς σωτῆρας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ σῶτερ</span></td><td><span class="grk">ὦ σωτῆρες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἡ χείρ</span> <small>hand</small></h3>
+          <p class="stem">Stem <span class="grk">χειρ- / χερ-</span></p>
+          <p>Memorize both stems <span class="grk">χειρ-</span> and <span class="grk">χερ-</span>. The Dat. Pl. uses <span class="grk">χερ-</span>, giving <span class="grk">χερσί(ν)</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ χείρ</span></td><td><span class="grk">αἱ χεῖρες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς χειρός</span></td><td><span class="grk">τῶν χειρῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ χειρί</span></td><td><span class="grk">ταῖς χερσί(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν χεῖρα</span></td><td><span class="grk">τὰς χεῖρας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ χείρ</span></td><td><span class="grk">ὦ χεῖρες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ὁ ἀγών</span> <small>contest, struggle</small></h3>
+          <p class="stem">Stem <span class="grk">ἀγων-</span></p>
+          <p>The ω is already inside the stem, as the Gen. Sg. <span class="grk">ἀγῶνος</span> shows. ν drops before <span class="grk">-σι(ν)</span>, giving <span class="grk">ἀγῶσι(ν)</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ ἀγών</span></td><td><span class="grk">οἱ ἀγῶνες</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ ἀγῶνος</span></td><td><span class="grk">τῶν ἀγώνων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ ἀγῶνι</span></td><td><span class="grk">τοῖς ἀγῶσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν ἀγῶνα</span></td><td><span class="grk">τοὺς ἀγῶνας</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ ἀγών</span></td><td><span class="grk">ὦ ἀγῶνες</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="special">
+      <h2>4. ι-, ευ- and σ-stems (special patterns)</h2>
+      <p><strong>Contraction</strong> fuses two vowels into one syllable, as <span class="grk">ε + ο &rarr; ου</span>. <strong>Quantitative metathesis</strong> keeps the two vowels in two syllables, as <span class="grk">ηο &rarr; εω</span> in the history of <span class="grk">πόλεως</span>.</p>
+      <div class="tipp">
+        <p><strong>The contraction pattern of σ-stems.</strong> After the σ between two vowels drops, <span class="grk">ε + ο &rarr; ου</span> (<span class="grk">γένους</span>), <span class="grk">ε + ι &rarr; ει</span> (<span class="grk">γένει</span>), <span class="grk">ε + α &rarr; η</span> (<span class="grk">γένη</span>), <span class="grk">ε + ω &rarr; ω</span> (<span class="grk">γενῶν</span>). In the masc./fem. Nom. Pl. of adjectives like <span class="grk">ἀληθής</span>, <span class="grk">ε + ε &rarr; ει</span> (<span class="grk">ἀληθεῖς</span>).</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">ἡ πόλις</span> <small>city</small></h3>
+          <p class="stem">Stem <span class="grk">πολι- / πολε-</span></p>
+          <p><span class="grk">πολι-</span> in the Nom., Acc. and Voc. Sg.; the Dat. Pl. uses <span class="grk">πολε-</span>. Learn the Gen. Sg. <span class="grk">πόλεως</span> on its own, the result of quantitative metathesis (ηο &rarr; εω). The acute sits on the third syllable from the end in both <span class="grk">πόλεως</span> and <span class="grk">πόλεων</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἡ πόλις</span></td><td><span class="grk">αἱ πόλεις</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τῆς πόλεως</span></td><td><span class="grk">τῶν πόλεων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῇ πόλει</span></td><td><span class="grk">ταῖς πόλεσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὴν πόλιν</span></td><td><span class="grk">τὰς πόλεις</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ πόλι</span></td><td><span class="grk">ὦ πόλεις</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ὁ βασιλεύς</span> <small>king</small></h3>
+          <p class="stem">Stem <span class="grk">βασιλευ- / βασιλε-</span></p>
+          <p>Compare <span class="grk">βασιλεῦσι(ν)</span>, keeping ευ, with <span class="grk">βασιλέως</span> and <span class="grk">βασιλέα</span>. Historically the stem had ϝ before the vowel; after ϝ was lost, the adjacent vowels changed case by case. The Nom./Voc. Pl. has both <span class="grk">βασιλῆς</span> and <span class="grk">βασιλεῖς</span>; learn the Acc. Pl. <span class="grk">βασιλέας</span> first, <span class="grk">βασιλεῖς</span> also occurs.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ὁ βασιλεύς</span></td><td><span class="grk">οἱ βασιλῆς / οἱ βασιλεῖς</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ βασιλέως</span></td><td><span class="grk">τῶν βασιλέων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ βασιλεῖ</span></td><td><span class="grk">τοῖς βασιλεῦσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸν βασιλέα</span></td><td><span class="grk">τοὺς βασιλέας / τοὺς βασιλεῖς</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ βασιλεῦ</span></td><td><span class="grk">ὦ βασιλῆς / ὦ βασιλεῖς</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">τὸ γένος</span> <small>race, kind</small></h3>
+          <p class="stem">Stem <span class="grk">γενεσ- / γενοσ-</span></p>
+          <p>The Nom./Acc./Voc. Sg. has the ο grade: <span class="grk">γένος</span>. In the forms whose ending begins with a vowel, the stem's σ drops and the vowels contract. The Dat. Pl. keeps one σ: <span class="grk">γένεσι(ν)</span>.</p>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Case</th><th>Singular</th><th>Plural</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">τὸ γένος</span></td><td><span class="grk">τὰ γένη</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">τοῦ γένους</span></td><td><span class="grk">τῶν γενῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">τῷ γένει</span></td><td><span class="grk">τοῖς γένεσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">τὸ γένος</span></td><td><span class="grk">τὰ γένη</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ὦ γένος</span></td><td><span class="grk">ὦ γένη</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="adj">
+      <h2>5. Two-nominative adjectives</h2>
+      <p class="section-lead">The two patterns below use one nominative form for masculine and feminine, and a separate form for the neuter. When reading, determine gender, number and case from the accompanying noun and from the phrase's job in the sentence.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="grk">εὐδαίμων, εὔδαιμον</span> <small>happy, prosperous</small></h3>
+          <p class="stem">Stem <span class="grk">εὐδαιμον-</span></p>
+          <p>The masc./fem. Nom. Sg. has ω; the neuter uses ο. The Dat. Pl. drops ν before σ and keeps the short ο.</p>
+          <div class="table-wrap">
+          <table>
+          <caption>Singular</caption>
+          <thead><tr><th>Case</th><th>Masculine/feminine (m./f.)</th><th>Neuter (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">εὐδαίμων</span></td><td><span class="grk">εὔδαιμον</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">εὐδαίμονος</span></td><td><span class="grk">εὐδαίμονος</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">εὐδαίμονι</span></td><td><span class="grk">εὐδαίμονι</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">εὐδαίμονα</span></td><td><span class="grk">εὔδαιμον</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">εὔδαιμον</span></td><td><span class="grk">εὔδαιμον</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <div class="table-wrap">
+          <table>
+          <caption>Plural</caption>
+          <thead><tr><th>Case</th><th>Masculine/feminine (m./f.)</th><th>Neuter (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">εὐδαίμονες</span></td><td><span class="grk">εὐδαίμονα</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">εὐδαιμόνων</span></td><td><span class="grk">εὐδαιμόνων</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">εὐδαίμοσι(ν)</span></td><td><span class="grk">εὐδαίμοσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">εὐδαίμονας</span></td><td><span class="grk">εὐδαίμονα</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">εὐδαίμονες</span></td><td><span class="grk">εὐδαίμονα</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="grk">ἀληθής, ἀληθές</span> <small>true</small></h3>
+          <p class="stem">Stem <span class="grk">ἀληθεσ-</span></p>
+          <p>The σ between vowels drops before contraction: <span class="grk">ἀληθοῦς, ἀληθεῖ, ἀληθῆ, ἀληθεῖς, ἀληθῶν</span>. The Dat. Pl. <span class="grk">ἀληθέσι(ν)</span> keeps the acute. The masc./fem. Acc. Pl. uses the same form as the Nom. Pl.</p>
+          <div class="table-wrap">
+          <table>
+          <caption>Singular</caption>
+          <thead><tr><th>Case</th><th>Masculine/feminine (m./f.)</th><th>Neuter (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἀληθής</span></td><td><span class="grk">ἀληθές</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">ἀληθοῦς</span></td><td><span class="grk">ἀληθοῦς</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">ἀληθεῖ</span></td><td><span class="grk">ἀληθεῖ</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">ἀληθῆ</span></td><td><span class="grk">ἀληθές</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ἀληθές</span></td><td><span class="grk">ἀληθές</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <div class="table-wrap">
+          <table>
+          <caption>Plural</caption>
+          <thead><tr><th>Case</th><th>Masculine/feminine (m./f.)</th><th>Neuter (n.)</th></tr></thead>
+          <tbody>
+          <tr><th>Nominative</th><td><span class="grk">ἀληθεῖς</span></td><td><span class="grk">ἀληθῆ</span></td></tr>
+          <tr><th>Genitive</th><td><span class="grk">ἀληθῶν</span></td><td><span class="grk">ἀληθῶν</span></td></tr>
+          <tr><th>Dative</th><td><span class="grk">ἀληθέσι(ν)</span></td><td><span class="grk">ἀληθέσι(ν)</span></td></tr>
+          <tr><th>Accusative</th><td><span class="grk">ἀληθεῖς</span></td><td><span class="grk">ἀληθῆ</span></td></tr>
+          <tr><th>Vocative</th><td><span class="grk">ἀληθεῖς</span></td><td><span class="grk">ἀληθῆ</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <p>Same σ-stem pattern: <span class="grk">εὐγενής, εὐγενές</span> (well-born), <span class="grk">σαφής, σαφές</span> (clear), <span class="grk">ἀσθενής, ἀσθενές</span> (weak) and <span class="grk">πλήρης, πλῆρες</span> (full). With <span class="grk">πλήρης</span>, watch the accent in <span class="grk">πλήρους, πλήρεις, πλήρη</span>.</p>
+    </section>
+
+    <section id="quiz">
+      <h2>6. Self-test</h2>
+      <details>
+        <summary>From the Gen. Sg. <span class="grk">ἐλπίδος</span>, how do you derive the Dat. Pl.?</summary>
+        <p><span class="grk">ἐλπίδος &rarr; ἐλπιδ- + -σι(ν) &rarr; ἐλπίσι(ν)</span>. The dental δ drops before σ.</p>
+      </details>
+      <details>
+        <summary>Why is the Gen. Sg. <span class="grk">σώματος</span> but the Nom. Sg. <span class="grk">σῶμα</span>?</summary>
+        <p><span class="grk">σωματ-</span> keeps τ before the ending <span class="grk">-ος</span>. The Nom. Sg. has no ending, and the word-final τ drops.</p>
+      </details>
+      <details>
+        <summary>Decline the Dat. Pl. of <span class="grk">ἀγών</span> and <span class="grk">εὐδαίμων</span>.</summary>
+        <p><span class="grk">ἀγῶσι(ν)</span> and <span class="grk">εὐδαίμοσι(ν)</span>. Both lose ν before σ and keep the stem vowel length used for the declension (<span class="grk">ἀγων-, εὐδαιμον-</span>).</p>
+      </details>
+      <details>
+        <summary>Analyse <span class="grk">ἀληθῆ</span> in <span class="grk">τὸν ἀληθῆ λόγον</span> and <span class="grk">τὰ ἀληθῆ ἔργα</span>.</summary>
+        <p>In <span class="grk">τὸν ἀληθῆ λόγον</span>, the article and the noun fix a masculine Acc. Sg. In <span class="grk">τὰ ἀληθῆ ἔργα</span>, the whole phrase is a neuter Nom. or Acc. Pl. You need the phrase's job in the sentence to choose between the two cases.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>7. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf#page=91"><em>The Cambridge Grammar of Classical Greek</em></a>, §§4.32–4.93 and §§5.26–5.30.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf#page=79"><em>Graecum-Compendium</em></a>, 2nd edition, the part <em>3. Deklination</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf#page=79"><em>A Greek Grammar for Colleges</em></a>, the part <em>Third Declension</em>.</li>
+        <li>LSJ, the entry <a href="https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n23109/">γύψ</a>, cross-checking the entry's accentuation.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Declension III – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

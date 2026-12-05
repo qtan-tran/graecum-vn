@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Participles &amp; Infinitives – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Participles &amp; Infinitives – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>The two &quot;intermediate&quot; forms of the verb</strong>: the participle wears the dress of an adjective (inflecting for case, gender and number like a noun), while the infinitive plays the role of a neuter noun (as object, after the article, after a governing verb). This page gathers the ten participle moulds, the circumstantial/attributive/substantivized structures, the genitive absolute, the AcI, the infinitive's relative time and the articular infinitive.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/participles-infinitives.html">Phân từ &amp; nguyên mẫu</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/18-aci-indirect-questions/index.html">Lesson 18 (AcI, indirect questions)</a> · <a href="../../lessons/19-participle-1/index.html">Lesson 19 (participles I: moulds, circumstantial, attributive, AccP)</a> · <a href="../../../lessons/20-participle-2/index.html">Lesson 20 (participles II: the genitive absolute, Vietnamese)</a> · <a href="../../../lessons/25-indirect-speech-sequence-of-tenses/index.html">Lesson 25 (indirect speech, relative time, Vietnamese)</a> · <a href="../../../lessons/26-result-clauses-indirect-speech-hos/index.html">Lesson 26 (ὡς + infinitive, Vietnamese)</a> · <a href="../../../lessons/27-articular-infinitive-apollodor/index.html">Lesson 27 (the articular infinitive, Vietnamese)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#map">1. Participles: the map of ten moulds</a></li>
+        <li><a href="#decl">2. Declension of the participle</a></li>
+        <li><a href="#irregular">3. Irregular stems &amp; accent traps</a></li>
+        <li><a href="#circumstantial">4. The circumstantial participle: five meanings</a></li>
+        <li><a href="#attributive">5. Attributive, substantivized &amp; accusative + participle</a></li>
+        <li><a href="#genabs">6. The genitive absolute</a></li>
+        <li><a href="#channels">7. Infinitive: AcI &amp; the channels</a></li>
+        <li><a href="#time">8. Relative time &amp; negation</a></li>
+        <li><a href="#articular">9. The articular infinitive</a></li>
+        <li><a href="#quiz">10. Self-test</a></li>
+        <li><a href="#sources">11. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="map">
+      <h2>1. Participles: the map of ten moulds</h2>
+      <p class="section-lead"><strong>One mould for each tense and each voice</strong> (Lesson 19), all inflecting by declension III in the M./N. and by declension I in the F. The active has only present, aorist, future and perfect; middle/passive share one ending system <span class="grk">-μενος</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The four tenses of the participle (Lesson 19)</caption>
+      <thead><tr><th>Tense</th><th>Active</th><th>Middle</th><th>Passive</th><th>Conceptual meaning</th></tr></thead>
+      <tbody>
+      <tr><td>Present</td><td class="grk">λύων</td><td class="grk">λυόμενος</td><td class="em">= middle</td><td>loosing (ongoing)</td></tr>
+      <tr><td>Aorist</td><td class="grk">λύσας</td><td class="grk">λυσάμενος</td><td class="grk">λυθείς</td><td>having loosed / having loosed for oneself / having been loosed</td></tr>
+      <tr><td>Future</td><td class="grk">λύσων</td><td class="grk">λυσόμενος</td><td class="em">λυσθήσων (rare)</td><td>going to loose / in order to loose</td></tr>
+      <tr><td>Perfect</td><td class="grk">λελυκώς</td><td class="grk">λελυμένος</td><td class="em">= middle</td><td>having loosed already</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Middle/passive &amp; perfect: masculine nominative + genitive (Lesson 19)</caption>
+      <thead><tr><th>Mould</th><th>M. (Nom. / Gen.)</th><th>F.</th><th>N.</th><th>Conceptual meaning</th></tr></thead>
+      <tbody>
+      <tr><td>Present middle/passive</td><td class="grk">λυόμενος / λυομένου</td><td class="grk">λυομένη</td><td class="grk">λυόμενον</td><td>loosing for oneself / being loosed</td></tr>
+      <tr><td>Aorist middle</td><td class="grk">λυσάμενος / λυσαμένου</td><td class="grk">λυσαμένη</td><td class="grk">λυσάμενον</td><td>having loosed for oneself (once)</td></tr>
+      <tr><td>Aorist passive</td><td class="grk">λυθείς / λυθέντος</td><td class="grk">λυθεῖσα</td><td class="grk">λυθέν</td><td>having been loosed (once)</td></tr>
+      <tr><td>Perfect active</td><td class="grk">λελυκώς / λελυκότος</td><td class="grk">λελυκυῖα</td><td class="grk">λελυκός</td><td>having loosed (state resulting)</td></tr>
+      <tr><td>Perfect middle/passive</td><td class="grk">λελυμένος / λελυμένου</td><td class="grk">λελυμένη</td><td class="grk">λελυμένον</td><td>having been loosed (state resulting)</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="decl">
+      <h2>2. Declension of the participle</h2>
+      <p class="section-lead"><strong>The masculine and neuter inflect by declension III on the stem <span class="grk">-οντ-</span></strong>, the feminine borrows declension I with the ending <span class="grk">-ουσα</span> (Lesson 19). Model table: the present active participle <span class="grk">λύων</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption><span class="grk">λύων, λύουσα, λῦον</span> (Lesson 19)</caption>
+      <thead><tr><th></th><th>M.</th><th>F.</th><th>N.</th></tr></thead>
+      <tbody>
+      <tr><td><em>Singular</em></td><td class="em"></td><td class="em"></td><td class="em"></td></tr>
+      <tr><td>Nom.</td><td class="grk">λύων</td><td class="grk">λύουσα</td><td class="grk">λῦον</td></tr>
+      <tr><td>Gen.</td><td class="grk">λύοντος</td><td class="grk">λυούσης</td><td class="grk">λύοντος</td></tr>
+      <tr><td>Dat.</td><td class="grk">λύοντι</td><td class="grk">λυούσῃ</td><td class="grk">λύοντι</td></tr>
+      <tr><td>Acc.</td><td class="grk">λύοντα</td><td class="grk">λύουσαν</td><td class="grk">λῦον</td></tr>
+      <tr><td><em>Plural</em></td><td class="em"></td><td class="em"></td><td class="em"></td></tr>
+      <tr><td>Nom.</td><td class="grk">λύοντες</td><td class="grk">λύουσαι</td><td class="grk">λύοντα</td></tr>
+      <tr><td>Gen.</td><td class="grk">λυόντων</td><td class="grk">λυουσῶν</td><td class="grk">λυόντων</td></tr>
+      <tr><td>Dat.</td><td class="grk">λύουσι(ν)</td><td class="grk">λυούσαις</td><td class="grk">λύουσι(ν)</td></tr>
+      <tr><td>Acc.</td><td class="grk">λύοντας</td><td class="grk">λυούσας</td><td class="grk">λύοντα</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The most dangerous pair</strong>: <span class="grk">λύων</span> (masculine nominative) vs <span class="grk">λῦον</span> (neuter nominative/accusative) – they differ only in one accent stroke and the ending <span class="grk">-ων/-ον</span>. Look up the noun the participle agrees with: masculine <span class="grk">ὁ</span> takes <span class="grk">-ων</span>, neuter <span class="grk">τὸ</span> takes <span class="grk">-ον</span>.</p>
+      </div>
+    </section>
+
+    <section id="irregular">
+      <h2>3. Irregular stems &amp; accent traps</h2>
+      <p class="section-lead"><strong>The second-aorist participle peels off the augment</strong> (Lesson 19): the narrative aorist has the augment, the participle takes back the bare stem. Five verbs of the &quot;known by face&quot; group from earlier lessons:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Aorist with augment vs participle without (Lesson 19)</caption>
+      <thead><tr><th>Verb</th><th>Aorist (with augment)</th><th>Participle (no augment)</th><th>Masculine genitive</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">λαμβάνω &quot;take&quot;</td><td class="grk">ἔλαβον</td><td class="grk">λαβών, λαβοῦσα, λαβόν</td><td class="grk">λαβόντος</td></tr>
+      <tr><td class="grk">φημί &quot;say&quot;</td><td class="grk">εἶπον</td><td class="grk">εἰπών, εἰποῦσα, εἰπόν</td><td class="grk">εἰπόντος</td></tr>
+      <tr><td class="grk">ὁράω &quot;see&quot;</td><td class="grk">εἶδον</td><td class="grk">ἰδών, ἰδοῦσα, ἰδόν</td><td class="grk">ἰδόντος</td></tr>
+      <tr><td class="grk">ἔρχομαι &quot;come&quot;</td><td class="grk">ἦλθον</td><td class="grk">ἐλθών, ἐλθοῦσα, ἐλθόν</td><td class="grk">ἐλθόντος</td></tr>
+      <tr><td class="grk">ἄγω &quot;lead&quot;</td><td class="grk">ἤγαγον</td><td class="grk">ἀγαγών, ἀγαγοῦσα, ἀγαγόν</td><td class="grk">ἀγαγόντος</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong><span class="grk">λάβων</span> vs <span class="grk">λαβών</span></strong>: same three letters, only the accent position differs – present active &quot;taking&quot; (accent on the stem <span class="grk">λάβ-</span>) vs aorist active &quot;having taken&quot; (accent smooth on <span class="grk">-ών</span>). Ask the clock: an action simultaneous with the main verb is <span class="grk">λάβων</span>; before the main verb, <span class="grk">λαβών</span>.</p>
+      </div>
+    </section>
+
+    <section id="circumstantial">
+      <h2>4. The circumstantial participle: five meanings</h2>
+      <p class="section-lead"><strong>A subordinate clause in shorthand</strong> (Lesson 19): the circumstantial participle stands between subject and main verb, with no article, agreeing in gender-case-number with its own subject. Five meanings read out of the context:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The five meanings of the circumstantial participle (Lesson 19)</caption>
+      <thead><tr><th>Meaning</th><th>Verbatim example</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Time</strong> (when / after)</td><td class="grk">Δευτέρας δὴ διαμαρτὼν ὁ Δόρκων ἐλπίδος … ἔγνω</td><td>&quot;Dorcon, <em>after</em> missing the hope a second time, decided…&quot;</td></tr>
+      <tr><td><strong>Cause</strong> (because)</td><td class="grk">τὸν ἔλεγχον αἰδούμενος … ἔκειτο σιωπῶν</td><td>&quot;<em>out of respect</em> for the rebuke, he kept lying silent…&quot;</td></tr>
+      <tr><td><strong>Concession</strong> (although)</td><td class="grk">ποιμενικὴν παιδιὰν νομίζοντες … οὐδὲν ὀργισθέντες</td><td>&quot;<em>although</em> it went so far, they took it as a shepherd's game and were not angry at all&quot;</td></tr>
+      <tr><td><strong>Means</strong> (by)</td><td class="grk">πολλὴν εἶχεν ἐλπίδα τῷ σχήματι φοβήσας λαβεῖν</td><td>&quot;he had great hope: <em>by</em> that shape, after frightening him, of winning her&quot;</td></tr>
+      <tr><td><strong>Condition</strong> (if)</td><td class="grk">εἰ δὲ φοβῇ μὴ ἐλθὼν πάθῃς τι ἐξ ἐμοῦ ἄχαρι</td><td>&quot;but if you fear that, <em>if</em> you come, you will suffer something unpleasant from me&quot; (Lesson 18)</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="attributive">
+      <h2>5. Attributive, substantivized &amp; accusative + participle</h2>
+      <p class="section-lead"><strong>The article is the arbiter</strong> (Lesson 19): one and the same participle, with a repeated article in front is attributive; article + participle standing alone is substantivized; with no article at all it is circumstantial.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Three roles by the article (Lesson 19)</caption>
+      <thead><tr><th>Sentence</th><th>The arbiter</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ὁ κύων φυλάσσων τὰ πρόβατα</td><td>no article before the participle</td><td><strong>circumstantial:</strong> &quot;the dog, <em>while/because</em> guarding the sheep, …&quot;</td></tr>
+      <tr><td class="grk">ὁ κύων ὁ φυλάσσων τὰ πρόβατα</td><td>article repeated before the participle</td><td><strong>attributive:</strong> &quot;the dog <em>(that is) guarding</em> the sheep&quot;</td></tr>
+      <tr><td class="grk">ὁ φυλάσσων τὰ πρόβατα</td><td>article + participle, no noun</td><td><strong>substantivized:</strong> &quot;<em>the one</em> guarding the sheep&quot; – a complete noun</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p><strong>Accusative + participle (AccP)</strong>: the subject of an AcI dressed in a participle (Lesson 19), common after verbs of perception (&quot;see someone doing something&quot;) and after verbs of motion (future participle, purpose meaning):</p>
+      <div class="table-wrap">
+      <table>
+      <caption>AccP: three moulds met in the texts (Lesson 19)</caption>
+      <thead><tr><th>Verbatim</th><th>Peeling</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">τὴν καταιδεσθεῖσαν τῇ διαμαρτίᾳ ὑποχωρεῖν</td><td>accusative <span class="grk">τὴν</span> + aorist passive <span class="grk">καταιδεσθεῖσαν</span> (the mother) + infinitive <span class="grk">ὑποχωρεῖν</span></td><td>&quot;to show the mother – <em>ashamed of her slip</em> – withdrawing&quot;</td></tr>
+      <tr><td class="grk">ἰδών τινα… βαδίζοντα</td><td>perception verb <span class="grk">ἰδών</span> + accusative + present participle <span class="grk">βαδίζοντα</span></td><td>&quot;seeing someone walking&quot;</td></tr>
+      <tr><td class="grk">πέμπε τινὰς τῶν φίλων τὰ πιστὰ ληψομένους</td><td>motion verb <span class="grk">πέμπε</span> &quot;send&quot; + accusative + future middle participle <span class="grk">ληψομένους</span></td><td>&quot;send some of his friends <em>to receive</em> the pledges&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="genabs">
+      <h2>6. The genitive absolute</h2>
+      <p class="section-lead"><strong>A clause set free</strong> (Lesson 20): its own subject + participle, both in the genitive, standing loose outside the main sentence. The ten moulds of Lesson 19 are reused unchanged. Four meanings unfold back into clauses:</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The four meanings of the genitive absolute (Lesson 20)</caption>
+      <thead><tr><th>Meaning</th><th>Test question</th><th>Expands into</th></tr></thead>
+      <tbody>
+      <tr><td><strong>When</strong> (time)</td><td>&quot;at what time?&quot;</td><td><span class="grk">ἐπεί / ὅτε</span> + clause</td></tr>
+      <tr><td><strong>Because</strong> (cause)</td><td>&quot;why?&quot;</td><td><span class="grk">ἐπεί</span> + clause</td></tr>
+      <tr><td><strong>Although</strong> (concession)</td><td>&quot;it sounds opposite, and still…?&quot;</td><td><span class="grk">καίπερ</span> + ptcp (sometimes) or left understood</td></tr>
+      <tr><td><strong>By</strong> (means)</td><td>&quot;how?&quot;</td><td>used as a manner expression, rare in the GA</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The golden rule: the two subjects must differ.</strong> When the participle's subject is <em>different from</em> the main clause's subject, use the genitive absolute (<span class="grk">Ἀλεξάνδρου ὄντος</span>, <span class="grk">κατέβη</span> – Alexander &quot;being&quot;, someone else went down). When they are the same, use the nominative circumstantial participle (<span class="grk">ἰδὼν τὸν λύκον ὁ κύων ὥρμησεν</span> – the same dog both sees and charges). This is the number-one diagnostic question.</p>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Three &quot;shorthand clause&quot; structures compared (Lesson 20)</caption>
+      <thead><tr><th>Structure</th><th>Shape</th><th>Subject of the minor clause</th><th>Taught in</th></tr></thead>
+      <tbody>
+      <tr><td><strong>AcI</strong> (accusative + infinitive)</td><td>accusative object + infinitive</td><td>that very object</td><td>Lessons 4, 18</td></tr>
+      <tr><td><strong>AccP</strong> (accusative + participle)</td><td>accusative object + ptcp in the accusative</td><td>that very object</td><td>Lesson 19</td></tr>
+      <tr><td><strong>Genitive absolute</strong></td><td>GN + ptcp in the genitive, bare</td><td>that very genitive, <em>absent from the main clause</em></td><td><strong>Lesson 20</strong></td></tr>
+      </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section id="channels">
+      <h2>7. Infinitive: AcI &amp; the channels</h2>
+      <p class="section-lead"><strong>Each governing verb opens its own channel</strong> (Lesson 25): say-think go with <span class="grk">ὅτι</span> + a finite verb or the AcI; ask goes with <span class="grk">εἰ/ὅστις/τίς</span>; command and entreat go with the infinitive; promise-hope goes with <span class="grk">ὡς</span> + infinitive (Lesson 26).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Governing verbs and reporting channels (Lesson 25)</caption>
+      <thead><tr><th>Governing verb</th><th>Channel</th><th>Example</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">εἶπον, ἔφη, ἔφασκεν, ὡμολόγησε</td><td><span class="grk">ὅτι</span> + finite verb, or AcI</td><td class="grk">εἶπον ὅτι ἕτοιμος εἴην δοῦναι</td></tr>
+      <tr><td class="grk">ἠρώτων (&quot;I asked&quot;)</td><td>indirect question: <span class="grk">εἰ/ὅστις/τίς</span> + finite verb</td><td class="grk">ἠρώτων εἰ βούλοιτό με σῶσαι</td></tr>
+      <tr><td class="grk">ἐκέλευσεν (&quot;he ordered&quot;)</td><td>infinitive</td><td class="grk">τὰ ἐν τῇ κιβωτῷ λαβεῖν ἐκέλευσεν</td></tr>
+      <tr><td class="grk">ἐδεόμην (&quot;I begged&quot;)</td><td>infinitive</td><td class="grk">ἐδεόμην αὐτοῦ ἐφόδιά μοι δοῦναι</td></tr>
+      <tr><td class="grk">ἠπιστάμην (&quot;I knew&quot;)</td><td><span class="grk">ὅτι</span> + finite verb</td><td class="grk">ἠπιστάμην μὲν οὖν ὅτι οὔτε θεοὺς οὔτʼ ἀνθρώπους νομίζει</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>The idea and the right door (Lesson 20)</caption>
+      <thead><tr><th>The idea to express</th><th>The right door</th><th>Example</th><th>The classic mistake</th></tr></thead>
+      <tbody>
+      <tr><td>Think / say / order that X does something</td><td><strong>AcI</strong> – infinitive as the object clause</td><td><span class="grk">νομίζω τὸν ἄνδρα σοφὸν εἶναι</span> &quot;I think the man is wise&quot;</td><td>*ptcp: <span class="grk">νομίζω τὸν ἄνδρα σοφὸν ὄντα</span> – understandable but not standard Attic style</td></tr>
+      <tr><td>Perceive that X is doing something (see, hear, catch in the act)</td><td><strong>AccP</strong> – accusative participle after a perception verb</td><td><span class="grk">ἰδών τινα… βαδίζοντα</span> &quot;seeing someone walking&quot;</td><td>*infinitive: <span class="grk">ἰδεῖν τινα βαδίζειν</span> – wrong door! Perception takes the ptcp</td></tr>
+      <tr><td>The purpose of a movement (go in order to do what?)</td><td><strong>Future ptcp</strong> after a motion verb, or <span class="grk">ἵνα</span> + subjunctive</td><td><span class="grk">ἀφίκοντο δεησόμενοι</span> (Lesson 18); <span class="grk">ἵνα μὴ φανῶσιν</span> (Lesson 16)</td><td>*infinitive: Greek does <em>not</em> use a purpose infinitive like English <em>come to see</em> after motion verbs</td></tr>
+      <tr><td>Circumstance / attributive / GA</td><td><strong>Participle only</strong> – the infinitive cannot</td><td><span class="grk">ἰδὼν τὸν λύκον ὁ κύων ὥρμησεν</span> (Lesson 19); <span class="grk">Ἰσθμίων ὄντων</span> (Lesson 20)</td><td>no other door exists: this is the participle's own ground</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Channel 3 after verbs of promise-hope uses <span class="grk">ὡς</span> + infinitive (Lesson 26): <span class="grk">ἤλπισεν ὡς ἐλεύσεσθαι</span> &quot;he hoped to come&quot;; the same <span class="grk">ὡς</span> after a motion verb is purpose: <span class="grk">ἦλθεν ὡς ἰδεῖν</span> &quot;he came to see&quot;.</p>
+    </section>
+
+    <section id="time">
+      <h2>8. Relative time &amp; negation</h2>
+      <p class="section-lead"><strong>The infinitive has no augment, so it points to no point in time, only to a <em>stance</em> relative to the governing verb</strong> (Lesson 25): present = simultaneous, aorist = earlier or a single event, future = afterwards, perfect = &quot;already done&quot;. The negation of the infinitive (and of every non-indicative mood) is <span class="grk">μή</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The four infinitives by relative time (Lesson 25)</caption>
+      <thead><tr><th>Infinitive</th><th>Relative time</th><th>In indirect speech</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">λύειν</td><td>simultaneous with the governing verb</td><td>a standing order, progressive negation: <span class="grk">μὴ διαλέγεσθαι</span> &quot;do not keep conversing…&quot; (Lesson 18, Arrian)</td></tr>
+      <tr><td class="grk">λῦσαι</td><td>earlier (or: a single event)</td><td>a specific order: <span class="grk">τὰ ἐν τῇ κιβωτῷ λαβεῖν ἐκέλευσεν</span> &quot;he ordered to take the things in the chest&quot;; entreaty: <span class="grk">ἐφόδιά μοι δοῦναι</span> &quot;to give me travel money&quot;</td></tr>
+      <tr><td class="grk">λύσειν</td><td>afterwards (future)</td><td>promise, acceptance: <span class="grk">ταῦτα ποιήσειν</span> &quot;to do this&quot;, <span class="grk">με σώσειν</span> &quot;to save me&quot;, <span class="grk">ἀγαπήσειν</span> &quot;to be content&quot;</td></tr>
+      <tr><td class="grk">λελυκέναι</td><td>earlier, stressing &quot;already done&quot;</td><td>rare in commands; commonest after say-think verbs in the AcI channel</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p><strong>Negation of the participle – contrast with the infinitive.</strong> The circumstantial participle states a fact and is therefore negated with <span class="grk">οὐ</span> (<span class="grk">οὐδὲν ὀργισθέντες</span>, Lesson 19); the exception: the conditional participle – or a participle inside a sentence-type that demands <span class="grk">μὴ</span>, such as a fear clause – follows the world of the non-indicative: <span class="grk">εἰ δὲ φοβῇ μὴ ἐλθὼν πάθῃς τι ἐξ ἐμοῦ ἄχαρι</span> &quot;if you fear that, if you come, you will suffer something unpleasant from me&quot; (Lessons 18, 19).</p>
+    </section>
+
+    <section id="articular">
+      <h2>9. The articular infinitive</h2>
+      <p class="section-lead"><strong>A verb dressed as a noun</strong> (Lesson 27): <span class="grk">τὸ</span> + infinitive is a neuter noun &quot;the doing&quot;, inflecting through all four cases; the subject inside stands in the accusative. Relative time and the negation <span class="grk">μή</span> keep the laws of section 8.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The four cases of <span class="grk">τὸ ποιεῖν</span> (Lesson 27)</caption>
+      <thead><tr><th>Case</th><th>Form</th><th>Literal meaning</th><th>Learned meaning</th></tr></thead>
+      <tbody>
+      <tr><td>Nominative</td><td class="grk">τὸ ποιεῖν</td><td>&quot;the doing&quot;</td><td>doing (as a concept)</td></tr>
+      <tr><td>Genitive</td><td class="grk">τοῦ ποιεῖν</td><td>&quot;of the doing&quot;</td><td>of/for doing… (limitation, after prepositions)</td></tr>
+      <tr><td>Dative</td><td class="grk">τῷ ποιεῖν</td><td>&quot;for the doing&quot;</td><td>by doing, at the same time as doing</td></tr>
+      <tr><td>Accusative</td><td class="grk">τὸ ποιεῖν</td><td>&quot;the doing&quot; (as object)</td><td>doing (as the object of a verb)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Preposition + article + infinitive (Lesson 27)</caption>
+      <thead><tr><th>Mould</th><th>Case</th><th>Original meaning</th><th>English rendering</th><th>Example</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">διὰ τὸ + infinitive</td><td>acc.</td><td>through &quot;the doing&quot;</td><td>because of / owing to doing…</td><td class="grk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</td></tr>
+      <tr><td class="grk">διὰ τοῦ + infinitive</td><td>gen.</td><td>by means of &quot;the doing&quot;</td><td>by doing…</td><td class="grk">διὰ τοῦ λέγειν πείθει</td></tr>
+      <tr><td class="grk">ἐν τῷ + infinitive (present)</td><td>dat.</td><td>within &quot;the doing&quot; in progress</td><td>while…, in the course of…</td><td class="grk">ἐν τῷ φεύγειν ἐκραύγαζεν</td></tr>
+      <tr><td class="grk">ἐν τῷ + infinitive (aorist)</td><td>dat.</td><td>within &quot;the doing&quot; completed</td><td>after…</td><td class="grk">ἐν τῷ βασιλεῦσαι Κέκροπα</td></tr>
+      <tr><td class="grk">ἐπὶ τῷ + infinitive</td><td>dat.</td><td>on the strength of &quot;the doing&quot;</td><td>on condition that…, after having…</td><td class="grk">ἐπὶ τῷ νικᾶν ἀνεχώρησεν</td></tr>
+      <tr><td class="grk">μετὰ τὸ + infinitive</td><td>acc.</td><td>after &quot;the doing&quot;</td><td>after…</td><td class="grk">μετὰ τὸ ἀνοῖξαι ἔφυγον</td></tr>
+      <tr><td class="grk">μετὰ τοῦ + infinitive</td><td>gen.</td><td>together with &quot;the doing&quot;</td><td>together with doing…, at the same time…</td><td class="grk">μετὰ τοῦ γελᾶν</td></tr>
+      <tr><td class="grk">πρὸς τὸ + infinitive</td><td>acc.</td><td>toward &quot;the doing&quot;</td><td>in order to…, with a view to…</td><td class="grk">πρὸς τὸ ἴχνος λαβεῖν</td></tr>
+      <tr><td class="grk">πρό / ἕνεκα / ὑπὲρ τοῦ + infinitive</td><td>gen.</td><td>before / for the sake of &quot;the doing&quot;</td><td>in order to…, so as to avoid…</td><td class="grk">ὑπὲρ τοῦ σῴζειν τοὺς παῖδας</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>The subject inside the infinitive: accusative (Lesson 27)</caption>
+      <thead><tr><th>Example</th><th>Subject inside the infinitive</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ἐν τῷ τὸν πατέρα ἀπαγγεῖλαι πάντες ἔφυγον.</td><td><span class="grk">τὸν πατέρα</span></td><td>When the father reported, everyone fled.</td></tr>
+      <tr><td class="grk">διὰ τὸ τοὺς θεοὺς οὕτω βουλεύειν θαυμάζομεν.</td><td><span class="grk">τοὺς θεούς</span></td><td>Because the gods deliberate thus, we are amazed.</td></tr>
+      <tr><td class="grk">ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι.</td><td><span class="grk">τοῖς θεοῖς</span> (dative of the main verb, pulled up to serve as the subject)</td><td>It seemed good to the gods to take possession of the cities.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The split-article trap (hyperbaton).</strong> A few words can be thrown between <span class="grk">τὸ</span> and the infinitive: do not attach the article to the noun right after it, but sweep ahead for the infinitive before judging. The tense of the infinitive is still read by relative time: present &quot;while…&quot; (<span class="grk">ἐν τῷ φεύγειν ἐκραύγαζεν</span>), aorist &quot;after…&quot; (<span class="grk">ἐν τῷ βασιλεῦσαι Κέκροπα</span>).</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>10. Self-test</h2>
+      <details>
+        <summary>The triplet <span class="grk">λύσας / λύσαι / λῦσαι</span> – distinguished by what?</summary>
+        <p>Three forms on one root <span class="grk">λυσ-</span>: the aorist active participle &quot;having loosed&quot; (ending <span class="grk">-ας</span>, acute accent); the optative &quot;if he were to loose&quot; (<span class="grk">-σαι</span> acute); the infinitive &quot;to loose once&quot; (<span class="grk">-σαι</span> circumflex). Peel from right to left: an article or an agreeing noun behind it makes a participle; an <span class="grk">ἄν</span> or <span class="grk">εἴθε</span> makes an optative; a governing verb in front makes an infinitive.</p>
+      </details>
+      <details>
+        <summary><span class="grk">λάβων</span> or <span class="grk">λαβών</span> – where do they differ?</summary>
+        <p>Same three letters, only the accent position: present active &quot;taking&quot; (accent on the stem <span class="grk">λάβ-</span>) vs aorist active &quot;having taken&quot; (accent smooth on <span class="grk">-ών</span>). Ask the clock: an action simultaneous with the main verb is <span class="grk">λάβων</span>, before the main verb <span class="grk">λαβών</span>.</p>
+      </details>
+      <details>
+        <summary>When must the genitive absolute be used instead of the circumstantial participle?</summary>
+        <p>When the participle's subject is <strong>different from</strong> the main clause's subject: <span class="grk">Ἀλεξάνδρου ὄντος</span> &quot;Alexander being (king)&quot; – the one who goes down is someone else. When the subjects are the same, use the nominative circumstantial participle: <span class="grk">ἰδὼν τὸν λύκον ὁ κύων ὥρμησεν</span> – the same dog both sees and charges.</p>
+      </details>
+      <details>
+        <summary>&quot;Go in order to do what&quot; – why is the English pattern <em>come to see</em> not translated with an infinitive?</summary>
+        <p>Greek does <em>not</em> use a purpose infinitive after motion verbs. The right doors are the future participle (<span class="grk">ἀφίκοντο δεησόμενοι</span> &quot;they came to entreat&quot;) or a purpose clause <span class="grk">ἵνα</span> + subjunctive (<span class="grk">ἵνα μὴ φανῶσιν</span>). After a motion verb, <span class="grk">ὡς</span> + infinitive can also carry the purpose meaning: <span class="grk">ἦλθεν ὡς ἰδεῖν</span>.</p>
+      </details>
+      <details>
+        <summary><span class="grk">ἐν τῷ</span> + present vs aorist infinitive – how do the readings differ?</summary>
+        <p>Present: &quot;while…, in the course of…&quot; (<span class="grk">ἐν τῷ φεύγειν ἐκραύγαζεν</span>); aorist: &quot;after…&quot; (<span class="grk">ἐν τῷ βασιλεῦσαι Κέκροπα</span>). Same mould, relative time decides; the subject inside stands in the accusative (<span class="grk">τὸν πατέρα ἀπαγγεῖλαι</span>).</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>11. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, the sections <em>Participles</em>, <em>Infinitives</em>, <em>Genitive Absolute</em>, <em>Indirect Speech</em>, <em>Articular Infinitive</em>.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, 2nd edition, the parts <em>Partizipien</em>, <em>Infinitivkonstruktionen</em>, <em>Genitivus absolutus</em>, <em>Indirekte Rede</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, the sections <em>The Participle</em>, <em>Genitive Absolute</em>, <em>The Infinitive</em>, <em>Infinitive with the Article</em>.</li>
+        <li>The portal's terminology table: <a href="../../terminology.html">the definitions of &quot;participle&quot;, &quot;infinitive&quot;, &quot;articular infinitive&quot;, &quot;relative time&quot;</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Participles &amp; Infinitives – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

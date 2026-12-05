@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clauses &amp; Conjunctions – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .stem {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Clauses &amp; Conjunctions – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>The course's most important subordinate clauses on a single page</strong>, unified under one axis: <strong>the sequence of tenses and moods</strong>. The clauses of the &quot;volitional domain&quot; (purpose, fear, effort, indirect command) share one common principle; condition, time, cause and result each have their own law. Every table names the lesson that teaches the theory in full.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/clauses.html">Mệnh đề &amp; liên từ</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/16-subjunctive-purpose-clauses/index.html">Lesson 16 (purpose, subjunctive)</a> · <a href="../../lessons/18-aci-indirect-questions/index.html">Lesson 18 (indirect commands, accusative + infinitive)</a> · <a href="../../../lessons/21-conditional-clauses-1/index.html">Lesson 21 (conditionals, Vietnamese)</a> · <a href="../../../lessons/22-temporal-causal-clauses/index.html">Lesson 22 (temporal &amp; causal clauses, Vietnamese)</a> · <a href="../../../lessons/25-indirect-speech-sequence-of-tenses/index.html">Lesson 25 (indirect speech, sequence of tenses, Vietnamese)</a> · <a href="../../../lessons/26-result-clauses-indirect-speech-hos/index.html">Lesson 26 (result clauses, ὡς &quot;that&quot;, Vietnamese)</a> · <a href="../../../lessons/29-fear-effort-indirect-commands/index.html">Lesson 29 (fear, effort, Vietnamese)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#sequence">1. Sequence of tenses &amp; indirect speech</a></li>
+        <li><a href="#map">2. The map of six &quot;volitional domain&quot; clauses</a></li>
+        <li><a href="#purpose">3. Purpose</a></li>
+        <li><a href="#fear-effort">4. Fear, effort &amp; indirect commands</a></li>
+        <li><a href="#conditional">5. Conditional sentences</a></li>
+        <li><a href="#temporal-causal">6. Temporal &amp; causal clauses</a></li>
+        <li><a href="#result">7. Result</a></li>
+        <li><a href="#quiz">8. Self-test</a></li>
+        <li><a href="#sources">9. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="sequence">
+      <h2>1. Sequence of tenses &amp; indirect speech</h2>
+      <p class="section-lead"><strong>A subordinate clause &quot;keyed to&quot; its governing verb.</strong> In indirect speech and in every clause of the volitional domain, answering a single question removes half the mood options automatically: is the governing verb in the <strong>primary sequence</strong> or the <strong>secondary sequence</strong>? (Lesson 25)</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The sequence of tenses and moods (Lesson 25)</caption>
+      <thead><tr><th>Sequence</th><th>Governing verb in which tense?</th><th>Consequence for the subordinate clause</th></tr></thead>
+      <tbody>
+      <tr><th>Primary sequence</th><td>present, perfect, future; imperative, subjunctive (and most formally historical presents)</td><td><strong>keeps</strong> every mood of the original sentence: indicative stays indicative, subjunctive stays subjunctive.</td></tr>
+      <tr><th>Secondary sequence</th><td>imperfect, aorist, pluperfect</td><td><strong>pushes</strong>: subjunctive to optative; indicative (in indirect speech) to the oblique optative; optative stays put; infinitive and participle keep their form, only the &quot;relative time&quot; shifts.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>Two &quot;scenarios&quot; with a familiar verb: primary sequence keeps the mood (<span class="grk">λέγει ὅτι λύει</span> &quot;he says that he is loosing&quot;; <span class="grk">λέγει ὅτι λύσῃ</span> – the subjunctive stands still); secondary sequence pushes to the optative (<span class="grk">ἔλεγεν ὅτι λύοι</span> – the indicative <span class="grk">λύει</span> has become <span class="grk">λύοι</span>; the subjunctive <span class="grk">λύσῃ</span> would become <span class="grk">λύσαι(ν)</span>). The &quot;repeated wish&quot; mould of the reading is also an optative after a secondary tense: <span class="grk">γένοιντο</span>, <span class="grk">ἄρξαιντο</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Indirect speech after a past governing verb (Lesson 25)</caption>
+      <thead><tr><th>Greek sentence</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">ἠρώτων εἰ βούλοιτό με σῶσαι</td><td>&quot;I asked whether he would like to save me&quot; – an indirect question, the indicative pushed to the optative.</td></tr>
+      <tr><td class="grk">εἶπον οὖν ὅτι τάλαντον ἀργυρίου ἕτοιμος εἴην δοῦναι</td><td>&quot;So I said that I would be ready to give a talent of silver&quot; – <span class="grk">εἰμί</span> pushed to <span class="grk">εἴην</span> (present optative, 1st person).</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The signal lamp of the secondary sequence.</strong> When you meet an optative without <span class="grk">ἄν</span> in narrative, think at once of two possibilities: an oblique wish (a character's words reported) or a volitional-domain clause after a past governing verb. The ending <span class="grk">-οι-/-αι-</span> after a past governing verb is almost always the trace of the mood-shift.</p>
+      </div>
+    </section>
+
+    <section id="map">
+      <h2>2. The map of six &quot;volitional domain&quot; clauses</h2>
+      <p class="section-lead"><strong>Purpose, fear, effort and indirect command share one principle</strong>: the clause speaks of what has <em>not yet</em> happened and depends on someone's will, so its negation is <span class="grk">μή</span> (the negation &quot;of the will&quot;), not <span class="grk">οὐ</span>. The result clause stands outside the volitional domain but is easily confused with these, so it joins the table for contrast (the review of Lessons 25–29).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Overview by sequence (review of Lessons 25–29)</caption>
+      <thead><tr><th>Clause</th><th>Conjunction</th><th>After a primary tense</th><th>After a secondary tense</th><th>Negation</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td><strong>Purpose</strong> (Lessons 16, 25)</td><td class="grk">ἵνα / ὅπως</td><td class="grk">ἵνα + subjunctive</td><td class="grk">ἵνα + optative (<span class="grk">ἔχοιεν</span>)</td><td class="grk">μή</td><td>&quot;in order that…&quot;</td></tr>
+      <tr><td><strong>Fear</strong> (Lesson 29)</td><td class="grk">μή / ὅπως μή / ὥς μή</td><td class="grk">μή + subjunctive (<span class="grk">ἔλθῃ</span>)</td><td class="grk">μή + optative (<span class="grk">ἔλθοι</span>)</td><td class="grk">μὴ οὐ</td><td>&quot;fear that…&quot;; <span class="grk">μὴ οὐ</span> = &quot;fear that… will not…&quot;</td></tr>
+      <tr><td><strong>Effort</strong> (Lesson 29)</td><td class="grk">ὅπως</td><td class="grk">ὅπως + future indicative (<span class="grk">ὄψομαι</span>)</td><td class="grk">ὅπως + optative (<span class="grk">ὄψοιτο</span>)</td><td class="grk">ὅπως μή</td><td>&quot;see to it that (not)…&quot;</td></tr>
+      <tr><td><strong>Indirect command</strong> (Lessons 18, 29)</td><td class="grk">ἵνα / ὅπως</td><td class="grk">ἵνα + subjunctive (<span class="grk">φυλάττῃ</span>)</td><td class="grk">ἵνα + optative (<span class="grk">φυλάττοι</span>)</td><td class="grk">μή</td><td>&quot;order (that he do…) / order that he not…&quot;</td></tr>
+      <tr><td><strong>Indirect command, form 2</strong> (Lesson 18)</td><td class="grk">κελεύω etc. + accusative</td><td colspan="2" style="text-align:center;">+ infinitive (present/future/aorist), unchanged by sequence</td><td>negated infinitive</td><td>&quot;order someone to do something&quot;</td></tr>
+      <tr><td><strong>Result</strong> (Lesson 26 – for contrast, outside the volitional domain)</td><td class="grk">ὥστε</td><td colspan="2" style="text-align:center;">actual: + indicative (<span class="grk">οὐ</span>); general: + <span class="grk">ἄν</span> + optative (<span class="grk">μή</span>)</td><td class="grk">οὐ</td><td>&quot;so much that…&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Two double-negation formulas.</strong> (1) <span class="grk">μὴ οὐ</span> after a verb of fearing: the two negations do <em>not</em> cancel each other – <span class="grk">φοβοῦμαι μὴ οὐκ ἔλθῃ</span> still means &quot;I fear that he will <em>not</em> come&quot;. (2) The emphatic formula <span class="grk">οὐκ ἔσθʼ ὅπως οὐ</span> + future indicative: <span class="grk">οὐκ ἔσθʼ ὅπως οὐ τήνδʼ ἐγὼ σώσω πόλιν</span> &quot;there is no way that I shall not save this city&quot; – the two negations read separately, and behind them stands the future indicative because this is an emphatic assertion, not a volitional domain.</p>
+      </div>
+    </section>
+
+    <section id="purpose">
+      <h2>3. Purpose</h2>
+      <p class="section-lead"><strong>A purpose clause</strong> (Lessons 16, 25) opens with <span class="grk">ἵνα</span> or <span class="grk">ὅπως</span>, followed by the <strong>subjunctive</strong> (primary sequence) or the <strong>optative</strong> (secondary sequence). The negation is <span class="grk">μή</span>, because the intended event has not yet happened.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Examples (Lesson 16)</caption>
+      <thead><tr><th>Greek sentence</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">πέμπω τὸν παῖδα, ἵνα τὸν οἶνον ἀγάγῃ.</td><td>I send the boy so that he fetch the wine.</td></tr>
+      <tr><td class="grk">ἔκρυψεν τὰς βοῦς, ἵνα μὴ φανῶσιν.</td><td>She hid the cows so that they not be seen.</td></tr>
+      <tr><td class="grk">ὁ πατὴρ τῷ παιδὶ ἀργύριον δίδωσιν, ἵνα βιβλία ἀγοράσῃ.</td><td>The father gives the boy money so that he buy books.</td></tr>
+      <tr><td class="grk">ἵνα οἵ τε γεωργοὶ ἔχοιεν βοῦς</td><td>&quot;so that the farmers get oxen&quot; (review of Lessons 25–29) – the governing verb is past, so the clause is in the optative.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <p>After verbs of &quot;seeing to, taking care&quot; the same mould is used with <span class="grk">ὅπως</span>: <span class="grk">σκόπει ὅπως μάθῃς</span> &quot;see to it (that) you learn&quot; – see also the &quot;effort&quot; role in section 4.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Subjunctive vs indicative: they differ only in the long vowel and the iota subscript (Lesson 16)</caption>
+      <thead><tr><th>Present</th><th>1</th><th>2</th><th>3</th><th>1</th><th>2</th><th>3</th></tr></thead>
+      <tbody>
+      <tr><th>subjunctive</th><td class="grk">λύω</td><td class="grk">λύῃς</td><td class="grk">λύῃ</td><td class="grk">λύωμεν</td><td class="grk">λύητε</td><td class="grk">λύωσι(ν)</td></tr>
+      <tr><th>vs indicative</th><td class="grk">λύω</td><td class="grk">λύεις</td><td class="grk">λύει</td><td class="grk">λύομεν</td><td class="grk">λύετε</td><td class="grk">λύουσι(ν)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Quick recognition.</strong> The 2nd–3rd person differences between the two moods lie entirely in the long vowel + iota subscript: <span class="grk">λύῃς / λύῃ / λύωμεν / λύητε / λύωσι(ν)</span> are subjunctive; <span class="grk">λύεις / λύει / λύομεν / λύετε / λύουσι(ν)</span> are indicative. With the aorist, the confusable pair is <span class="grk">λύσῃ</span> (subjunctive) vs <span class="grk">λύσει</span> (future indicative): only the iota subscript tells them apart.</p>
+      </div>
+    </section>
+
+    <section id="fear-effort">
+      <h2>4. Fear, effort &amp; indirect commands</h2>
+      <p class="section-lead">These three clauses (Lesson 29) all live in the volitional domain, but each has its own &quot;door&quot;: after a <strong>verb of fearing</strong> comes <span class="grk">μή</span>; after a <strong>verb of taking care</strong> comes <span class="grk">ὅπως</span> + future; after a <strong>verb of command</strong> comes <span class="grk">ἵνα / ὅπως</span>, or the infinitive after <span class="grk">κελεύω</span>.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Four structures by sequence (Lesson 29)</caption>
+      <thead><tr><th>Structure</th><th>Conjunction</th><th>After a primary tense (present/future/perfect)</th><th>After a secondary tense (past/aorist)</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td>Fear clause (verb of fearing)</td><td class="grk">μή / ὅπως μή / ὥς μή</td><td class="grk">μή + subjunctive</td><td class="grk">μή + optative</td><td>&quot;fear that…&quot;; <span class="grk">μὴ οὐ</span> = &quot;fear that… will not…&quot;</td></tr>
+      <tr><td>Effort clause (verb of taking care)</td><td class="grk">ὅπως / ὅπως μή</td><td class="grk">ὅπως + future indicative</td><td class="grk">ὅπως + optative</td><td>&quot;see to it that (not)…&quot;</td></tr>
+      <tr><td>Indirect command</td><td class="grk">ἵνα / ὅπως (+ μή)</td><td class="grk">ἵνα + subjunctive</td><td class="grk">ἵνα + optative</td><td>&quot;order (that he do…) / order that he not…&quot;</td></tr>
+      <tr><td>Indirect command (other form)</td><td class="grk">κελεύω etc. + accusative</td><td class="grk">+ present/future infinitive</td><td class="grk">+ infinitive (aorist/present)</td><td>&quot;order someone to do something&quot; (Lesson 18)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Fear: one <span class="grk">μή</span>, two sequences</h3>
+          <p><span class="grk">φοβοῦμαι μὴ ἔλθῃ.</span> – &quot;I fear that he will come.&quot; (subjunctive, primary sequence)</p>
+          <p><span class="grk">ἐφοβούμην μὴ ἔλθοι.</span> – &quot;I feared that he would come.&quot; (optative, secondary sequence)</p>
+          <p><span class="grk">φοβοῦμαι μὴ οὐκ ἔλθῃ</span> – &quot;I fear that he will not come&quot;: <span class="grk">μὴ οὐ</span> does not cancel out.</p>
+          <p><strong>The biggest trap</strong>: <span class="grk">μή</span> after a verb of fearing translates &quot;fear that&quot;, <em>not</em> &quot;lest… not&quot; – although its shape is identical to the negated imperative <span class="grk">μὴ ἔλθῃ</span>.</p>
+        </div>
+        <div class="card">
+          <h3>Effort: <span class="grk">ὅπως</span> + future</h3>
+          <p><span class="grk">σπουδάζω ὅπως αὐτὸν ὄψομαι.</span> – &quot;I make every effort so that I see him.&quot; After <span class="grk">σπουδάζω</span>, <span class="grk">φυλάττομαι</span>, <span class="grk">παρασκευάζω</span> etc., the care looks toward what is <em>about to</em> happen, so the clause takes the <strong>future indicative</strong>, not the subjunctive.</p>
+          <p>After a secondary tense the effort clause is pushed to the optative: <span class="grk">ἐφυλάττομαι ὅπως μὴ ἀπολέσαιμι</span> &quot;I took care not to lose it&quot;.</p>
+        </div>
+        <div class="card">
+          <h3>Indirect command: two forms</h3>
+          <p>Form 1: <span class="grk">κελεύει τὸν φύλακα ἵνα φυλάττῃ τὴν πόλιν</span> &quot;he orders the guard to guard the city&quot; (subjunctive, primary sequence); <span class="grk">ἐκέλευσε τὸν φύλακα ὅπως φυλάττοι τὴν πόλιν</span> (optative, secondary sequence).</p>
+          <p>Form 2 (Lesson 18): verb of command + accusative + <strong>infinitive</strong>, unchanged by sequence: the negated infinitive is <span class="grk">μὴ</span> + infinitive.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>One <span class="grk">ὅπως</span>, three roles.</strong> The same conjunction, three formulas: purpose (after a verb of action, <span class="grk">ὅπως</span> + subjunctive/optative), effort (after a verb of taking care, <span class="grk">ὅπως</span> + future indicative) and indirect command (after a verb of command, <span class="grk">ὅπως</span> + subjunctive/optative). The distinguishing signal is the <strong>governing verb</strong>, not <span class="grk">ὅπως</span> itself.</p>
+      </div>
+    </section>
+
+    <section id="conditional">
+      <h2>5. Conditional sentences</h2>
+      <p class="section-lead"><strong>A conditional sentence</strong> (Lesson 21) has two limbs: the protasis (the &quot;if&quot; limb) and the apodosis (the &quot;then&quot; limb). Three types share the whole system, and only two signals are needed to recognize them: the mood of the verb after <span class="grk">εἰ / ἐάν</span>, and whether <span class="grk">ἄν</span> stands in the main clause.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Protasis &amp; apodosis (Lesson 21)</caption>
+      <thead><tr><th>Term</th><th>Technical name</th><th>Role</th><th>Example</th></tr></thead>
+      <tbody>
+      <tr><td><strong>conditional clause</strong></td><td><em>protasis</em></td><td>the &quot;if…&quot; limb, sets the condition</td><td><span class="grk">εἰ ταῦτα λέγεις</span> &quot;if you say this&quot;</td></tr>
+      <tr><td><strong>main clause</strong></td><td><em>apodosis</em></td><td>the &quot;then…&quot; limb, the result</td><td><span class="grk">ἀληθῆ λέγεις</span> &quot;then you speak the truth&quot;</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>The three condition types (Lesson 21)</caption>
+      <thead><tr><th>Type</th><th>Formula</th><th>Meaning</th><th>Time frame</th></tr></thead>
+      <tbody>
+      <tr><td><strong>1. Open (real) condition</strong></td><td><span class="grk">εἰ</span> + <strong>indicative</strong></td><td>&quot;if X (is in fact so), then Y&quot;</td><td>general present or past</td></tr>
+      <tr><td><strong>2. Expectant condition</strong></td><td><span class="grk">ἐάν</span> + <strong>subjunctive</strong></td><td>&quot;if ever X, then Y will&quot;</td><td>future or general present</td></tr>
+      <tr><td><strong>3. Potential condition</strong></td><td><span class="grk">εἰ</span> + <strong>optative</strong> + <span class="grk">ἄν</span></td><td>&quot;if X were so, then Y would (indeed)&quot;</td><td>unreal, unlooked-for</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Examples of the three types (Lesson 21)</caption>
+      <thead><tr><th>Type</th><th>Greek sentence</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td>1. open</td><td class="grk">εἰ ταῦτα λέγεις, ἀληθῆ λέγεις.</td><td>If you say this, then you are speaking the truth.</td></tr>
+      <tr><td>1. open (past)</td><td class="grk">εἰ ἦλθεν, ἀκήκοας.</td><td>If he came, then you heard it.</td></tr>
+      <tr><td>2. expectant (aorist)</td><td class="grk">ἐὰν λάβῃς, χαρήσῃ</td><td>if (once) you receive it, you will rejoice</td></tr>
+      <tr><td>2. expectant (present)</td><td class="grk">ἐὰν λέγῃ, ἀκούω</td><td>if he keeps saying it, I hear it</td></tr>
+      <tr><td>2. negated</td><td class="grk">ἐὰν μὴ ἔλθῃς, λυπησόμεθα</td><td>if you do not come, we shall be sad</td></tr>
+      <tr><td>3. potential</td><td class="grk">εἰ λέγοις ταῦτα, ὀρθῶς ἂν λέγοις.</td><td>If you said this, then you would be speaking rightly.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Why a future never follows <span class="grk">εἰ</span>.</strong> The idea &quot;if you come tomorrow&quot; is not translated with the future indicative: Greek shifts the expectant idea to the type-2 formula (<span class="grk">ἐὰν ἔλθῃς</span>). Check the sentence you have just written: if the verb after <span class="grk">εἰ / ἐάν</span> wears a future ending (<span class="grk">-σω, -σει</span>), you have almost certainly walked through the wrong door. Note also: <span class="grk">ἐάν</span> = <span class="grk">εἰ</span> + <span class="grk">ἄν</span> fused; <span class="grk">κἂν</span> = <span class="grk">καὶ ἐάν</span> &quot;even if&quot;; the negation of type 2 is <span class="grk">μή</span> – the principle that <span class="grk">μή</span> accompanies every non-indicative mood.</p>
+      </div>
+    </section>
+
+    <section id="temporal-causal">
+      <h2>6. Temporal &amp; causal clauses</h2>
+      <p class="section-lead"><strong>Temporal clauses</strong> (Lesson 22) choose their mood by meaning: &quot;whenever&quot; (general) takes the subjunctive with <span class="grk">ὅταν / ἐπειδάν</span>; a one-off point in the past takes the indicative with <span class="grk">ὅτε / ἐπεί / ἐπειδή</span>. <strong>Causal clauses</strong> always take the indicative or a participle – never the subjunctive.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Time: formulas and examples (Lesson 22)</caption>
+      <thead><tr><th>Formula</th><th>Meaning</th><th>Example (verbatim)</th></tr></thead>
+      <tbody>
+      <tr><td><span class="grk">ὅταν</span> + <strong>present subjunctive</strong></td><td>&quot;whenever / every time&quot; – a truth repeated in the present</td><td><span class="grk">ἀνὴρ δ᾽, ὅταν τοῖς ἔνδον ἄχθηται ξυνών</span> &quot;but a man, whenever he lives together and is vexed by those within…&quot; (Euripides, Medeia 244, Lesson 21)</td></tr>
+      <tr><td><span class="grk">ὅταν</span> + <strong>aorist subjunctive</strong></td><td>&quot;whenever&quot;, stressing a completed, single action</td><td><span class="grk">ὅταν ἔλθῃ, ἀκούομεν</span> &quot;whenever he has come, we hear&quot;, contrast with the same content in the present: <span class="grk">ὅταν ἔρχηται, ἀκούομεν</span> &quot;whenever he is coming, we hear&quot;</td></tr>
+      <tr><td><span class="grk">ὅτε / ἐπεί / ἐπειδή</span> + <strong>indicative</strong></td><td>a one-off point in the past, telling a story</td><td><span class="grk">ὅσα ἐπεὶ Κῦρος ἐτελεύτησεν ἐγένετο</span> &quot;all that happened after Cyrus died&quot; (Xenophon, Anabasis 3,1,1)</td></tr>
+      <tr><td><span class="grk">ἐπειδάν</span> (= <span class="grk">ἐπειδή</span> + <span class="grk">ἄν</span>) + <strong>subjunctive</strong></td><td>&quot;whenever / as soon as… will&quot; – general or future</td><td><span class="grk">ἐπειδὰν τάχιστα ἡ στρατεία λήξῃ, εὐθὺς ἀποπέμψει αὐτόν</span> &quot;as soon as the campaign ends, he will send him home at once&quot; (Anabasis 3,1,9)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Cause: four doors in (Lesson 22)</caption>
+      <thead><tr><th>Door</th><th>Shade of meaning</th><th>Example</th></tr></thead>
+      <tbody>
+      <tr><td><span class="grk">ὅτι</span> + indicative</td><td>a reason presented as fact</td><td><span class="grk">πολεμικὸς δὲ αὖ ταύτῃ ἐδόκει εἶναι ὅτι φιλοκίνδυνός τε ἦν</span> &quot;he was considered warlike in this respect because he was fond of danger&quot; (Anabasis 2,6,7)</td></tr>
+      <tr><td><span class="grk">διότι</span> (= <span class="grk">διὰ</span> + <span class="grk">ὅτι</span>)</td><td>like <span class="grk">ὅτι</span>, one shade stronger in meaning but not in grammar</td><td><span class="grk">διότι χρὴ καθεύδειν</span> &quot;the reason being that one must sleep&quot;</td></tr>
+      <tr><td><span class="grk">ἐπεί</span> + indicative</td><td>&quot;since / inasmuch as…&quot; – a reason with a temporal colour</td><td><span class="grk">ἐπεὶ μέντοι οὕτως ἤρου, ταῦτ᾽, ἔφη, χρὴ ποιεῖν</span> &quot;but since you ask thus, said he, this is what must be done&quot; (Anabasis 3,1,7)</td></tr>
+      <tr><td><span class="grk">ὡς</span> + participle</td><td>&quot;on the ground that…&quot; – a reason wrapped in a participle (Lesson 19)</td><td><span class="grk">ἐκ τούτου καὶ ἐθανατώθη ὑπὸ τῶν ἐν Σπάρτῃ τελῶν ὡς ἀπειθῶν</span> &quot;thereupon he was put to death by the officials in Sparta on the ground that he was disobedient&quot; (Anabasis 2,6,4)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The mood-selection rule.</strong> What is repeated or looks toward the future (&quot;whenever&quot;, &quot;as soon as&quot;) takes the subjunctive with <span class="grk">ὅταν / ἐπειδάν</span>; what happened exactly once takes the indicative with <span class="grk">ὅτε / ἐπεί / ἐπειδή</span>. The pairs <span class="grk">ὅταν</span> – <span class="grk">ἐπειδάν</span> and <span class="grk">ὅτε</span> – <span class="grk">ἐπεί</span> differ only in whether <span class="grk">ἄν</span> is present: with <span class="grk">ἄν</span> the clause is general/future (subjunctive), without <span class="grk">ἄν</span> it narrates a story (indicative).</p>
+      </div>
+    </section>
+
+    <section id="result">
+      <h2>7. Result</h2>
+      <p class="section-lead"><strong>A result clause</strong> (Lesson 26) opens with <span class="grk">ὥστε</span>, and is cleanly separate from purpose: the event in question <em>has already</em> happened (or can only happen), it is not an intention aimed at. Two moulds: <strong>actual result</strong> (indicative, negation <span class="grk">οὐ</span>) and <strong>general / potential result</strong> (<span class="grk">ἄν</span> + optative, negation <span class="grk">μή</span>).</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Purpose vs result (Lesson 26)</caption>
+      <thead><tr><th></th><th>Purpose (Lesson 16)</th><th>Result (Lesson 26)</th></tr></thead>
+      <tbody>
+      <tr><th>Ask about the event</th><td>Not yet happened, only an <em>intention</em> aimed at</td><td>Already happened, or happens regularly, as an <em>actual fact</em></td></tr>
+      <tr><th>Introductory word + mood</th><td class="grk">ἵνα / ὡς</td><td class="grk">ὥστε</td></tr>
+      <tr><th>English</th><td>&quot;in order that&quot;</td><td>&quot;so much that&quot;</td></tr>
+      <tr><th>German</th><td><em>damit, um ... zu</em></td><td><em>so dass</em></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Actual result: <span class="grk">ὥστε</span> + indicative (Lesson 26)</caption>
+      <thead><tr><th>Greek sentence</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">οὕτως δεινὸς ἦν ὁ λέων ὥστε οὐδεὶς προσιέναι ἐτόλμα.</td><td>The lion was so terrible that no one dared approach it.</td></tr>
+      <tr><td class="grk">τοσοῦτοι ἦσαν οἱ ὀβελίσκοι ὥστε ὁ ταῦρος ἐφοβήθη.</td><td>The spits were so many that the bull took fright.</td></tr>
+      <tr><td class="grk">οὕτως ἐφοβήθη ὥστε οὐδὲν εἶπεν.</td><td>He was so afraid that he said nothing.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>General result: <span class="grk">ὥστε</span> + <span class="grk">ἄν</span> + optative (Lesson 26)</caption>
+      <thead><tr><th>Greek sentence</th><th>English</th></tr></thead>
+      <tbody>
+      <tr><td class="grk">οὕτω λανθάνει ὁ δόλος ὥστε μή τις αὐτὸν ἴδοι.</td><td>The trick is so hidden that no one could see through it.</td></tr>
+      <tr><td class="grk">τοσοῦτος ἦν ὁ δόλος ὥστε ἂν καὶ τὸν φρόνιμον ἐξαπατοίη.</td><td>The trick was so great that it could deceive even the wise.</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Three observations.</strong> (1) The subject of the <span class="grk">ὥστε</span> limb need not match the subject of the main clause: the lion frightens, the bull runs off. (2) The negation of the actual result is <span class="grk">οὐ</span>, of the general result <span class="grk">μή</span> – the same principle &quot;indicative takes οὐ, volitional domain takes μή&quot;. (3) The tense of the <span class="grk">ὥστε</span> limb follows the event freely and is not dragged by the governing verb as in indirect speech: the result is a &quot;world of its own&quot;.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>8. Self-test</h2>
+      <details>
+        <summary>One <span class="grk">ὅπως</span>, three roles – distinguished by what?</summary>
+        <p>By the <strong>governing verb</strong>, not by <span class="grk">ὅπως</span> itself. After an ordinary verb of action: purpose, <span class="grk">ὅπως</span> + subjunctive (primary sequence) or optative (secondary sequence). After <span class="grk">σπουδάζω, φυλάττομαι</span> etc.: effort, <span class="grk">ὅπως</span> + future indicative (primary sequence) or optative (secondary sequence). After a verb of command: indirect command, <span class="grk">ὅπως</span> + subjunctive/optative.</p>
+      </details>
+      <details>
+        <summary>Why do the two negations in <span class="grk">φοβοῦμαι μὴ οὐκ ἔλθῃ</span> not cancel each other?</summary>
+        <p><span class="grk">μή</span> is the negation &quot;of the will&quot; (what has not yet happened, dependent on someone's wish), while <span class="grk">οὐ</span> negates the content of the event. The sentence still means &quot;I fear that he will <em>not</em> come&quot;. Two negations read separately only in the emphatic formula <span class="grk">οὐκ ἔσθʼ ὅπως οὐ</span> + future indicative.</p>
+      </details>
+      <details>
+        <summary><span class="grk">λύσῃ</span> or <span class="grk">λύσει</span>? And where does the pair <span class="grk">λύῃς / λύεις</span> differ?</summary>
+        <p><span class="grk">λύσῃ</span> (with iota subscript) is the aorist subjunctive, used after <span class="grk">ἐάν, ἵνα, ὅταν</span>; <span class="grk">λύσει</span> is the future indicative. In the present, <span class="grk">λύῃς / λύῃ</span> (subjunctive) differ from <span class="grk">λύεις / λύει</span> (indicative) in the long vowel + iota subscript: <span class="grk">ῃ</span>, with long <span class="grk">ω</span> in the plural.</p>
+      </details>
+      <details>
+        <summary>When does a purpose clause take the subjunctive, when the optative?</summary>
+        <p>By the sequence of the governing verb. Primary sequence (present, perfect, future; imperative, subjunctive): <span class="grk">πέμπω τὸν παῖδα, ἵνα τὸν οἶνον ἀγάγῃ</span>. Secondary sequence (imperfect, aorist, pluperfect): <span class="grk">ἵνα οἵ τε γεωργοὶ ἔχοιεν βοῦς</span>. The same test applies to fear clauses and indirect commands: <span class="grk">φοβοῦμαι μὴ ἔλθῃ</span> vs <span class="grk">ἐφοβούμην μὴ ἔλθοι</span>.</p>
+      </details>
+      <details>
+        <summary><span class="grk">ὥστε</span> + indicative, or <span class="grk">ὥστε</span> + <span class="grk">ἄν</span> + optative?</summary>
+        <p>Ask: has the event really happened, or can it only happen? It happened (a fact): indicative, negation <span class="grk">οὐ</span> – <span class="grk">οὕτως ἐφοβήθη ὥστε οὐδὲν εἶπεν</span>. It can happen, true of anyone: <span class="grk">ἄν</span> + optative, negation <span class="grk">μή</span> – <span class="grk">οὕτω λανθάνει ὁ δόλος ὥστε μή τις αὐτὸν ἴδοι</span>. Do not guess from the meaning of the main clause: the answer lies in the <em>mood</em> of the <span class="grk">ὥστε</span> limb.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>9. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, the syntax chapters: purpose clauses, fear clauses, indirect commands, conditional sentences, temporal &amp; causal clauses, result clauses, indirect speech.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, 2nd edition, the parts <em>Konsekutivsätze</em>, <em>Finalsätze</em>, <em>Objekt- und Relativsätze</em>, <em>Indirekte Rede</em>.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, the sections <em>Purpose Clauses</em>, <em>Fear Clauses</em>, <em>Conditional Sentences</em>, <em>Temporal and Causal Clauses</em>, <em>Result Clauses</em>.</li>
+        <li>The portal's terminology table: <a href="../../terminology.html">the definitions of &quot;purpose / fear / effort clause&quot;, &quot;sequence of tenses&quot;, &quot;oblique optative&quot;</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Clauses &amp; Conjunctions – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

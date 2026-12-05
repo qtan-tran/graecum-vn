@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+
+    .intro-box p { margin: 0.35rem 0; }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 1rem 1.25rem;
+      transition: border-color 0.15s ease;
+    }
+
+    .card:hover { border-color: var(--accent); }
+    .card h3 { margin: 0 0 0.35rem; font-size: 1.02rem; color: var(--accent); }
+    .card p { margin: 0 0 0.45rem; color: var(--muted); font-size: 0.9rem; }
+
+    section { margin-bottom: 3rem; }
+
+    h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag { display: inline-block; border-radius: 999px; font-size: 0.75em; padding: 2px 10px; white-space: nowrap; }
+    .pub   { background: #e7f3ea; color: #1e6b3a; border: 1px solid #bce0c8; }
+    .todo  { background: #fbf3e0; color: #92600e; border: 1px solid #e8d9b0; }
+
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Grammar overview – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>Standard paradigms for self-study and revision.</strong> Each page gathers the paradigms of one grammar area, laid out as tables in classical Attic, with recognition tips and self-tests.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../grammar.html">Ngữ pháp tóm lược</a> – identical tables and structure. Every page also names the corresponding lesson on the portal, so you can read the full theory there and come back here for cheat-proof drilling.</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>The overview pages</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><a href="grammar/declension-i-ii.html">Declension I &amp; II – nouns &amp; the article</a> <span class="tag pub">published</span></h3>
+          <p>The full article; the masculine/neuter o-group; the long-vowel α/η and short-vowel a-group; feminine a-group nouns; adjectives agreeing in gender; self-test.</p>
+        </div>
+        <div class="card">
+          <h3><a href="grammar/declension-iii.html">Declension III – nouns &amp; adjectives</a> <span class="tag pub">published</span></h3>
+          <p>Identifying the stem through the Gen. Sg.; the stop-consonant, ρ/ν-stem and ι/ευ/σ-stem patterns; two-nominative adjectives; self-test.</p>
+        </div>
+        <div class="card">
+          <h3><a href="grammar/verbs.html">Verbs – the core paradigms</a> <span class="tag pub">published</span></h3>
+          <p>Present, aorist and perfect in the indicative, subjunctive and optative; contract verbs; deponent verbs; athematic verbs.</p>
+        </div>
+        <div class="card">
+          <h3><a href="grammar/pronouns-numerals.html">Pronouns &amp; numerals</a> <span class="tag pub">published</span></h3>
+          <p>Personal, possessive, demonstrative and interrogative pronouns; the numerals 1–10 and how numbers are written in Attic texts.</p>
+        </div>
+        <div class="card">
+          <h3><a href="grammar/clauses.html">Clauses &amp; conjunctions</a> <span class="tag pub">published</span></h3>
+          <p>Purpose, fear, effort, indirect command, conditional, temporal &amp; causal clauses, result; the sequence of tenses.</p>
+        </div>
+        <div class="card">
+          <h3><a href="grammar/comparison.html">Comparison of adjectives &amp; adverbs</a> <span class="tag pub">published</span></h3>
+          <p>The three grades; Type I -τερος/-τατος and Type II -ίων/-ιστος; the irregular table; adverbs; ἤ vs the genitive of comparison; elative.</p>
+        </div>
+        <div class="card">
+          <h3><a href="grammar/participles-infinitives.html">Participles &amp; infinitives</a> <span class="tag pub">published</span></h3>
+          <p>Ten participle moulds; circumstantial, attributive, substantivized, AccP; the genitive absolute; AcI, relative time; the articular infinitive.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to use these pages</h2>
+      <ol>
+        <li><strong>Cover a column, fill it in yourself.</strong> Open a table, cover one column with a sheet of paper, then write out the forms from the endings; uncover and compare.</li>
+        <li><strong>Identify the stem through the Gen. Sg.</strong> For new vocabulary, read the article + Nom. Sg. + Gen. Sg. aloud (e.g. <span class="grk">ἡ πόλις, πόλεως</span>) to slot the word straight into the right table.</li>
+        <li><strong>Read aloud.</strong> Read every row aloud, paying attention to the accents and the movable nu; the ear remembers better than the eye.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <p>Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>"Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0"</em>. · <a href="index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>

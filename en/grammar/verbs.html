@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verbs – the core paradigms – Grammar overview – Graecum VN</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --accent: #1d4e89;
+      --accent-soft: #eef4fa;
+      --border: #dcd8ce;
+      --greek-font: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    .intro-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.96rem;
+    }
+    .intro-box p { margin: 0.35rem 0; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    section > h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+    }
+    .section-lead {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .grk, i[lang="grc"] {
+      font-family: var(--greek-font);
+    }
+    .grk {
+      font-size: 1.06em;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    caption {
+      text-align: left;
+      color: var(--muted);
+      padding: 0.6rem 0.9rem 0.2rem;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    thead th {
+      background: #f3f0e8;
+      color: #2b302d;
+      text-align: left;
+      padding: 0.6rem 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody th, tbody td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid #ece8df;
+      vertical-align: top;
+      text-align: left;
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    tbody tr:last-child th, tbody tr:last-child td {
+      border-bottom: none;
+    }
+    tbody tr:hover {
+      background-color: #faf8f3;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+      padding: 0.9rem 1.1rem 0.5rem;
+      min-width: 0;
+    }
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card h3 small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.8em;
+    }
+    .card p {
+      margin: 0.3rem 0 0.5rem;
+      font-size: 0.93rem;
+    }
+    .card .table-wrap {
+      margin: 0.6rem 0 0.4rem;
+    }
+    .tipp {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1.1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-size: 0.97rem;
+    }
+    .tipp p { margin: 0.3rem 0; }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0.15rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    details p {
+      margin: 0.55rem 0.85rem 0.35rem;
+    }
+    ol, ul { margin: 0.5rem 0 1rem; padding-left: 1.5rem; }
+    ol li, ul li { margin: 0.4rem 0; }
+    .refs {
+      font-size: 0.92rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      details { border: none; }
+      details p { display: block; }
+      summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Verbs – the core paradigms – Graecum VN</h1>
+      <div class="intro-box">
+        <p><strong>The complete conjugation system of the model verb <span class="grk">λύω</span> (loose)</strong>, in classical Attic. From the six principal parts grow all the tenses (present, imperfect, future, aorist, perfect) and the moods beyond the indicative (subjunctive, optative, imperative); this page gathers the tables for reference and revision, plus the contract verbs (Lesson 12) and the athematic group at the end.</p>
+        <p><strong>English edition.</strong> Original (Tiếng Việt): <a href="../../grammar/verbs.html">Động từ – bảng chia chính</a> – identical tables and structure.</p>
+        <p>Companion lessons: <a href="../../lessons/02-verbs-present-vocative/index.html">Lesson 2 (present active)</a> · <a href="../../lessons/05-medium-passive/index.html">Lesson 5 (middle/passive)</a> · <a href="../../lessons/07-third-declension-imperatives/index.html">Lesson 7 (imperatives)</a> · <a href="../../lessons/10-present-medpass-complete-deponents/index.html">Lesson 10 (middle/passive in all six persons)</a> · <a href="../../lessons/11-imperfect-augment/index.html">Lesson 11 (imperfect &amp; augment)</a> · <a href="../../lessons/12-future-contract-verbs/index.html">Lesson 12 (future &amp; contract verbs)</a> · <a href="../../lessons/13-aorist-sigmatic-thematic/index.html">Lesson 13 (the sigmatic aorist)</a> · <a href="../../lessons/14-aorist-future-passive-perfect-medpass/index.html">Lesson 14 (passive &amp; perfect)</a> · <a href="../../lessons/16-subjunctive-purpose-clauses/index.html">Lesson 16 (subjunctive)</a> · <a href="../../lessons/17-optative-indirect-speech/index.html">Lesson 17 (optative)</a> · <a href="../../../lessons/23-athematic-verbs/index.html">Lesson 23 (athematic, Vietnamese)</a>.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#map">1. The map of six stems</a></li>
+        <li><a href="#present">2. Present &amp; imperfect</a></li>
+        <li><a href="#future-aorist">3. Future &amp; aorist</a></li>
+        <li><a href="#passive-perfect">4. Passive &amp; perfect</a></li>
+        <li><a href="#moods">5. Subjunctive, optative &amp; imperative</a></li>
+        <li><a href="#contract">6. Contract verbs</a></li>
+        <li><a href="#athematic">7. Athematic &amp; <span class="grk">εἰμί</span></a></li>
+        <li><a href="#quiz">8. Self-test</a></li>
+        <li><a href="#sources">9. Sources</a></li>
+      </ul>
+    </nav>
+
+    <section id="map">
+      <h2>1. The map of six stems</h2>
+      <p class="section-lead"><strong>Every verb form is the child of one principal part.</strong> Recognize the stem and you know which table to consult: the six parts below generate almost the whole system of <span class="grk">λύω</span>; contract verbs and athematic verbs have a few points of their own, noted in each section below.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>The six principal parts of <span class="grk">λύω</span> and what they generate</caption>
+      <thead><tr><th>#</th><th>Principal part</th><th>Name</th><th>Generates</th></tr></thead>
+      <tbody>
+      <tr><th>1</th><td><span class="grk">λύω</span> (lúō)</td><td>present</td><td>present active + the whole present middle/passive (<span class="grk">λύω, λύομαι, λύεται…</span>) and the imperfect (<span class="grk">ἔλυον, ἐλυόμην</span>, Lesson 11)</td></tr>
+      <tr><th>2</th><td><span class="grk">λύσω</span> (lúsō)</td><td>future active/middle</td><td>future active <span class="grk">λύσω</span> + future middle <span class="grk">λύσομαι</span> (Lesson 12)</td></tr>
+      <tr><th>3</th><td><span class="grk">ἔλυσα</span> (élusa)</td><td>aorist active</td><td>sigmatic aorist <span class="grk">ἔλυσα</span> + aorist middle <span class="grk">ἐλυσάμην</span> (Lesson 13)</td></tr>
+      <tr><th>4</th><td><span class="grk">λέλυκα</span> (léluka)</td><td>perfect active</td><td><span class="grk">λέλυκα, λέλυκας, λέλυκε(ν)…</span> (introduced in Lesson 14; dissected in full later in the course)</td></tr>
+      <tr><th>5</th><td><span class="grk">λέλυμαι</span> (lélumai)</td><td>perfect middle/passive</td><td>the whole table in section 4 of this page (Lesson 14)</td></tr>
+      <tr><th>6</th><td><span class="grk">ἐλύθην</span> (elýthēn)</td><td>aorist passive</td><td>aorist passive <span class="grk">ἐλύθην</span> + future passive <span class="grk">λυθήσομαι</span> (one stem, two tenses)</td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Recognition marks on a form met in a text</caption>
+      <thead><tr><th>Mark</th><th>Signals</th><th>Example</th></tr></thead>
+      <tbody>
+      <tr><th>augment <span class="grk">ἐ-</span> at the front</th><td>a past tense, indicative mood</td><td><span class="grk">ἔλυον</span> (imperfect), <span class="grk">ἔλυσα</span> (aorist)</td></tr>
+      <tr><th><span class="grk">-σ-</span> between stem and ending</th><td>future or sigmatic aorist</td><td><span class="grk">λύσω, ἔλυσα</span></td></tr>
+      <tr><th>reduplication of the first syllable</th><td>perfect active or an athematic verb</td><td><span class="grk">λέλυκα, τίθημι</span></td></tr>
+      <tr><th><span class="grk">-θη-</span> between stem and ending</th><td>aorist passive</td><td><span class="grk">ἐλύθην</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>Meet a strange form, peel it in three layers:</strong> peel the augment first (<span class="grk">ἐλύ- &rarr; λύ-</span>), then look at the letters between stem and ending: <span class="grk">σ</span> &rarr; future/aorist; <span class="grk">κ</span> &rarr; perfect active; <span class="grk">θη</span> &rarr; passive. What remains is the stem – look it up in the &quot;Principal part&quot; column of the table above.</p>
+      </div>
+      <div class="tipp">
+        <p><strong>Deponent verbs</strong> (middle/passive in form, active in meaning, Lesson 5): <span class="grk">μάχομαι, βούλομαι, οἴομαι, δέομαι, ἔρχομαι, ἀποκρίνομαι, δύναμαι</span> exist only in middle forms but must be translated with active meanings. Recognition marks in the middle/passive table: 2 Sg. ending <span class="grk">-η</span> (<span class="grk">μάχῃ, βούλῃ, οἴῃ</span>); the future attaches the <span class="grk">-σ-</span> stem to the middle endings: <span class="grk">βουλήσομαι, βουλήσονται</span> (Lesson 12).</p>
+      </div>
+    </section>
+
+    <section id="present">
+      <h2>2. Present &amp; imperfect</h2>
+      <p class="section-lead">The present describes an action unfolding now; the imperfect narrates an action stretched out in the past, formed by adding the augment <span class="grk">ἐ-</span> to the present stem. On the middle/passive side one table serves both voices (see Lessons 5 and 10).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Present <small>– <span class="grk">λύω</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Active</th><th>Middle/Passive</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύω</span></td><td><span class="grk">λύομαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύεις</span></td><td><span class="grk">λύει</span> (<span class="grk">λύεσαι</span>)</td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύει</span></td><td><span class="grk">λύεται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύομεν</span></td><td><span class="grk">λυόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύετε</span></td><td><span class="grk">λύεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύουσι(ν)</span></td><td><span class="grk">λύονται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>The middle 2 Sg. <span class="grk">λύεσαι</span> contracts to <span class="grk">λύει</span> in written Attic – the same shape as the active 3 Sg. (Lesson 10).</p>
+        </div>
+        <div class="card">
+          <h3>Imperfect <small>– <span class="grk">ἔλυον</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Active</th><th>Middle/Passive</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἔλυον</span></td><td><span class="grk">ἐλυόμην</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">ἔλυες</span></td><td><span class="grk">ἐλύου</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">ἔλυε(ν)</span></td><td><span class="grk">ἐλύετο</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">ἐλύομεν</span></td><td><span class="grk">ἐλυόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">ἐλύετε</span></td><td><span class="grk">ἐλύεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">ἔλυον(ν)</span></td><td><span class="grk">ἐλύοντο</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>The active 1 Sg. and 3 Pl. are identical (<span class="grk">ἔλυον</span>); the person is decided by the subject and the context.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>After the augment, the accent slides back toward the stem:</strong> <span class="grk">λύει &rarr; ἔλυε</span>. The <strong>movable nu</strong> appears before a vowel or at the end of a sentence: <span class="grk">ἔλυε(ν), ἔλυον(ν), λύουσι(ν)</span>.</p>
+      </div>
+    </section>
+
+    <section id="future-aorist">
+      <h2>3. Future &amp; aorist</h2>
+      <p class="section-lead">The future and the aorist active share the <span class="grk">-σ-</span> marker; the aorist adds the augment <span class="grk">ἐ-</span> and the past endings. The aorist middle is recognized by its characteristic middle endings (<span class="grk">ἐλυσάμην, ἐλύσω</span>).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Future <small>– <span class="grk">λύσω, λύσομαι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Active</th><th>Middle</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύσω</span></td><td><span class="grk">λύσομαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύσεις</span></td><td><span class="grk">λύσῃ</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύσει</span></td><td><span class="grk">λύσεται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύσομεν</span></td><td><span class="grk">λυσόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύσετε</span></td><td><span class="grk">λύσεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύσουσι(ν)</span></td><td><span class="grk">λύσονται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Aorist active &amp; middle <small>– <span class="grk">ἔλυσα, ἐλυσάμην</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Active</th><th>Middle</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἔλυσα</span></td><td><span class="grk">ἐλυσάμην</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">ἔλυσας</span></td><td><span class="grk">ἐλύσω</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">ἔλυσε(ν)</span></td><td><span class="grk">ἐλύσατο</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">ἐλύσαμεν</span></td><td><span class="grk">ἐλυσάμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">ἐλύσατε</span></td><td><span class="grk">ἐλύσασθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">ἔλυσαν</span></td><td><span class="grk">ἐλύσαντο</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>The classic trap:</strong> the aorist middle 2 Sg. <span class="grk">ἐλύσω</span> is identical in shape to the future active 1 Sg. <span class="grk">λύσω</span> – only the augment <span class="grk">ἐ-</span> and the person tell them apart. The sigmatic aorist is the most common aorist type; the other aorists (strong, not yet covered) come later in the course.</p>
+      </div>
+    </section>
+
+    <section id="passive-perfect">
+      <h2>4. Passive &amp; perfect</h2>
+      <p class="section-lead">The passive attaches <span class="grk">-θη-</span> to the stem; the perfect reduplicates its first syllable (<span class="grk">λε-</span>). The perfect middle/passive uses one table for both voices; the perfect active is introduced in Lesson 14 for quick reference.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Aorist &amp; future passive <small>– <span class="grk">ἐλύθην, λυθήσομαι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Aorist</th><th>Future</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">ἐλύθην</span></td><td><span class="grk">λυθήσομαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">ἐλύθης</span></td><td><span class="grk">λυθήσῃ</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">ἐλύθη</span></td><td><span class="grk">λυθήσεται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">ἐλύθημεν</span></td><td><span class="grk">λυθησόμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">ἐλύθητε</span></td><td><span class="grk">λυθήσεσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">ἐλύθησαν</span></td><td><span class="grk">λυθήσονται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Perfect middle/passive <small>– <span class="grk">λέλυμαι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Form</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λέλυμαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λέλυσαι</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λέλυται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λελύμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λέλυσθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λέλυνται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Perfect active <small>– <span class="grk">λέλυκα</span> (introduction)</small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Form</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λέλυκα</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λέλυκας</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λέλυκε(ν)</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λελύκαμεν</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λελύκατε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λέλυκασι(ν)</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+          <p>Lesson 14 only introduces the perfect active; this table serves quick reference, the full dissection comes later in the course.</p>
+        </div>
+      </div>
+      <div class="tipp">
+        <p><strong>Read a perfect middle/passive table by splitting it up:</strong> separate <span class="grk">λε-</span> (reduplication) + <span class="grk">λυ-</span> (stem) + ending (<span class="grk">-μαι, -σαι, -ται, -μεθα, -σθε, -νται</span>). Done this way, even <span class="grk">τέθνημαι</span> or <span class="grk">οἶδα</span> loses its terror: the endings are still this familiar set.</p>
+      </div>
+    </section>
+
+    <section id="moods">
+      <h2>5. Subjunctive, optative &amp; imperative</h2>
+      <p class="section-lead">The two commonest moods outside the indicative: the subjunctive carries a long vowel <span class="grk">ω/η</span> and the iota subscript (<span class="grk">λύῃ</span>); the optative carries <span class="grk">-οι-/-αι-</span> (<span class="grk">λύοι, λύσαι</span>). The imperative has its own ending table. Theory: Lesson 16 (subjunctive), Lesson 17 (optative), Lesson 7 (imperative).</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Subjunctive – active <small>– present <span class="grk">λύω</span>, aorist <span class="grk">λύσω</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Present</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύω</span></td><td><span class="grk">λύσω</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύῃς</span></td><td><span class="grk">λύσῃς</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύῃ</span></td><td><span class="grk">λύσῃ</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύωμεν</span></td><td><span class="grk">λύσωμεν</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύητε</span></td><td><span class="grk">λύσητε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύωσι(ν)</span></td><td><span class="grk">λύσωσι(ν)</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Subjunctive – middle/passive</h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Present</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύωμαι</span></td><td><span class="grk">λύσωμαι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύῃ</span></td><td><span class="grk">λύσῃ</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύηται</span></td><td><span class="grk">λύσηται</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λυώμεθα</span></td><td><span class="grk">λυσώμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύησθε</span></td><td><span class="grk">λύσησθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύωνται</span></td><td><span class="grk">λύσωνται</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Optative – active <small>– present <span class="grk">λύοιμι</span>, aorist <span class="grk">λύσαιμι</span></small></h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Present</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύοιμι</span></td><td><span class="grk">λύσαιμι</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύοις</span></td><td><span class="grk">λύσαις</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύοι</span></td><td><span class="grk">λύσαι</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λύοιμεν</span></td><td><span class="grk">λύσαιμεν</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύοιτε</span></td><td><span class="grk">λύσαιτε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύοιεν</span></td><td><span class="grk">λύσαιεν</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Optative – middle/passive</h3>
+          <div class="table-wrap">
+          <table>
+          <thead><tr><th>Person</th><th>Present</th><th>Aorist</th></tr></thead>
+          <tbody>
+          <tr><th>1 Sg.</th><td><span class="grk">λύοιμην</span></td><td><span class="grk">λυσαίμην</span></td></tr>
+          <tr><th>2 Sg.</th><td><span class="grk">λύοιο</span></td><td><span class="grk">λύσαιο</span></td></tr>
+          <tr><th>3 Sg.</th><td><span class="grk">λύοιτο</span></td><td><span class="grk">λύσαιτο</span></td></tr>
+          <tr><th>1 Pl.</th><td><span class="grk">λυοίμεθα</span></td><td><span class="grk">λυσαίμεθα</span></td></tr>
+          <tr><th>2 Pl.</th><td><span class="grk">λύοισθε</span></td><td><span class="grk">λύσασθε</span></td></tr>
+          <tr><th>3 Pl.</th><td><span class="grk">λύοιντο</span></td><td><span class="grk">λύσαιντο</span></td></tr>
+          </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Imperatives – present &amp; aorist, active &amp; middle</caption>
+      <thead><tr><th>Person</th><th>Present active</th><th>Present middle</th><th>Aorist active</th><th>Aorist middle</th></tr></thead>
+      <tbody>
+      <tr><th>2 Sg.</th><td><span class="grk">λῦε</span></td><td><span class="grk">λύου</span></td><td><span class="grk">λῦσαι</span></td><td><span class="grk">λῦσαι</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">λύετε</span></td><td><span class="grk">λύεσθε</span></td><td><span class="grk">λύσατε</span></td><td><span class="grk">λύσασθε</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">λυέτω</span></td><td><span class="grk">λυέσθω</span></td><td><span class="grk">λυσάτω</span></td><td><span class="grk">λυσάσθω</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">λυέτωσαν</span></td><td><span class="grk">λυέσθωσαν</span></td><td><span class="grk">λυσάτωσαν</span></td><td><span class="grk">λυσάσθωσαν</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The confusable trio:</strong> <span class="grk">λύσει</span> future indicative 3 Sg.; <span class="grk">λύσῃ</span> aorist subjunctive 2/3 Sg. (the iota subscript is the sign of the subjunctive); <span class="grk">λύσαι</span> aorist optative 2/3 Sg. or the aorist imperative 2 Sg. When you meet one, ask in order: is there an iota subscript? an augment? an imperative ending?</p>
+      </div>
+    </section>
+
+    <section id="contract">
+      <h2>6. Contract verbs</h2>
+      <p class="section-lead">Dictionaries always print the uncontracted form: <span class="grk">ποιέω</span> &quot;do, make&quot;, <span class="grk">τιμάω</span> &quot;honour&quot;, <span class="grk">δηλόω</span> &quot;make clear&quot; – the stem's final vowel stands right before the ending, so in conjugation the two vowels fuse into one. These three verbs represent the three big families: <span class="grk">ε, α, ο</span>. Lesson 12 teaches them in full; this is the quick-reference table.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Present active of the three families</caption>
+      <thead><tr><th>Person</th><th><span class="grk">ποιέω</span> &quot;do, make&quot;</th><th><span class="grk">τιμάω</span> &quot;honour&quot;</th><th><span class="grk">δηλόω</span> &quot;make clear&quot;</th></tr></thead>
+      <tbody>
+<tr><th>1 Sg.</th><td><span class="grk">ποιῶ</span></td><td><span class="grk">τιμῶ</span></td><td><span class="grk">δηλῶ</span></td></tr>
+<tr><th>2 Sg.</th><td><span class="grk">ποιεῖς</span></td><td><span class="grk">τιμᾷς</span></td><td><span class="grk">δηλοῖς</span></td></tr>
+<tr><th>3 Sg.</th><td><span class="grk">ποιεῖ</span></td><td><span class="grk">τιμᾷ</span></td><td><span class="grk">δηλοῖ</span></td></tr>
+<tr><th>1 Pl.</th><td><span class="grk">ποιοῦμεν</span></td><td><span class="grk">τιμῶμεν</span></td><td><span class="grk">δηλοῦμεν</span></td></tr>
+<tr><th>2 Pl.</th><td><span class="grk">ποιεῖτε</span></td><td><span class="grk">τιμᾶτε</span></td><td><span class="grk">δηλοῦτε</span></td></tr>
+<tr><th>3 Pl.</th><td><span class="grk">ποιοῦσι(ν)</span></td><td><span class="grk">τιμῶσι(ν)</span></td><td><span class="grk">δηλοῦσι(ν)</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Contraction rules</caption>
+      <thead><tr><th>Family</th><th>Vowel + ending</th><th>Result</th><th>Example</th></tr></thead>
+      <tbody>
+<tr><td rowspan="3"><span class="grk">ποιέω</span> (ε)</td><td><span class="grk">ε + ω / ο &rarr;</span></td><td><span class="grk">ω / ου</span></td><td><span class="grk">ποιέ-ω &rarr; ποιῶ</span>; <span class="grk">ποιέ-ομεν &rarr; ποιοῦμεν</span></td></tr>
+<tr><td><span class="grk">ε + ει / ε &rarr;</span></td><td><span class="grk">ει</span></td><td><span class="grk">ποιέ-εις &rarr; ποιεῖς</span>; <span class="grk">ποιέ-ετε &rarr; ποιεῖτε</span></td></tr>
+<tr><td><span class="grk">ε + ουσι &rarr;</span></td><td><span class="grk">ουσι</span></td><td><span class="grk">ποιέ-ουσι &rarr; ποιοῦσι(ν)</span></td></tr>
+<tr><td rowspan="3"><span class="grk">τιμάω</span> (α)</td><td><span class="grk">α + ω / ο &rarr;</span></td><td><span class="grk">ω</span></td><td><span class="grk">τιμά-ω &rarr; τιμῶ</span>; <span class="grk">τιμά-ομεν &rarr; τιμῶμεν</span></td></tr>
+<tr><td><span class="grk">α + ει &rarr;</span></td><td><span class="grk">ᾳ</span> (iota subscript)</td><td><span class="grk">τιμά-εις &rarr; τιμᾷς</span></td></tr>
+<tr><td><span class="grk">α + ε &rarr;</span></td><td><span class="grk">α</span></td><td><span class="grk">τιμά-ετε &rarr; τιμᾶτε</span></td></tr>
+<tr><td rowspan="1"><span class="grk">δηλόω</span> (ο)</td><td><span class="grk">ο + ω / ο &rarr;</span></td><td><span class="grk">ω / ου</span></td><td><span class="grk">δηλό-ω &rarr; δηλῶ</span>; <span class="grk">δηλό-ομεν &rarr; δηλοῦμεν</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Imperfect of the three families (augment as usual, Lesson 11)</caption>
+      <thead><tr><th>Person</th><th><span class="grk">ποιέω</span></th><th><span class="grk">τιμάω</span></th><th><span class="grk">δηλόω</span></th><th>Secondary ending</th></tr></thead>
+      <tbody>
+<tr><th>1 Sg.</th><td><span class="grk">ἐποίουν</span></td><td><span class="grk">ἐτίμων</span></td><td><span class="grk">ἐδήλουν</span></td><td><span class="grk">-ον</span></td></tr>
+<tr><th>2 Sg.</th><td><span class="grk">ἐποίεις</span></td><td><span class="grk">ἐτίμας</span></td><td><span class="grk">ἐδήλους</span></td><td><span class="grk">-ες</span></td></tr>
+<tr><th>3 Sg.</th><td><span class="grk">ἐποίει</span></td><td><span class="grk">ἐτίμα</span></td><td><span class="grk">ἐδήλου</span></td><td><span class="grk">-ε(ν)</span></td></tr>
+<tr><th>1 Pl.</th><td><span class="grk">ἐποιοῦμεν</span></td><td><span class="grk">ἐτιμῶμεν</span></td><td><span class="grk">ἐδηλοῦμεν</span></td><td><span class="grk">-ομεν</span></td></tr>
+<tr><th>2 Pl.</th><td><span class="grk">ἐποιεῖτε</span></td><td><span class="grk">ἐτιμᾶτε</span></td><td><span class="grk">ἐδηλοῦτε</span></td><td><span class="grk">-ετε</span></td></tr>
+<tr><th>3 Pl.</th><td><span class="grk">ἐποίουν(ν)</span></td><td><span class="grk">ἐτίμων(ν)</span></td><td><span class="grk">ἐδήλουν(ν)</span></td><td><span class="grk">-ον(ν)</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The circumflex stands on the contracted vowel</strong>: <span class="grk">ποιῶ, τιμῶ, δηλῶ, τιμᾷς</span>. The future and the aorist, by contrast, <strong>do not contract</strong>: the <span class="grk">-σ-</span> shows up intact (<span class="grk">ποιήσω, ποιήσει, τιμήσεις, δηλώσω</span>). The confusable pair: <span class="grk">τιμᾷς</span> (contracted present 2 Sg., no <span class="grk">σ</span>) vs <span class="grk">τιμήσεις</span> (future 2 Sg., with <span class="grk">σ</span>).</p>
+      </div>
+    </section>
+
+    <section id="athematic">
+      <h2>7. Athematic &amp; <span class="grk">εἰμί</span></h2>
+      <p class="section-lead">The four big verbs <span class="grk">τίθημι</span> (place), <span class="grk">ἵστημι</span> (stand), <span class="grk">δίδωμι</span> (give), <span class="grk">ἵημι</span> (let go) attach the endings straight to the stem, with no thematic vowel in between – hence the name athematic – and all four reduplicate their first syllable (<span class="grk">τι-, ἱ-, δι-</span>). Lesson 23 (Vietnamese) has all the other tenses and moods (aorist, subjunctive, imperative, infinitive, participle); these are the three core tables for quick reference.</p>
+      <div class="table-wrap">
+      <table>
+      <caption>Active – present</caption>
+      <thead><tr><th>Person</th><th><span class="grk">τίθημι</span></th><th><span class="grk">ἵστημι</span></th><th><span class="grk">δίδωμι</span></th><th><span class="grk">ἵημι</span></th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">τίθημι</span></td><td><span class="grk">ἵστημι</span></td><td><span class="grk">δίδωμι</span></td><td><span class="grk">ἵημι</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">τίθης</span></td><td><span class="grk">ἵστης</span></td><td><span class="grk">δίδως</span></td><td><span class="grk">ἵης</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">τίθησι(ν)</span></td><td><span class="grk">ἵστησι(ν)</span></td><td><span class="grk">δίδωσι(ν)</span></td><td><span class="grk">ἵησι(ν)</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">τιθέμεν</span></td><td><span class="grk">ἵσταμεν</span></td><td><span class="grk">διδόμεν</span></td><td><span class="grk">ἵεμεν</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">τιθέτε</span></td><td><span class="grk">ἵστατε</span></td><td><span class="grk">διδότε</span></td><td><span class="grk">ἵετε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">τιθέασι(ν)</span></td><td><span class="grk">ἱστᾶσι(ν)</span></td><td><span class="grk">διδόασι(ν)</span></td><td><span class="grk">ἱᾶσι(ν)</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Active – imperfect</caption>
+      <thead><tr><th>Person</th><th><span class="grk">τίθημι</span></th><th><span class="grk">ἵστημι</span></th><th><span class="grk">δίδωμι</span></th><th><span class="grk">ἵημι</span></th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">ἐτίθην</span></td><td><span class="grk">ἵστην</span></td><td><span class="grk">ἐδίδουν</span></td><td><span class="grk">ἵην</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">ἐτίθεις</span></td><td><span class="grk">ἵστης</span></td><td><span class="grk">ἐδίδους</span></td><td><span class="grk">ἵεις</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">ἐτίθει</span></td><td><span class="grk">ἵστη</span></td><td><span class="grk">ἐδίδου</span></td><td><span class="grk">ἵει</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">ἐτιθέμεν</span></td><td><span class="grk">ἵσταμεν</span></td><td><span class="grk">ἐδιδόμεν</span></td><td><span class="grk">ἵεμεν</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">ἐτιθέτε</span></td><td><span class="grk">ἵστατε</span></td><td><span class="grk">ἐδιδότε</span></td><td><span class="grk">ἵετε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">ἐτίθεσαν</span></td><td><span class="grk">ἵστασαν</span></td><td><span class="grk">ἐδίδοσαν</span></td><td><span class="grk">ἵεσαν</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption>Middle/passive – present</caption>
+      <thead><tr><th>Person</th><th><span class="grk">τίθημι</span></th><th><span class="grk">ἵστημι</span></th><th><span class="grk">δίδωμι</span></th><th><span class="grk">ἵημι</span></th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">τίθεμαι</span></td><td><span class="grk">ἵσταμαι</span></td><td><span class="grk">δίδομαι</span></td><td><span class="grk">ἵεμαι</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">τίθεσαι</span></td><td><span class="grk">ἵστασαι</span></td><td><span class="grk">δίδοσαι</span></td><td><span class="grk">ἵεσαι</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">τίθεται</span></td><td><span class="grk">ἵσταται</span></td><td><span class="grk">δίδοται</span></td><td><span class="grk">ἵεται</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">τιθέμεθα</span></td><td><span class="grk">ἱστάμεθα</span></td><td><span class="grk">διδόμεθα</span></td><td><span class="grk">ἱέμεθα</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">τίθεσθε</span></td><td><span class="grk">ἵστασθε</span></td><td><span class="grk">δίδοσθε</span></td><td><span class="grk">ἵεσθε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">τιθένται</span></td><td><span class="grk">ἵστανται</span></td><td><span class="grk">διδόνται</span></td><td><span class="grk">ἵενται</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="table-wrap">
+      <table>
+      <caption><span class="grk">εἰμί</span> – the verb &quot;to be&quot;: present, imperfect, future</caption>
+      <thead><tr><th>Person</th><th>Present</th><th>Imperfect</th><th>Future</th></tr></thead>
+      <tbody>
+      <tr><th>1 Sg.</th><td><span class="grk">εἰμί</span></td><td><span class="grk">ἦν</span></td><td><span class="grk">ἔσομαι</span></td></tr>
+      <tr><th>2 Sg.</th><td><span class="grk">εἶ</span></td><td><span class="grk">ἦς</span></td><td><span class="grk">ἔσῃ</span></td></tr>
+      <tr><th>3 Sg.</th><td><span class="grk">ἐστί(ν)</span></td><td><span class="grk">ἦ</span></td><td><span class="grk">ἔσται</span></td></tr>
+      <tr><th>1 Pl.</th><td><span class="grk">ἐσμέν</span></td><td><span class="grk">ἦμεν</span></td><td><span class="grk">ἐσόμεθα</span></td></tr>
+      <tr><th>2 Pl.</th><td><span class="grk">ἐστέ</span></td><td><span class="grk">ἦτε</span></td><td><span class="grk">ἔσεσθε</span></td></tr>
+      <tr><th>3 Pl.</th><td><span class="grk">εἰσί(ν)</span></td><td><span class="grk">ἦσαν</span></td><td><span class="grk">ἔσονται</span></td></tr>
+      </tbody>
+      </table>
+      </div>
+      <div class="tipp">
+        <p><strong>The confusable pair of <span class="grk">ἵστημι</span>:</strong> <span class="grk">ἵστην</span> is the imperfect (the reduplication <span class="grk">ἵ-</span> still intact), while <span class="grk">ἔστην</span> is the aorist (the augment <span class="grk">ἐ-</span> visible). Watch the opening letters: intact <span class="grk">ἵ-</span> means imperfect; an augment means aorist. Lesson 23 (Vietnamese) has the full table of distinctions.</p>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>8. Self-test</h2>
+      <details>
+        <summary>Distinguish <span class="grk">λύσει</span>, <span class="grk">λύσῃ</span>, <span class="grk">λύσαι</span>.</summary>
+        <p><span class="grk">λύσει</span>: future indicative 3 Sg. (no iota subscript, no augment). <span class="grk">λύσῃ</span>: aorist subjunctive 2/3 Sg. (the iota subscript is the sign of the subjunctive). <span class="grk">λύσαι</span>: aorist optative 2/3 Sg., or the aorist imperative 2 Sg. – context and subject decide.</p>
+      </details>
+      <details>
+        <summary>How do <span class="grk">ἐλύσατο</span> and <span class="grk">ἐλύθη</span> differ?</summary>
+        <p><span class="grk">ἐλύσατο</span> is the aorist middle: the subject does something for itself, directed toward itself. <span class="grk">ἐλύθη</span> is the aorist passive: the subject undergoes the action. The middle keeps the aorist active's <span class="grk">-σα-</span> block, the passive attaches <span class="grk">-θη-</span>.</p>
+      </details>
+      <details>
+        <summary>Why is <span class="grk">ἔλυσας</span> past while <span class="grk">λύσεις</span> is future, though both contain <span class="grk">-σ-</span>?</summary>
+        <p><span class="grk">-σ-</span> marks the future/aorist family; the tense is signalled by the augment: with the opening <span class="grk">ἐ-</span> (<span class="grk">ἔλυσας</span>) it is an aorist, without it (<span class="grk">λύσεις</span>) a future. Supporting mark: the personal endings (<span class="grk">-σας</span> past, <span class="grk">-σεις</span> future).</p>
+      </details>
+      <details>
+        <summary>What does <span class="grk">τίθησι(ν)</span> lack compared with <span class="grk">λύει</span>?</summary>
+        <p>The thematic vowel <span class="grk">-ε-</span>: <span class="grk">λύ-ε-ι</span> attaches the ending through an intermediate vowel, while <span class="grk">τι-θη-σι</span> attaches the ending straight to the stem. That is why <span class="grk">τίθημι</span> is called athematic, and also why it reduplicates its first syllable <span class="grk">τι-</span>.</p>
+      </details>
+    </section>
+
+    <section id="sources" class="refs">
+      <h2>9. Sources</h2>
+      <ul>
+        <li>van Emde Boas, Rijksbaron, Huitink and de Bakker, <a href="https://www.cs.toronto.edu/~simon/Athens/Thucydides3/cgcg.pdf"><em>The Cambridge Grammar of Classical Greek</em></a>, the verb chapters: verb morphology and the paradigm tables.</li>
+        <li>W. Brinker, <a href="https://www.klassphil.uni-mainz.de/files/2025/01/Graecum-Compendium-2019.pdf"><em>Graecum-Compendium</em></a>, 2nd edition, the verb parts (Verbum) and the verb paradigm tables.</li>
+        <li>H. W. Smyth, <a href="https://www.charlieslanguagepage.com/Smyth%27s%20Greek%20Grammar%201920.pdf"><em>A Greek Grammar for Colleges</em></a>, the sections on the inflection of the verb. Forms not quoted verbatim in the lessons were cross-checked against Smyth.</li>
+        <li>The portal's terminology table: <a href="../../terminology.html">the definitions of &quot;aorist&quot;, &quot;subjunctive&quot; and &quot;optative&quot;</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Verbs – Grammar overview – Graecum VN – Compiled by Trần Quốc Tân – Content CC BY-SA 4.0. When citing or reusing, give credit: <em>&quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot;</em>. · <a href="../grammar.html">← Grammar overview</a> · <a href="../index.html">← Back to the portal</a></p>
+    </footer>
+  </div>
+</body>
+</html>
