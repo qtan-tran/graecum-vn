@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | **1** | Kiến trúc + tài liệu nền (README, ARCHITECTURE, STYLE, COPYRIGHT, CURRICULUM 48 bài, ROADMAP) + portal skeleton + lesson template | ✅ XONG |
 | **2** | Tạo repo GitHub + push Phần 1 + bật GitHub Pages; chuẩn hóa pilot: chuyển hóa **Lesson 1** sang quy ước mới (thuật ngữ tiếng Việt là chính, bảng 4 cột có phiên âm, Latin corner) | ✅ XONG |
-| **3** | Chuyển hóa Lesson 2–6 sang quy  conventions mới, audit bản quyền từng bài; ghi công tác giả (BY) trên COPYRIGHT + footer mọi bài giảng; mở rộng **lớp tiếng Anh (EN edition)** cho repo + bài giảng | ✅ XONG |
+| **3** | Chuyển hóa Lesson 2–6 sang quy ước mới, audit bản quyền từng bài; ghi công tác giả (BY) trên COPYRIGHT + footer mọi bài giảng; mở rộng **lớp tiếng Anh (EN edition)** cho repo + bài giảng | ✅ XONG |
 | **4** | Repo `ancient-greek-toolkit` (hub tools EN + so sánh tài liệu) – đổi tên + chuyển tiếng Anh theo quyết định người sở hữu | ✅ XONG |
 | **5** | Lesson 7–10 mới hoàn chỉnh (bắt đầu phần curriculum chưa có bản thảo) + readings pipeline (bản simplified đầu tiên) | ✅ XONG |
 | **6** | Vocab TSV + script sinh Anki deck cho L1–10 (CC BY-SA) | ✅ XONG |
