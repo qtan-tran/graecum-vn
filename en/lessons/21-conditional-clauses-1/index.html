@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 21 – Conditional clauses I – if... then...: real, general &amp; potential conditions</title>
+<style>
+  :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #1f2421; background: #fdfcf9; line-height: 1.55; }
+  body { margin: 0; background: #fdfcf9; }
+  main { max-width: 920px; margin: 0 auto; padding: 24px 28px 60px; background: #ffffff; }
+  h1 { color: #1d4e89; font-size: 1.6em; border-bottom: 2px solid #1d4e89; padding-bottom: 8px; }
+  h2 { color: #1d4e89; font-size: 1.35em; margin-top: 2em; border-bottom: 1px solid #dcd8ce; padding-bottom: 4px; }
+  h3 { color: #1d4e89; font-size: 1.1em; margin-top: 1.5em; }
+  h4 { color: #1d4e89; margin-bottom: 4px; }
+  a { color: #1d4e89; } /* link accent – matches the v2 palette (replaces the default bright blue) */
+  .gk { font-family: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif; font-size: 1.08em; }
+  .tr { font-style: italic; color: #5a625e; } /* transliteration */
+  .sn { color: #94a3b8; font-size: 0.8em; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0 20px; }
+  th, td { border: 1px solid #dcd8ce; padding: 7px 10px; text-align: left; vertical-align: top; }
+  thead th { background: #f3f0e8; color: #2b302d; }
+  tbody tr:nth-child(even) { background: #faf8f3; }
+  .achtung { background: #fbeeec; border: 2px solid #b3413a; border-radius: 6px; padding: 12px 16px; margin: 16px 0; }
+  .achtung p:first-child { margin-top: 0; } .achtung p:last-child { margin-bottom: 0; }
+  .tipp { background: #eef4fa; border-left: 5px solid #1d4e89; border-radius: 4px; padding: 10px 16px; margin: 16px 0; }
+  .tipp p:first-child { margin-top: 0; } .tipp p:last-child { margin-bottom: 0; }
+  .latin { background: #f1eef9; border-left: 5px solid #6d5bb8; border-radius: 4px; padding: 10px 16px; margin: 16px 0; }
+  .latin p:first-child { margin-top: 0; } .latin p:last-child { margin-bottom: 0; }
+  .info { background: #eef5ef; border-left: 5px solid #4f7d5c; border-radius: 4px; padding: 10px 16px; margin: 16px 0; font-size: 0.95em; }
+  .info p:first-child { margin-top: 0; } .info p:last-child { margin-bottom: 0; }
+  .notyet { display: inline-block; background: #ede9fe; color: #5b21b6; border: 1px solid #a78bfa; border-radius: 10px; font-size: 0.78em; padding: 1px 8px; white-space: nowrap; }
+  .star { color: #b45309; font-weight: bold; }
+  .toc { background: #faf8f3; border: 1px solid #dcd8ce; border-radius: 8px; padding: 12px 22px; }
+  .toc ol { margin: 8px 0; padding-left: 20px; }
+  .answer { display: none; }
+  .loesung { border: 1px dashed #5a625e; border-radius: 6px; padding: 10px 16px; margin: 10px 0 22px; }
+  @media print {
+    .answer { display: block !important; }
+    .achtung, body, main { background: #fff !important; }
+    table, tr, .achtung { page-break-inside: avoid; }
+    h2 { page-break-after: avoid; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Lesson 21: Conditional clauses I – if... then...: real, general &amp; potential conditions</h1>
+
+<div class="toc">
+<p><strong>Contents of this lesson</strong></p>
+<ol>
+<li><a href="#s1">Conditional clauses: the last brick of the map of subordinate clauses</a></li>
+<li><a href="#s2">Type 1: <span class="gk">εἰ</span> + indicative, a condition laid down as a fact</a></li>
+<li><a href="#s3">Type 2: <span class="gk">ἐάν</span> + subjunctive, a condition awaiting the future</a></li>
+<li><a href="#s4">Type 3: <span class="gk">εἰ</span> + optative + <span class="gk">ἄν</span>, a potential condition</a></li>
+<li><a href="#s5">The clock of the two clauses, <span class="gk">εἰ δὲ μή</span>, and conditional clauses in indirect speech</a></li>
+<li><a href="#s6"><span class="gk">ὅταν</span> and <span class="gk">ἐπάν</span>: the &quot;whenever&quot; condition</a></li>
+<li><a href="#s7">The strategy for &quot;unpacking a conditional&quot; and the spelling traps</a></li>
+<li><a href="#s8">The decision map: meet <span class="gk">εἰ</span>/<span class="gk">ἐάν</span>, ask four questions</a></li>
+<li><a href="#reading">Reading: Mêdeia calls herself &quot;the most wretched plant&quot; (Euripides) – the chatterbox who recounts even his dreams (Theophrastos)</a></li>
+<li><a href="#vocab">Core vocabulary</a></li>
+<li><a href="#confusables">Summary table of easily confused points</a></li>
+<li><a href="#exercises">Exercises + answers</a></li>
+</ol>
+</div>
+
+<div class="tipp">
+<p><strong>Goals for this lesson:</strong> you can (1) identify and translate correctly the three types of conditional clause (<span class="gk">εἰ</span> + indicative, <span class="gk">ἐάν</span> + subjunctive, <span class="gk">εἰ</span> + optative + <span class="gk">ἄν</span>) together with their relatives <span class="gk">ὅταν</span>/<span class="gk">ἐπάν</span>; (2) choose the right mood for both clauses when writing your own sentences; (3) read nearly at sight Mêdeia's famous speech on the lot of the wife (Euripides, <em>Medeia</em> 230–247) and unpack every conditional clause in it.</p>
+</div>
+
+<h2 id="s1">1. Conditional clauses: the last brick of the map of subordinate clauses</h2>
+
+<p>In Review #4, the map of subordinate clauses after Lesson 20 was still missing exactly one cell: <strong>the conditional clause</strong> (<em>conditional sentence</em>, <em>conditional clause</em>) in all three of its types. From Lesson 16 to Lesson 20 we have sown all the ingredients: <span class="gk">ἐάν</span> + subjunctive in Lesson 16 (the future condition), the sketch table of the three condition types in Lesson 17, and in Lesson 20 the genitive absolute completed the work of the &quot;free-standing clause&quot;. This lesson sets the last piece in place: from now on, when you meet <span class="gk">εἰ</span> hay <span class="gk">ἐάν</span>, you will no longer have to guess.</p>
+
+<p>First, the two &quot;anatomical&quot; terms of the conditional sentence, because every grammar uses them:</p>
+
+<table>
+<thead><tr><th>Term</th><th>Root meaning</th><th>Role</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>protasis</strong></td><td><em>&quot;the thing stretched out before&quot;</em></td><td>the &quot;if...&quot; clause, sets the condition</td><td><span class="gk">εἰ ταῦτα λέγεις</span> &quot;if you are saying this&quot;</td></tr>
+<tr><td><strong>apodosis</strong></td><td><em>&quot;the giving back&quot;</em></td><td>the &quot;then...&quot; clause, the result</td><td><span class="gk">ἀληθῆ λέγεις</span> &quot;then you are telling the truth&quot;</td></tr>
+</tbody>
+</table>
+
+<p>A quick memory hook from the root: <em>protasis</em> (<span class="gk">πρότασις</span>, &quot;the thing stretched out before&quot;) is the thing <em>set out before</em>; <em>apodosis</em> (<span class="gk">ἀπόδοσις</span>, &quot;the giving back&quot;) is the thing <em>given back after</em>. In texts the protasis usually stands before the apodosis, but Greek freely swaps the order: do not trust position, trust the <em>door</em>: <span class="gk">εἰ</span>, <span class="gk">ἐάν</span>, <span class="gk">κἂν</span>, <span class="gk">ὅταν</span> are the doors into a protasis.</p>
+
+<p>And here are the three types, reintroduced from Lesson 17, now with their proper names:</p>
+
+<table>
+<thead><tr><th>Type</th><th>Formula</th><th>Meaning</th><th>Time rhythm</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Real condition</strong> (<em>open/real condition</em>)</td><td><span class="gk">εἰ</span> + <strong>indicative</strong> (indicative)</td><td>&quot;if X (is in fact so), then Y&quot;</td><td>general present or past</td></tr>
+<tr><td><strong>2. Condition awaiting the future</strong></td><td><span class="gk">ἐάν</span> + <strong>subjunctive</strong></td><td>&quot;if X (happens), then Y will&quot;</td><td>future or general present</td></tr>
+<tr><td><strong>3. Potential condition</strong> (<em>potential condition</em>)</td><td><span class="gk">εἰ</span> + <strong>optative</strong> + <span class="gk">ἄν</span></td><td>&quot;if (one supposes) X, then surely Y&quot;</td><td>hypothetical, no date promised</td></tr>
+</tbody>
+</table>
+
+<p>Read the second row carefully: <span class="gk">ἐάν</span> is not a new word: it is <span class="gk">εἰ</span> + <span class="gk">ἄν</span> fused together (<em>crasis</em>, Lesson 16). And the third row: <span class="gk">ἄν</span> stands alone in the <em>main clause</em>, exactly like the potential optative <span class="gk">εὖ ἂν λέγοις</span> you met in Lesson 17. All three types have already passed through your hands once; now we simply systematise them.</p>
+
+<div class="tipp">
+<p><strong>Pattern to apply:</strong> type of condition = <em>mood of the protasis + presence/absence of ἄν in the apodosis</em>. You do not need to memorise individual sentences: read two signals, (1) the mood of the verb after <span class="gk">εἰ</span>/<span class="gk">ἐάν</span>, (2) whether the main clause contains <span class="gk">ἄν</span> or not. These two signals sort out the whole system: indicative, no <span class="gk">ἄν</span> = real; subjunctive, no <span class="gk">ἄν</span> = awaiting the future; optative, with <span class="gk">ἄν</span> = potential.</p>
+</div>
+
+<p>The next three sections go through each type. Then section 5 folds them into the two-clause &quot;clock&quot;, section 6 adds the relatives <span class="gk">ὅταν</span>/<span class="gk">ἐπάν</span> of the &quot;whenever&quot; condition, and the last two sections give the unpacking strategy and the decision map.</p>
+
+<h2 id="s2">2. Type 1: <span class="gk">εἰ</span> + indicative, a condition laid down as a fact</h2>
+
+<p>The door in: <span class="gk">εἰ</span> (<span class="tr">ei</span>) &quot;if&quot;, never accompanied by <span class="gk">ἄν</span> in this type. Mood: the <strong>indicative</strong> (indicative). Meaning: the speaker lays the condition down as a <em>fact</em> – true or false, it can be settled at once: no waiting for the future, no speculating.</p>
+
+<p>The two familiar tense rhythms of this type:</p>
+
+<table>
+<thead><tr><th>Greek</th><th>Transliteration</th><th>English</th></tr></thead>
+<tbody>
+<tr><td class="gk">εἰ ταῦτα λέγεις, ἀληθῆ λέγεις.</td><td class="tr">ei taûta légeis, alēthê légeis.</td><td class="em">If you are saying this, you are telling the truth.</td></tr>
+<tr><td class="gk">εἰ ἦλθεν, ἀκήκοας.</td><td class="tr">ei êlthen, akḗkoas.</td><td class="em">If he came, you heard (it).</td></tr>
+</tbody>
+</table>
+
+<p>The first sentence is a <strong>general present</strong> (<em>present general</em>): present + present, speaking of an &quot;if – then&quot; pair that holds right now. The second is a condition in <strong>past narration</strong>: past + past, the if-clause merely highlighting one detail in the storyline. Both are &quot;flat&quot;: indicative in both clauses, no additives.</p>
+
+<p>Traditional grammar calls an unremarkable main clause &quot;colourless&quot;, exactly as Lesson 17 met with the question <span class="gk">τί ποιοῖμεν;</span> &quot;what (on earth) are we to do?&quot; – optative + <span class="gk">ἄν</span>. Here the reverse holds: <em>with a real condition the apodosis is flat too</em>. A Greek sentence in which you see <span class="gk">εἰ</span> + indicative and no <span class="gk">ἄν</span>, you simply translate as an ordinary statement.</p>
+
+<p>Lesson 17 met a &quot;relative&quot; of type 1: the past-oriented wish <span class="gk">εἰ γὰρ ἀπέθανον</span> &quot;if only I had died&quot; – past indicative protasis, elliptical apodosis. That is not a conditional sentence proper but a <em>regretful wish</em> (<em>unfulfilled wish</em>) borrowing its frame; remember this so as not to mistranslate the meaning &quot;if&quot; as &quot;if only&quot;.</p>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> do not put a <strong>future indicative</strong> into the protasis. The English sentence &quot;if you come tomorrow, we will talk&quot; is <em>not</em> translated as <span class="gk">εἰ ἀνίξῃ</span>... Greek hardly ever uses a future after <span class="gk">εἰ</span>; instead it moves the whole idea of a &quot;future waiting to happen&quot; into the type 2 formula: <span class="gk">ἐὰν ἔλθῃς</span>. Self-check: after writing a sentence, look at the verb after <span class="gk">εἰ</span>/<span class="gk">ἐάν</span> – if it has a future ending (<span class="gk">-σω</span>, <span class="gk">-σει</span>), you have almost certainly picked the wrong door.</p>
+</div>
+
+<div class="latin">
+<p><strong>Latin corner:</strong> Latin too has the real condition with the indicative: <em>si id crēdis, errās</em> &quot;if you believe that, you are wrong&quot;. The difference lies in type 2: Latin states a future condition with the future indicative (<em>si vēnerit, dīcam</em>), while Greek does it with the subjunctive after <span class="gk">ἐάν</span> – which is why learners of Latin, on meeting <span class="gk">ἐὰν ᾖ</span>, often forget that this is not an &quot;implausible supposition&quot; but simply the ordinary &quot;whenever/if it should&quot; of the future.</p>
+</div>
+
+<h2 id="s3">3. Type 2: <span class="gk">ἐάν</span> + subjunctive, a condition awaiting the future</h2>
+
+<p>The door in: <span class="gk">ἐάν</span> (<span class="tr">eán</span>) = <span class="gk">εἰ</span> + <span class="gk">ἄν</span> fused together. Mood: the <strong>subjunctive</strong> (aorist or present). Meaning: &quot;if X, then surely Y&quot;. This is the default formula of the <em>future condition</em> – the condition that Lesson 16 taught under the name &quot;future more vivid&quot;.</p>
+
+<table>
+<thead><tr><th>Greek</th><th>Transliteration</th><th>English</th></tr></thead>
+<tbody>
+<tr><td class="gk">ἐὰν ἔλθῃς, ἀσπασόμεθα.</td><td class="tr">ean élthēis, aspasómetha.</td><td class="em">If you come, we will greet (you).</td></tr>
+<tr><td class="gk">ἐὰν ᾖ τι δυσαπόσπαστον, παραινέσαιμι ἂν λέγειν.</td><td class="tr">ean êi ti dysapóspaston, parainésaimi an lég ein.</td><td class="em">If there be anything hard to tear away, I would advise telling it.</td></tr>
+</tbody>
+</table>
+
+<p>The second sentence is quoted from Athenaios (4.151e), the Lesson 16 reading – met again here to show that type 2 lives outside the exercise book: <span class="gk">ἐὰν ᾖ</span> + present subjunctive, with the potential optative as apodosis (section 4 will explain why those two moods can stand in one sentence). The key question of type 2: choose <strong>aorist</strong> hay <strong>present</strong> for the subjunctive? The rule is the same as everywhere in Greek: <em>aorist</em> = the action as a closed package (it is enough that...), <em>present</em> = a process (as long as you keep...).</p>
+
+<table>
+<thead><tr><th>Choose</th><th>When</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">ἐὰν</span> + aorist subj.</td><td>a one-off condition, waiting for an event</td><td><span class="gk">ἐὰν λάβῃς, χαρήσῃ</span> &quot;if (once) you receive it, you will be glad&quot;</td></tr>
+<tr><td><span class="gk">ἐὰν</span> + pres subj.</td><td>a drawn-out condition, a general condition</td><td><span class="gk">ἐὰν λέγῃ, ἀκούω</span> &quot;if you keep talking (on and on), I hear&quot;</td></tr>
+</tbody>
+</table>
+
+<p>This &quot;general present&quot; rhythm is itself a map: <span class="gk">ἐὰν</span> + present subj. → present indicative, stating a general truth, proverb-style. Truths of this kind also often take <span class="gk">ὅταν</span> (section 6) – the two formulas interweave naturally in real texts.</p>
+
+<p>The negation of type 2 is <span class="gk">μή</span>: <span class="gk">ἐὰν μὴ ἔλθῃς, λυπησόμεθα</span> &quot;if you do not come, we shall be sad&quot;. And here is once more the golden rule of Lessons 16–17: <span class="gk">μή</span> goes with every non-indicative mood.</p>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> <span class="gk">ἐάν</span> <em>never</em> speaks of the past. The subjunctive has no augment, so it has no place in the past; when you see <span class="gk">ἐάν</span> + subj., the meaning always points to the future or to a general truth. If the story narrates what has already happened and you translate a future &quot;if&quot;, check yourself: you have very likely just mis-unpacked <span class="gk">εἰ</span> (type 1, past indicative) as <span class="gk">ἐάν</span>.</p>
+</div>
+
+<div class="tipp">
+<p><strong>Pattern to apply:</strong> the three common shells of one and the same formula <span class="gk">ἐάν</span> + subj.: <span class="gk">ἐάν</span> written fused, <span class="gk">ἐὰν</span> before a vowel, and <span class="gk">κἂν</span> = <span class="gk">καὶ ἐάν</span> &quot;and if, even if&quot; (crasis, met in full in the Mêdeia reading, line 241). Four shells, one thing: find the subjunctive behind them and you have type 2. Meet <span class="gk">ὅ ἵ ἂν</span>, <span class="gk">ὅ τι ἂν</span>, <span class="gk">ὅπου ἂν</span> (Lessons 16, 18) and they too are relatives: relative word + <span class="gk">ἄν</span> + subj. = &quot;whoever / whatever / wherever&quot;.</p>
+</div>
+
+<h2 id="s4">4. Type 3: <span class="gk">εἰ</span> + optative + <span class="gk">ἄν</span>, a potential condition</h2>
+
+<p>The door is still <span class="gk">εἰ</span>, but the mood in the protasis is the <strong>optative</strong>, and the main clause carries the tag <span class="gk">ἄν</span>. Meaning: &quot;if (one supposes) X, then surely Y&quot; – a more modest supposition: no promise of a date, only <em>inferring</em> what would happen <em>if</em> this condition were met. English grammar calls this an <em>should/would</em>-condition; we call it the <strong>potential condition</strong>, the very name of the potential optative you met in Lesson 17.</p>
+
+<table>
+<thead><tr><th>Greek</th><th>Transliteration</th><th>English</th></tr></thead>
+<tbody>
+<tr><td class="gk">εἰ λέγοις ταῦτα, ὀρθῶς ἂν λέγοις.</td><td class="tr">ei légois taûta, orthôs an légoi.</td><td class="em">If you were to say this, you would be right.</td></tr>
+<tr><td class="gk">εὖ ἂν λέγοις.</td><td class="tr">eu an légoi.</td><td class="em">You would speak well.</td></tr>
+</tbody>
+</table>
+
+<p>The second sentence is quoted from Plato (<em>Protagoras</em> 310b), from Lesson 17: the protasis is only implied (&quot;if, as Socrates says&quot;), the apodosis is optative + <span class="gk">ἄν</span>. The first sentence joins both halves. Now the question left open at the end of section 3: why can <span class="gk">ἐὰν ᾖ</span> (subj.) stand beside the potential optative in the Athenaios sentence? Because the two clauses of a conditional <em>need not share the same mood</em>; the condition only has to announce in advance the &quot;posture&quot; of the sentence – awaiting or potential – and the apodosis chooses its own way of stating the result. One very common pair: awaiting protasis (<span class="gk">ἐάν</span> + subj.), potential apodosis (opt. + <span class="gk">ἄν</span>): &quot;if X, then presumably / usually Y&quot;.</p>
+
+<p>The negation of the potential protasis is <span class="gk">οὐ</span>, because although the optative is a mood of supposition, its negation uses <span class="gk">οὐ</span> as the indicative does: <span class="gk">εἰ οὐ βοηθοίης</span> &quot;if you do not help&quot;. Remember: <span class="gk">μή</span> goes only with the subjunctive and the imperative; the optative takes <span class="gk">οὐ</span>.</p>
+
+<div class="info">
+<p><strong>Compare the three types over one meaning:</strong> &quot;if you help, everything will be fine&quot;. Type 2: <span class="gk">ἐὰν βοηθῇς, εὖ ἕξει</span> – I am confident you will help. Type 3: <span class="gk">εἰ βοηθοίης, εὖ ἂν ἕχοι</span> – I do not yet dare assume that you will help; I say &quot;will&quot; with reserve. Which type a Greek speaker picks is a choice of their <em>level of confidence</em>, not a change of grammatical structure. That is why one and the same sentence can have two or even three correct Greek versions, differing in attitude.</p>
+</div>
+
+<div class="latin">
+<p><strong>Latin corner:</strong> Latin has no separate optative (Lesson 17), so a Latin potential condition has to borrow <em>subjunctive</em>: <em>si haec dīcās, bene dīcās</em> – much like the &quot;si tu dis cela, tu dis bien&quot; of the French pattern. Greek is finer-grained: it <em>keeps the two levels apart</em> – &quot;awaiting&quot; (subj.) and &quot;potential&quot; (opt.) – whereas Latin merges them into one mood, and the reader must gauge the degree from context. Consequence for bilingual study: when you render a Latin subjunctive inside a condition back into Greek, ask first: is this a real future (→ ἐάν + subj.) or merely potential (→ εἰ + opt.)?</p>
+</div>
+
+<p>A friend of type 3 was already met in Lesson 17: the &quot;colourless future&quot; question <span class="gk">τί ποιοῖμεν;</span> &quot;what (on earth) are we to do now?&quot; – elliptical protasis, with optative + <span class="gk">ἄν</span> in the apodosis. So far, then, you have seen <span class="gk">ἄν</span> attached in three places: <span class="gk">ἐάν</span> (awaiting), <span class="gk">κἂν</span> (and if), and the potential apodosis. Those three places are the &quot;torch&quot; for shining on the sentence type – the summary table in section 8 gathers them up.</p>
+
+<h2 id="s5">5. The clock of the two clauses, <span class="gk">εἰ δὲ μή</span>, and conditional clauses in indirect speech</h2>
+
+<h3>The clock: the tense of the protasis pulls the tense of the apodosis with it</h3>
+
+<p>The general rule: <strong>the main clause never runs more than one step ahead of the conditional clause</strong>. See the table:</p>
+
+<table>
+<thead><tr><th>Protasis</th><th>Typical apodosis</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">εἰ</span> + present ind.</td><td>present ind.</td><td>if X now, then Y now</td></tr>
+<tr><td><span class="gk">εἰ</span> + past ind.</td><td>past ind.</td><td>if X then, then Y then</td></tr>
+<tr><td><span class="gk">ἐὰν</span> + subj. (aor./pres.)</td><td>future ind., or general pres. ind.</td><td>if X, then Y will</td></tr>
+<tr><td><span class="gk">εἰ</span> + opt. (+ <span class="gk">ἄν</span> in the apodosis)</td><td>opt. + <span class="gk">ἄν</span></td><td>if X, then surely Y</td></tr>
+</tbody>
+</table>
+
+<p>One exception worth remembering: the apodosis of types 2 and 3 can be an <strong>imperative or a piece of advice</strong>, because an imperative has no &quot;tense&quot;. Theophrastos, quoted in the reading (block 2): <span class="gk">κἂν ὑπομένῃ τις αὐτόν, μὴ ἀφίστασθαι</span> &quot;even if someone stays behind to listen to him, (he) will not stop&quot; – the protasis is <span class="gk">κἂν</span> + subj., the apodosis a <em>negative command</em> <span class="gk">μὴ ἀφίστασθαι</span>. An &quot;if X&quot; condition naturally leads to the proposal &quot;then do Y&quot;; the two clauses need not share a mood, only one posture.</p>
+
+<h3><span class="gk">εἰ δὲ μή</span>: &quot;but if not...&quot;</h3>
+
+<p>Greek loves to shorten the apodosis when it is already clear: <span class="gk">εἰ δὲ μή</span> = &quot;but if not (so), then...&quot; – what follows is usually a bare adjective or noun, sometimes an imperative. Quoted from Mêdeia (reading, line 243): <span class="gk">ζηλωτὸς αἰών· εἰ δὲ μὴ, θανεῖν χρεών</span> – the first main clause &quot;that life is to be envied&quot;; the &quot;if not&quot; clause flips the whole sentence: &quot;but if not, one must die&quot; (<span class="gk">χρεών</span> &quot;one must&quot; – an invariable word, kin to <span class="gk">χρή</span>). How to read it: when you meet <span class="gk">εἰ δὲ μή</span>, do not look for a verb; it borrows the sense of the clause before it and inverts it.</p>
+
+<h3>Conditional clauses in indirect speech</h3>
+
+<p>Lesson 17 built the tense–mood harmony of indirect speech; now one more piece: <strong>a type 2 condition, when reported, usually slides into εἰ + optative</strong>, exactly as the indicative slides into the oblique optative. Theophrastos, quoted (reading, block 2): <span class="gk">καὶ εἰ ποιήσειεν ὁ Ζεὺς ὕδωρ πλεῖον, τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι</span> &quot;(he says that) if Zeus were to send more rain, everything on earth would be better&quot; – the protasis <span class="gk">ποιήσειεν</span> is an optative (aorist, no augment), the apodosis the future infinitive <span class="gk">ἔσεσθαι</span> in the AcI structure after the reporting verb <span class="gk">λέγειν</span>. Detached from the indirect speech, this is an ordinary potential condition; reported, it wears a layer of indirect &quot;skin&quot;.</p>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> do not confuse <span class="gk">ποιήσειεν</span> (optative: ending <span class="gk">-ειεν</span>, no augment) with <span class="gk">ἐποίει</span> (imperfect: with augment) or <span class="gk">ποιήσει</span> (future). These three shells are one family; inspect the augment and the ending before assigning the condition type. Self-check: an optative never has an augment – the principle from Lesson 17, more useful than ever now.</p>
+</div>
+
+<h2 id="s6">6. <span class="gk">ὅταν</span> and <span class="gk">ἐπάν</span>: the &quot;whenever&quot; condition</h2>
+
+<p>Lesson 16 separated the pair <span class="gk">ὅταν</span> (whenever, no date promised) and <span class="gk">ὅτε</span> (when, that once). Now look from the side of the conditional sentence: <span class="gk">ὅταν</span> = <span class="gk">ὅτε</span> + <span class="gk">ἄν</span>, that is, the &quot;time door&quot; wearing <span class="gk">ἄν</span>, so it too demands the subjunctive (or the indicative) and carries the meaning <em>general</em> (<em>general condition</em>): &quot;whenever X, then Y&quot;.</p>
+
+<table>
+<thead><tr><th>Formula</th><th>Tense</th><th>Meaning</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">ὅταν</span> + pres. ind./subj.</td><td>present</td><td>&quot;whenever&quot; (a truth)</td><td><span class="gk">ὅταν πλείονες συνδειπνῶσι, φιλοτιμοῦνται</span> &quot;whenever many eat together, people are apt to quarrel&quot; (Athenaios, Lesson 16)</td></tr>
+<tr><td><span class="gk">ὅταν</span> + aor. ind.</td><td>past</td><td>&quot;each time (in the past)&quot;</td><td><span class="gk">ὅταν ἦλθεν, ἐχάρημεν</span> &quot;each time he came, we were glad&quot;</td></tr>
+<tr><td><span class="gk">ἐπάν</span> + subj.</td><td>future/general</td><td>like <span class="gk">ἐάν</span>, an Ionic/poetic voice</td><td>Herodotos writes <span class="gk">ἐπάν</span> where Attic writes <span class="gk">ἐάν</span></td></tr>
+<tr><td><span class="gk">ὁπόταν</span> + subj.</td><td>like ὅταν</td><td>an emphatic shell, poetry and older prose</td><td>Homer and Pindar use it often; the meaning is unchanged</td></tr>
+</tbody>
+</table>
+
+<p>Quoted from Mêdeia (reading, line 244): <span class="gk">ἀνὴρ δʼ, ὅταν τοῖς ἔνδον ἄχθηται ξυνών</span> &quot;men, whenever they are vexed with those indoors, (can) still live with them&quot; – <span class="gk">ὅταν</span> + present subjunctive <span class="gk">ἄχθηται</span>, a general truth about marriage, proverb-style. Whereas <span class="gk">ὅτε</span> + indicative is the &quot;that once&quot; of narration: pick the wrong pair and the sentence loses its &quot;whenever&quot; rhythm.</p>
+
+<div class="tipp">
+<p><strong>Pattern to apply:</strong> <span class="gk">ἄν</span> is the &quot;generalising colour&quot;: wherever you paint it, a &quot;single event&quot; becomes &quot;every event of this kind&quot;. <span class="gk">εἰ</span> + <span class="gk">ἄν</span> → <span class="gk">ἐάν</span> (if ever), <span class="gk">ὅτε</span> + <span class="gk">ἄν</span> → <span class="gk">ὅταν</span> (whenever), <span class="gk">ἐπί</span> + <span class="gk">ἄν</span> → <span class="gk">ἐπάν</span> (whenever, Ionic voice). Conversely, strip <span class="gk">ἄν</span> off and the sentence returns to &quot;one event, once&quot;. Learn one formula and it serves three little words.</p>
+</div>
+
+<h2 id="s7">7. The strategy for &quot;unpacking a conditional&quot; and the spelling traps</h2>
+
+<p>When reading a real text, unpack in four steps:</p>
+
+<ol>
+<li><strong>Find the door:</strong> scan for the particles <span class="gk">εἰ</span>, <span class="gk">ἐάν</span>, <span class="gk">κἂν</span>, <span class="gk">ὅταν</span>, <span class="gk">ἐπάν</span>, or a relative word + <span class="gk">ἄν</span> (<span class="gk">ὅς ἄν</span>, <span class="gk">ὅ τι ἂν</span>, <span class="gk">οὗ ἂν</span>). The door can stand in mid-sentence, because Greek often pushes the protasis inward.</li>
+<li><strong>Inspect the mood of the verb behind the door:</strong> indicative → type 1; subjunctive → type 2; optative → type 3. The augment, present or absent, is supporting evidence: an augment means a past indicative; no augment but <span class="gk">-σ-</span> and a long ending suggests aorist subj./opt.</li>
+<li><strong>Assign the tense rhythm:</strong> general present / narrative past / awaiting future / potential &quot;would&quot; – use the clock table of section 5.</li>
+<li><strong>Translate the main clause with the right force:</strong> if there is <span class="gk">ἄν</span> in the apodosis, add the shade &quot;surely / presumably&quot;; without it, translate flat. An imperative apodosis → translate as advice.</li>
+</ol>
+
+<p>The spelling traps and look-alike shells of the whole system, gathered here for one sweep:</p>
+
+<table>
+<thead><tr><th>Trap</th><th>Look-alike shells</th><th>How to inspect</th></tr></thead>
+<tbody>
+<tr><td>The accent of <span class="gk">εἰ</span></td><td><span class="gk">εἰ</span> / <span class="gk">εἴ</span> / <span class="gk">εἶ</span> / <span class="gk">ἦ</span></td><td>proclitic: no accent before a consonant, acute before a vowel (<span class="gk">εἴ</span> τις); <span class="gk">εἶ</span> &quot;you are&quot; and <span class="gk">ἦ</span> &quot;really?&quot; are two quite different words.</td></tr>
+<tr><td>Crasis <span class="gk">κἂν</span> vs <span class="gk">κἀν</span></td><td><span class="gk">καὶ ἐάν</span> → <span class="gk">κἂν</span>; <span class="gk">καὶ ἐν</span> → <span class="gk">κἀν</span></td><td><span class="gk">κἂν</span> keeps the circumflex over <span class="gk">ἂν</span>; <span class="gk">κἀν</span> does not. The Mêdeia reading has both shells within seven lines (235 and 241).</td></tr>
+<tr><td><span class="gk">ἐάν</span> vs <span class="gk">εἰ</span> + <span class="gk">ἄν</span> separate</td><td>in meaning they are one</td><td>only the shell differs: fused is <span class="gk">ἐάν</span>/<span class="gk">κἂν</span>, separate is <span class="gk">εἰ ἄν</span> (rare, older prose); the mood behind is still subj.</td></tr>
+<tr><td>The trimorphic trio after <span class="gk">εἰ</span></td><td><span class="gk">λύσῃ</span> (aor. subj.) / <span class="gk">λύσαι</span> (aor. opt.) / <span class="gk">λύσει</span> (fut. ind.)</td><td>met in Lesson 17; once more: long ending with iota sub = subj., <span class="gk">-σαι</span> without circumflex = opt., <span class="gk">-σει</span> = fut. (type 1 – rare in the protasis).</td></tr>
+<tr><td>Negation</td><td><span class="gk">εἰ οὐ</span> / <span class="gk">ἐὰν μή</span> / <span class="gk">εἰ οὐ</span> + opt.</td><td>indicative &amp; optative take <span class="gk">οὐ</span>; subjunctive takes <span class="gk">μή</span>.</td></tr>
+</tbody>
+</table>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> <span class="gk">εἰ μή</span> also has one very common meaning not yet flagged: <strong>&quot;unless, if it were not for&quot;</strong> (restrictive): <span class="gk">πρὸς οὐδένα ἀποδειπνεῖ, εἰ μὴ πρὸς σὲ μοῦνον</span> &quot;he does not dine with anyone, unless with you alone&quot; – in this meaning <span class="gk">εἰ μή</span> blocks the clause before it and does not form a symmetrical &quot;if – then&quot; pair. Tell them apart by position and flow: <span class="gk">εἰ μή</span> &quot;unless&quot; usually stands after, with the result clause in front; <span class="gk">ἐὰν μή</span> &quot;if not&quot; always opens the protasis. Lesson 16 met it in Parthenios: the original uses <span class="gk">εἰ μή</span> &quot;unless&quot;.</p>
+</div>
+
+<h2 id="s8">8. The decision map: meet <span class="gk">εἰ</span>/<span class="gk">ἐάν</span>, ask four questions</h2>
+
+<p>The whole lesson folded into one map. When you meet a sentence with a Greek &quot;if&quot;, ask in this order:</p>
+
+<table>
+<thead><tr><th>Question</th><th>Answer</th><th>Conclusion</th></tr></thead>
+<tbody>
+<tr><td>1. What is the door?</td><td><span class="gk">εἰ</span> / <span class="gk">ἐάν</span>-<span class="gk">κἂν</span> / <span class="gk">ὅταν</span>-<span class="gk">ἐπάν</span> / relative word + <span class="gk">ἄν</span></td><td>you know where the protasis is, and whether the &quot;ever/whenever&quot; shade is present</td></tr>
+<tr><td>2. The mood of the verb behind the door?</td><td>ind. / subj. / opt.</td><td>type 1 real / type 2 awaiting / type 3 potential</td></tr>
+<tr><td>3. What is the negation?</td><td><span class="gk">οὐ</span> / <span class="gk">μή</span></td><td><span class="gk">μή</span> confirms subj. (or &quot;unless&quot; if it is <span class="gk">εἰ μή</span> standing after the result clause)</td></tr>
+<tr><td>4. Anything special in the apodosis?</td><td><span class="gk">ἄν</span> / an imperative / elliptical (<span class="gk">εἰ δὲ μή</span>) / the invariable <span class="gk">χρεών</span></td><td> adds its shade: potential, advice, inversion, &quot;must&quot;</td></tr>
+</tbody>
+</table>
+
+<p>With the four questions answered, the map of subordinate clauses from Review #4 (13 rows) is at full strength: <span class="gk">ἵνα</span> purpose, indirect <span class="gk">ὅτι</span>/<span class="gk">ὡς</span>, indirect questions, relative clauses, the participle, the genitive absolute – and now the conditional. From Lesson 22 on, every &quot;door&quot; you meet in real texts is a combination of pieces you already own.</p>
+
+<div class="tipp">
+<p><strong>The end-of-lesson self-check Tipp:</strong> take the Lesson 18 reading (Arrian) again and find the three clusters <span class="gk">εἴ του δέῃ</span>, <span class="gk">ὅ τι ἂν πείθῃς</span>, <span class="gk">οὗ ἂν ᾖς</span> – all three belong to this lesson's table. Then try to translate them again without looking at the old answers. If all three already &quot;speak&quot; to you, you are ready for today's reading.</p>
+</div>
+
+<h2 id="reading">9. Reading: Mêdeia calls herself &quot;the most wretched plant&quot; (Euripides, <em>Medeia</em> 230–247) – the chatterbox who recounts even his dreams (Theophrastos, <em>Charaktere</em> 4)</h2>
+
+<div class="info">
+<p><strong>Text I – Euripides, <em>Medeia</em> 230–247:</strong> Mêdeia, princess of Kolchis by the Black Sea, has followed Jason to Corinth, paying for love with everything: home, brothers, honour. Now Jason is about to marry the daughter of king Kreon, and Mêdeia – a foreigner, without father or mother, without friends – faces expulsion. Our passage is Mêdeia's confession before the chorus of Corinthian women, judged one of the most poignant speeches in Greek drama on the lot of the wife: a woman must &quot;buy&quot; herself a master, must read a stranger's mind, and if it goes badly she must die. The play was produced in 431 BCE, as Euripides began his run of &quot;good women wronged&quot; tragedies (Medeia, Hippolytos, Alkestis).</p>
+<p><strong>Source:</strong> Greek text after HODOI ELEKTRONIKAI (Université catholique de Louvain, hodoi.fltr.ucl.ac.be, a public-domain presentation of the ancient text); lines 230–247 belong to scene VI (lines 214–270). Our printed text keeps the source's ancient spelling <span class="gk">ξυμ-</span> of the source (<span class="gk">ξυνοικῇ</span>, <span class="gk">ξυνευνέτῃ</span>, <span class="gk">ξυνών</span>) – as met <span class="gk">ξυν-</span> in Arrian, Lesson 18. Line 246 is printed in brackets <span class="gk">{...}</span>: many editors take it to be a later addition; the source prints it as it stands, and we keep it so.</p>
+<p><strong>Text II – Theophrastos, <em>Charaktere</em> (Characters, chapter 4 &quot;Ἀδολεσχία&quot; – the chatterbox):</strong> Theophrastos of Eresos (c. 371–287 BCE), Aristotle's pupil and successor, wrote a set of 30 short &quot;character portraits&quot;: one type of person per chapter, each chapter a chain of concrete actions, no moralising. Chapter 4 sketches the chatterbox: he sits down next to a stranger, praises his own wife, recounts his dream, lists the items of last night's dinner, declares that people are worse than they used to be, and – the crowning touch – improvises a supposition: &quot;if Zeus sent more rain...&quot;. The <em>Charaktere</em> is the ancestor of a whole line of &quot;character literature&quot;, from La Bruyère to today.</p>
+<p><strong>Source:</strong> Greek text after Ancient Library (ancientlibrary.net, a public-domain electronic text of the work), chapter 4, sections 1–5. Note on the edition: the source prints <span class="gk">Ποσιδεῶνος</span> (modern standard spelling <span class="gk">Ποσειδεῶνος</span>) and keeps a few accents slightly different from the critical editions; the rare words <span class="gk">ἤμεσα</span> (LSJ: &quot;barred from the rite for want of purification&quot;) and <span class="gk">ἀπύρευτος</span> (some editions emend it to <span class="gk">ἀνύρευτος</span>; our text keeps the source's reading) are glossed in the analysis below. Two marks of the source are modernised in our printed text: <span class="gk">μέν ἐστι</span> is printed <span class="gk">μὲν ἐστὶ</span>, and <span class="gk">δᾷδα</span> (iota written beneath) is printed <span class="gk">δαΐδα</span>; every other word keeps the source's reading.</p>
+</div>
+
+<h4>A quick gloss for both texts (16 words, read this first)</h4>
+
+<table>
+<thead>
+<tr><th>Word</th><th>Meaning</th><th>Quick notes</th></tr>
+</thead>
+<tbody>
+<tr><td><span class="gk">ἔμψυχος</span></td><td>to live, to have soul</td><td><span class="gk">ἐν</span> + <span class="gk">ψυχή</span> &quot;in which there is soul&quot;; the opposite of <span class="gk">ἄψυχος</span> &quot;a thing without perception&quot;</td></tr>
+<tr><td><span class="gk">ἡ ὑπερβολή</span></td><td>excess, an outrageous price</td><td>from the verb &quot;to throw beyond the mark&quot; → the abstract sense &quot;something beyond measure&quot;; the familiar root of &quot;hyperbole&quot;</td></tr>
+<tr><td><span class="gk">ἡ ἀπαλλαγή</span></td><td>a way out, a means of shaking off</td><td><span class="gk">ἀπό</span> + <span class="gk">ἀλλάσσω</span> &quot;to change over to the other side&quot;: the road of &quot;leaving&quot;</td></tr>
+<tr><td><span class="gk">ἀνήνασθαι</span></td><td>to reject, to refuse point-blank</td><td>aorist infinitive of <span class="gk">ἀναιρέω</span> &quot;to lift up, to take away from&quot; → &quot;to lift one's hands and refuse&quot;</td></tr>
+<tr><td><span class="gk">καινός</span></td><td>new, strange</td><td>signals &quot;never yet known&quot;: <span class="gk">ἐς καινὰ ἤθη</span> &quot;to enter an unfamiliar way of life&quot;</td></tr>
+<tr><td><span class="gk">ἡ μάντις</span></td><td>soothsayer, prophet</td><td>kin to <span class="gk">μαίνομαι</span> &quot;to be frenzied&quot; – the person of &quot;inspiration&quot;; a feminine noun of the irregular declension</td></tr>
+<tr><td><span class="gk">ὁ ξυνευνέτης</span></td><td>bedfellow, spouse</td><td><span class="gk">ξυν-</span> (= <span class="gk">συν-</span>) + <span class="gk">εὐνή</span> &quot;bed&quot;: the one who &quot;shares the bed&quot;</td></tr>
+<tr><td><span class="gk">ἐκπονέω</span></td><td>to toil at, to exert oneself</td><td><span class="gk">ἐκ</span> + <span class="gk">πονέω</span> &quot;to sweat it out to the very end&quot;</td></tr>
+<tr><td><span class="gk">ξυνοικέω</span></td><td>to live together, to be a spouse</td><td><span class="gk">ξυν</span> + <span class="gk">οἰκέω</span> &quot;to be together&quot; → to live together as man and wife</td></tr>
+<tr><td><span class="gk">βίᾳ</span></td><td>by force, under compulsion</td><td>genitive of <span class="gk">ἡ βία</span> &quot;force&quot; used as an adverb – the dative of means</td></tr>
+<tr><td><span class="gk">ζηλωτός</span></td><td>enviable</td><td>from <span class="gk">ζηλόω</span> &quot;ganh&quot; (zealot!); <span class="gk">ζηλωτὸς αἰών</span> &quot;a life to be envied&quot;</td></tr>
+<tr><td><span class="gk">ὁ αἰών</span></td><td>life, a lifetime</td><td>a word of &quot;lifetime – life&quot;, later &quot;eternity&quot; (aion); here = &quot;a whole lifetime&quot;</td></tr>
+<tr><td><span class="gk">χρεών</span></td><td>one must, it is necessary</td><td>an invariable &quot;must&quot;, kin to <span class="gk">χρή</span>; it always takes an infinitive alongside</td></tr>
+<tr><td><span class="gk">ἄσης</span></td><td>of weariness, of distress</td><td>genitive of <span class="gk">ἡ ἄσις</span> &quot;weariness, a haunting burden&quot; (LSJ: weariness)</td></tr>
+<tr><td><span class="gk">τό ἐνύπνιον</span></td><td>a dream</td><td><span class="gk">ἐν</span> + <span class="gk">ὕπνος</span> &quot;in sleep one sees a thing&quot;</td></tr>
+<tr><td><span class="gk">ἀπύρευτος</span></td><td>not yet purified / initiated</td><td>a rare word, only in this text and a few other places: one &quot;not yet admitted&quot; to the mystery rite</td></tr>
+</tbody>
+</table>
+
+<h3>Text I: Mêdeia speaks her heart to the women of Corinth (Euripides, <em>Medeia</em> 230–247)</h3>
+
+<p><strong>Block 1 (lines 230–235, the &quot;most wretched plant&quot; and the &quot;buying of a husband&quot;):</strong></p>
+<p class="gk"><span class="sn">1</span> πάντων δʼ ὅσʼ ἔστʼ ἔμψυχα καὶ γνώμην ἔχει
+γυναῖκές ἐσμεν ἀθλιώτατον φυτόν·
+ἃς πρῶτα μὲν δεῖ χρημάτων ὑπερβολῇ
+πόσιν πρίασθαι, δεσπότην τε σώματος
+λαβεῖν· κακοῦ γὰρ τοῦτʼ ἔτʼ ἄλγιον κακόν.
+κἀν τῷδʼ ἀγὼν μέγιστος, ἢ κακὸν λαβεῖν
+ἢ χρηστόν.</p>
+
+<p><strong>Block 2 (lines 236–242, &quot;must play the soothsayer&quot; and the good husband):</strong></p>
+<p class="gk"><span class="sn">2</span> οὐ γὰρ εὐκλεεῖς ἀπαλλαγαὶ
+γυναιξὶν, οὐδʼ οἷόν τʼ ἀνήνασθαι πόσιν.
+ἐς καινὰ δʼ ἤθη καὶ νόμους ἀφιγμένην
+δεῖ μάντιν εἶναι, μὴ μαθοῦσαν οἴκοθεν,
+ὅτῳ μάλιστα χρήσεται ξυνευνέτῃ.
+κἂν μὲν τάδʼ ἡμῖν ἐκπονουμέναισιν εὖ
+πόσις ξυνοικῇ μὴ βίᾳ φέρων ζυγόν,
+ζηλωτὸς αἰών·</p>
+
+<p><strong>Block 3 (lines 243–247, &quot;but if not, one must die&quot; and the burden of the &quot;single soul&quot;):</strong></p>
+<p class="gk"><span class="sn">3</span> εἰ δὲ μὴ, θανεῖν χρεών.
+ἀνὴρ δʼ, ὅταν τοῖς ἔνδον ἄχθηται ξυνών,
+ἔξω μολὼν ἔπαυσε καρδίαν ἄσης·
+{ἢ πρὸς φίλον τινʼ ἢ πρὸς ἥλικα τραπείς·}
+ἡμῖν δʼ ἀνάγκη πρὸς μίαν ψυχὴν βλέπειν.</p>
+
+<p>Read through it and ask yourself three questions before the analysis: (1) block 2 opens with <span class="gk">κἂν</span> – which crasis is that, and what mood follows it? (2) block 3 opens with <span class="gk">εἰ δὲ μὴ</span> – what has been left out? (3) <span class="gk">ὅταν</span> in line 244 goes with which verb, and why is that line a &quot;whenever&quot; truth?</p>
+
+<p class="tr">1  pántōn d’ hós’ est’ émpsukha kaì gnṓmēn ékhei
+gynaîkés esmen athliṓtaton phutón·
+hás prôta mèn deî khrēmátōn hyperbolêi
+pósin priásthai, despótēn te sṓmatos
+labeîn· kakoû gàr toût’ et’ álgion kakón·
+kàn tōid’ agṓn mégistos, ḕ kakòn labeîn
+ḕ khrēstón.
+2  ou gàr eukleîs apallagaì
+gynaixìn, oud’ hoión t’ anḗnasthai pósin.
+es kainà d’ ḗthē kaì nómous aphigménen
+deî mántin eînai, mḕ mathoûsan oíkothen,
+hṓtōi málista khrḗsetai ksuneunétēi.
+kàn mèn tád’ hêmîn ekponouménaisin eû
+pósis ksunoikêi mḕ bía phérōn zygón,
+zēlōtòs aiṓn·
+3  ei dè mḕ, thaneîn khreṓn.
+anḕr d’, hótan toîs éndon ákhthētai ksunṓn,
+éksō molṓn épause kardían ásēs·
+{ḕ pròs fílon tin’ ḕ pròs hḗlika trapeís·}
+hêmîn d’ anánkē pròs mían psukhḕn blépein.</p>
+
+<div class="tipp">
+<p><strong>Three reading steps (Text I, verse):</strong> – do them in order before scrolling down to the translation; the answers appear only when printed out for checking. Poetry is not broken by sentence, so the numbering goes by reading units (stanzas): "St1" means stanza 1.</p>
+<ol>
+<li><strong>Step 1 – Observe the forms:</strong> in St1 circle the superlative <span class="gk">ἀθλιώτατον</span> and say what group it is compared with (look at the genitive in front); circle the two instances of the pattern <span class="gk">δεῖ + nguyên mẫu</span> in St1 and St2; circle the crasis <span class="gk">κἀν, κἂν</span>.</li>
+<li><strong>Step 2 – Understand and build:</strong> draw up the &quot;list of orders&quot; the woman must pass through, in order, across St1 to St3: with what must she buy a husband, what &quot;trade&quot; must she ply in her husband's house, and what is the outcome if she fails – each step quoted with Greek evidence and a stanza number. Confirm the conditional that opens St3: <span class="gk">εἰ δὲ μὴ</span> = "if not (so)".</li>
+<li><strong>Step 3 – Discuss and connect:</strong> Mêdeia calls women <span class="gk">ἀθλιώτατον φυτόν</span> – "the most wretched plant of all creatures that have perception". Why a "plant" and not a "species"? What does the image of "buying a husband" (<span class="gk">πρίασθαι… λαβεῖν</span>) say about marriage at that time, and in what way is the lot of "having to read a stranger's mind" (<span class="gk">ἐς καινὰ δʼ ἤθη</span>) like the lot of migrants today?</li>
+</ol>
+</div>
+
+<h3>Text II: The chatterbox (Theophrastos, <em>Charaktere</em> 4, sections 1–5)</h3>
+
+<p><strong>Block 1 (sections 1–2, praising the wife, recounting the dream, then declaring the world is getting worse):</strong></p>
+<p class="gk"><span class="sn">1</span> ὁ δὲ ἀδολέσχης τοιοῦτός τις, οἷος, ὃν μὴ γιγνώσκει, τούτῳ παρακαθεζόμενος πλησίον πρῶτον μὲν τῆς αὑτοῦ γυναικὸς εἰπεῖν ἐγκώμιον· εἶτα, ὃ τῆς νυκτὸς εἶδεν ἐνύπνιον, τοῦτο διηγήσασθαι· εἶθʼ ὧν εἶχεν ἐπὶ τῷ δείπνῳ τὰ καθʼ ἕκαστα διεξελθεῖν. <span class="sn">2</span> εἶτα δὴ προχωροῦντος τοῦ πράγματος λέγειν, ὡς πολὺ πονηρότεροί εἰσιν οἱ νῦν ἄνθρωποι τῶν ἀρχαίων, καὶ ὡς ἄξιοι γεγόνασιν οἱ πυροὶ ἐν τῇ ἀγορᾷ, καὶ ὡς πολλοὶ ἐπιδημοῦσι ξένοι, καὶ τὴν θάλατταν ἐκ Διονυσίων πλόιμον εἶναι·</p>
+
+<p><strong>Block 2 (sections 3–5, &quot;if Zeus were to...&quot; – and the advice for anyone who meets him):</strong></p>
+<p class="gk">καὶ εἰ ποιήσειεν ὁ Ζεὺς ὕδωρ πλεῖον, τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι, καὶ ὃν ἀγρὸν εἰς νέωτα γεωργήσει, καὶ ὡς χαλεπόν ἐστι τὸ ζῆν, καὶ ὡς Δάμιππος μυστηρίοις μεγίστην δαΐδα ἔστησεν, καὶ πόσοι εἰσὶ κίονες τοῦ Ὠιδείου, καὶ χθὲς ἤμεσα, καὶ τίς ἐστιν ἡμέρα τήμερον; <span class="sn">3</span> κἂν ὑπομένῃ τις αὐτόν, μὴ ἀφίστασθαι. <span class="sn">4</span> καὶ ὡς Βοηδρομιῶνος μὲν ἐστὶ τὰ μυστήρια, Πυανοψιῶνος δὲ Ἀπατούρια, Ποσιδεῶνος δὲ τὰ κατʼ ἀγροὺς Διονύσια.</p>
+<p class="gk"><span class="sn">5</span> Παρασείσαντα δὴ δεῖ τοὺς τοιούτους τῶν ἀνθρώπων καὶ διαράμενον ἀπαλλάττεσθαι, ὅστις ἀπύρευτος βούλεται εἶναι· ἔργον γὰρ συναρκεῖσθαι τοῖς μήτε σχολὴν μήτε σπουδὴν διαγινώσκουσιν.</p>
+
+<p>Notice at once the two signals you have learned: <span class="gk">εἰ ποιήσειεν</span> – an augmentless optative after <span class="gk">εἰ</span>, the building block of the potential condition; <span class="gk">κἂν ὑπομένῃ</span> – crasis <span class="gk">καὶ ἐάν</span> with the subjunctive, a relative of <span class="gk">κἂν</span> in Mêdeia line 241. An everyday little story, whose grammatical core is precisely today's lesson.</p>
+
+
+<p class="tr">1  ho dè adoléskhēs toioûtos tis, hoîos, hòn mḕ gigṓskei, toútōi parakathezómenos plēsíon prôton mèn tês hautoû gunaikòs eipeîn enkṓmion· eîta, hò tês nuktòs eîden enúpnion, toûto diēgḗsasthai· eîth’ hôn eîkhen epí tōi deípnoi, tà kath’ hékasta diexeltheîn.
+2  eîta dḗ prokhoroûntos toû prágmatos légein, hōs polù ponēróterói eisin hoi nûn ánthrōpoi tôn arkhaíōn, kaì hōs áxioi gegónasin hoi puroì en têi agorâi, kaì hōs polloì epidēmoûsi xénoi, kaì tḕn thálattan ek Dionysíōn plóimon eînai· kaì ei poiḗsien ho Zeùs húdōr pleîon, tà en têi gêi beltíō ésesthai, kaì hòn agròn eis nḗōta geōrgḗsei, kaì hōs khalepón estin tò zên, kaì hōs Dámippos mustēríois megístēn daída éstēsen, kaì pósoi eisì kíones toû Ōideíou, kaì khthès ḗmesa, kaì tís estin hēméra thḗmeron?
+3  kàn hypoménēi tis autón, mḕ aphístasthai.
+4  kaì hōs Boēdromiō̂nos mèn estì tà mustḗria, Puanopsiō̂nos dè Apatoúria, Posideō̂nos dè tà kat’ agroùs Dionúsia.
+5  Paraseísanta dḗ deî toùs toioútous tôn anthrṓpōn kaì diarámenon apalláttesthai, hóstis apúreutos boúletai eînai· érgon gàr ksunarkeîsthai toîs mḗte skholḕn mḗte spoudḕn diaginṓskousin.</p>
+
+<div class="tipp">
+<p><strong>Three reading steps (Text II):</strong> – do them in order before scrolling down to the translation; the answers appear only when printed out for checking. "S2" means sentence 2.</p>
+<ol>
+<li><strong>Step 1 – Observe the forms:</strong> circle the narrative chain <span class="gk">πρῶτον μὲν… εἶτα… εἶθʼ</span> in sentence 1 and say how many of his actions it packs; circle the condition verb <span class="gk">εἰ ποιήσειεν</span> and give its tense and form, then circle the result <span class="gk">ἔσεσθαι</span> – an infinitive of which tense (hint: section 5)? Circle the optative ending in <span class="gk">κἂν ὑπομένῃ</span> (sentence 3).</li>
+<li><strong>Step 2 – Understand and build:</strong> (a) in what order does the chatterbox tell his first three stories, and what do they share about "who cares" – answer in brief, with Greek quotes; (b) in the supposition "if Zeus sent more rain", in which sentence does the result lie; (c) with what advice does the chapter end for whoever meets him, and which two participles show it is a violent action?</li>
+<li><strong>Step 3 – Discuss and connect:</strong> Theophrastos told this story more than two thousand years ago: the man who, before you even know him, narrates his own life to you out loud. And what to do in front of a chatterbox: drive him straight off (push him aside + curse). If this portrait were uploaded to the internet today, which details would survive unchanged, and which would have to be added?</li>
+</ol>
+</div>
+
+<h3>Reference translation</h3>
+
+<h4>Text I (Mêdeia 230–247)</h4>
+<p><em>Block 1:</em> "Of all creatures that have soul and understanding, we women are the most wretched plant. First we must, at an outrageous price, buy a husband: a master over our own body; and this is a thing more painful than the most painful thing. Then the greatest contest of our life comes: either we end up with a bad man, or with a good one."</p>
+<p><em>Block 2:</em> "(For women) have no glorious way out, and cannot refuse point-blank to leave a husband. She has entered upon a new way of life and new laws, and – never taught them at home – the wife must be a veritable soothsayer, divining in advance whose bed will suit her. If things go well, and while we toil at it her husband bears living with her without yoking her by force, then that whole life of hers is to be envied."</p>
+<p><em>Block 3:</em> "But if not, one must die. Men, whenever they are vexed with those indoors, need only walk out of doors and be done with their weariness, {or find a friend, or someone of their own age}; but we are forced to look to one single soul."</p>
+<p>A note on the translation: the last line <span class="gk">ἡμῖν δʼ ἀνάγκη πρὸς μίαν ψυχὴν βλέπειν</span> renders literally as &quot;for us it is necessary: to look towards one soul&quot; – &quot;a single soul&quot; is at once the husband (the only person to look after) and the self (no other way out).</p>
+
+<h4>Text II (Theophrastos, Charaktere 4)</h4>
+<p><em>Block 1:</em> "The chatterbox is like this: he sits down right beside a man he does not know, and first of all praises his own wife at length; then recounts the dream he saw last night; then goes through the dishes of his dinner one by one. Then the talk moves on and he begins to hold forth: people nowadays are far worse than people of old, this year's wheat at the market is truly excellent, strangers are arriving in great numbers, and from the Dionysia onwards the sea is perfectly sailable."</p>
+<p><em>Block 2:</em> "And if Zeus were to send more rain, everything on earth would be better; and here is how he will plough his field this year; and living is truly hard; and Damippos has put up the biggest torch for the mystery rites; and how many columns the music hall has these days; and yesterday I was barred from the rites; what day of the month is it now, I wonder? Even if someone stays behind to listen to him, he will not stop. As for: the Mysteries are in Boedromion, the Apatouria in Pyanepsion, the rural Dionysia in Poseideon."</p>
+<p><em>Closing line (the chapter's parting shot):</em> "So such people must be shoved aside and cursed away, for a quick escape, by anyone who wants to keep himself in the state of the not-yet-initiated; for to sit "through an initiation" with people who cannot tell the idle hour from the busy one is sheer torture." (A play on words: sitting through the chatterbox's talk is like sitting through an "initiation" – except that one is not made holy, only... tired in the ears.)</p>
+
+<h3>Form-by-form analysis of each cluster (read after you have unpacked it yourself)</h3>
+
+<ul>
+<li><strong><span class="gk">κἀν τῷδʼ ἀγὼν μέγιστος</span> (line 235) vs <span class="gk">κἂν μὲν τάδʼ</span> (line 241):</strong> two crasis shells side by side in one reading – <span class="gk">κἀν</span> = <span class="gk">καὶ ἐν</span> (&quot;and within&quot;) with no circumflex, while <span class="gk">κἂν</span> = <span class="gk">καὶ ἐάν</span> (&quot;if indeed&quot;) keeps the circumflex of <span class="gk">ἂν</span>. One accent tells you line 241 opens a protasis. This is the lesson's most confusable pair, already listed in the section 7 table.</li>
+<li><strong><span class="gk">γυναῖκές ἐσμεν ἀθλιώτατον φυτόν</span> (231):</strong> the superlative <span class="gk">ἀθλιώτατον</span> (from <span class="gk">ἄθλιος</span>, today's vocabulary) agrees with <span class="gk">φυτόν</span> (neuter, singular) after the plural subject <span class="gk">γυναῖκές</span> – Greek's familiar &quot;one-kind predicate&quot; idiom: &quot;we women are (the one kind of) most wretched plant&quot;. <span class="gk">φυτόν</span> &quot;plant&quot; is the metaphor of the whole passage: the wife is like a plant, unable to walk of her own accord, planted where she must live.</li>
+<li><strong><span class="gk">ἃς πρῶτα μὲν δεῖ χρημάτων ὑπερβολῇ / πόσιν πρίασθαι, δεσπότην τε σώματος / λαβεῖν</span> (232–234):</strong> the pattern <span class="gk">δεῖ</span> + accusative + infinitive (revision: the AcI of Lessons 4/18): the relative pronoun <span class="gk">ἃς</span> (acc. feminine, Lesson 15) is &quot;caught&quot; by <span class="gk">δεῖ</span> as its object, and carries with it the <em>hai</em> infinitive<span class="gk">πρίασθαι</span>... <span class="gk">λαβεῖν</span>: &quot;those who must first of all (put down) a whole fortune to buy a husband&quot;. <span class="gk">πρίασθαι</span> is the aorist middle of <span class="gk">πρίαμαι</span> &quot;to buy for oneself&quot; (today's vocabulary): she buys herself a <span class="gk">πόσιν</span> – and thereby &quot;receives&quot; a further <span class="gk">δεσπότην σώματος</span>, a master over her body.</li>
+<li><strong><span class="gk">ἐς καινὰ δʼ ἤθη καὶ νόμους ἀφιγμένην / δεῖ μάντιν εἶναι μὴ μαθοῦσαν οἴκοθεν</span> (238–239):</strong> the perfect middle/passive participle <span class="gk">ἀφιγμένην</span> (of <span class="gk">ἀφικνέομαι</span>) stands in the accusative feminine, agreeing with the implied subject of <span class="gk">δεῖ</span>: the wife. Then the principle of Lessons 16–17 appears in full: <span class="gk">μὴ</span> + aorist participle <span class="gk">μαθοῦσαν</span> = &quot;never yet taught&quot;. <span class="gk">οἴκοθεν</span> uses the suffix <span class="gk">-θεν</span> &quot;from the side of&quot;: &quot;from her own house&quot;.</li>
+<li><strong><span class="gk">κἂν μὲν... πόσις ξυνοικῇ μὴ βίᾳ φέρων ζυγόν</span> (241–242):</strong> the reading's conditional &quot;star&quot;: <span class="gk">κἂν</span> + present subj. <span class="gk">ξυνοικῇ</span> (a vowel-contraction verb <span class="gk">ξυνοικέω</span>, ending <span class="gk">-ῇ</span> as in <span class="gk">ποιῇ</span> already learned) – a generalising &quot;if indeed&quot;. The participle <span class="gk">φέρων ζυγόν</span> &quot;bearing the yoke&quot; attaches to <span class="gk">πόσις</span> (the subject of <span class="gk">ξυνοικῇ</span>): the husband &quot;living with her without bearing the yoke of force&quot;. Three learned pieces in one: crasis, a vowel-contraction verb, a circumstantial participle.</li>
+<li><strong><span class="gk">εἰ δὲ μὴ, θανεῖν χρεών</span> (243):</strong> <span class="gk">εἰ δὲ μή</span> elliptical, &quot;but if not (so), then...&quot; flips back the whole preceding clause; <span class="gk">χρεών</span> is the invariable &quot;must&quot; + aorist infinitive <span class="gk">θανεῖν</span>. Four words, one complete sentence – the compressive power of Greek tragedy.</li>
+<li><strong><span class="gk">ἀνὴρ δʼ, ὅταν τοῖς ἔνδον ἄχθηται ξυνών</span> (244):</strong> <span class="gk">ὅταν</span> + <span class="gk">ἄχθηται</span> (present subjunctive of <span class="gk">ἄχθομαι</span> &quot;to be vexed&quot; – compare the indicative <span class="gk">ἄχθεται</span>) – a &quot;whenever&quot; truth about men. <span class="gk">τοῖς ἔνδον</span> is the article + a nominalised adverb (&quot;the household folk&quot;) – revision of the nominalisation of Lesson 9. Compare: men get relief (<span class="gk">ἔξω μολὼν</span>, the aorist participle <span class="gk">μολών</span> met in Lessons 13/19), while line 246 in brackets is the line many editors drop.</li>
+<li><strong><span class="gk">ἡμῖν δʼ ἀνάγκη πρὸς μίαν ψυχὴν βλέπειν</span> (247):</strong> <span class="gk">ἀνάγκη</span> + infinitive (today's vocabulary) plays the role of the invariable &quot;must&quot;, exactly like <span class="gk">χρεών</span> in line 243 – two invariable &quot;must&quot; words in two adjacent lines. <span class="gk">μίαν ψυχήν</span> one soul: at once &quot;the only person to look after&quot; and &quot;one's own self, with no other way out&quot;.</li>
+<li><strong><span class="gk">ὃν μὴ γιγνώσκει τούτῳ παρακαθεζόμενος</span> (Theophrastos 4.1):</strong> the very first sentence holds a trap: <span class="gk">μὴ</span> + present indicative <span class="gk">γιγνώσκει</span> – not an error, but the familiar manner of the indefinite relative clause (&quot;a man whom he does not know&quot;) in Theophrastos's everyday prose: <span class="gk">μή</span> negates the &quot;knowing&quot; and is easy-going about the mood. The present middle participle <span class="gk">παρακαθεζόμενος</span> &quot;sitting down beside&quot; paints the scene in motion.</li>
+<li><strong><span class="gk">καὶ εἰ ποιήσειεν ὁ Ζεὺς ὕδωρ πλεῖον, τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι</span> (4.3):</strong> <span class="gk">ποιήσειεν</span> is an aorist optative (ending <span class="gk">-σειεν</span>, no augment) – a potential condition; but the whole cluster sits inside the report of <span class="gk">λέγειν</span>, so the apodosis is the future infinitive <span class="gk">ἔσεσθαι</span> in the AcI (revision of Lessons 17–18): &quot;(he says that) if Zeus..., then everything will...&quot;. One sentence, two layers: the condition inside, the report outside.</li>
+<li><strong><span class="gk">ὃν ἀγρὸν εἰς νέωτα γεωργήσει</span> (4.3):</strong> relative word + <em>future indicative</em> <span class="gk">γεωργήσει</span> – as assertive as a statement (&quot;this is how he will plough his field this year&quot;), just like the chatterbox: nobody asked, yet he is confident as if it were done. <span class="gk">εἰς νέωτα</span> = &quot;next year&quot; (an idiom with <span class="gk">νέατος</span>).</li>
+<li><strong><span class="gk">κἂν ὑπομένῃ τις αὐτόν, μὴ ἀφίστασθαι</span> (4.4):</strong> exactly the formula already learned: <span class="gk">κἂν</span> + pres subj. <span class="gk">ὑπομένῃ</span> (protasis &quot;even if someone stays behind&quot;), the apodosis a negative command <span class="gk">μὴ</span> + <em>present</em> infinitive <span class="gk">ἀφίστασθαι</span> – recall Lesson 16: <span class="gk">μὴ</span> + present = &quot;stop doing&quot; (he will not stop). Anyone who translates &quot;even if you wait for him, do not leave&quot; has it backwards: the subject of the command is the chatterbox himself.</li>
+<li><strong><span class="gk">Παρασείσαντα δὴ δεῖ... καὶ διαράμενον ἀπαλλάττεσθαι, ὅστις ἀπύρευτος βούλεται εἶναι</span> (4.5–6):</strong> <span class="gk">δεῖ</span> + accusative + infinitive &quot;one must...&quot; (revision: the AcI of Lessons 4/18); the two aorist participles <span class="gk">παρασείσαντα</span>, <span class="gk">διαράμενον</span> in the indefinite singular stamp the whole action. <span class="gk">ὅστις</span> indefinite (Lesson 18) + <span class="gk">ἀπύρευτος</span>: whoever &quot;wants to stay not-yet-initiated&quot; may simply listen – Theophrastos's veiled irony: sitting through his talk is itself an &quot;initiation&quot;, only one is not made holy. Compare <span class="gk">συναρκεῖσθαι</span> &quot;initiated together&quot; with <span class="gk">σχολὴν</span>/<span class="gk">σπουδὴν</span> – Aristotle's (Theophrastos's teacher) celebrated pair of &quot;leisure – busyness&quot;.</li>
+</ul>
+
+
+
+<div class="answer">
+<h4>Answers to the three reading steps (print out to check)</h4>
+<p><strong>Text I – Step 1:</strong> <span class="gk">ἀθλιώτατον</span> is the neuter superlative, compared with <span class="gk">πάντων</span> "all (that have perception)" – the partitive genitive standing in front; the two pairs <span class="gk">δεῖ + nguyên mẫu</span>: <span class="gk">δεῖ… πρίασθαι</span> (K1), <span class="gk">δεῖ μάντιν εἶναι</span> (K2); crasis: <span class="gk">κἀν</span> = <span class="gk">καὶ ἐν</span>, <span class="gk">κἂν</span> = <span class="gk">καὶ ἄν</span>.</p>
+<p><strong>Text I – Step 2:</strong> the list of orders: buy a husband with a fortune (<span class="gk">χρημάτων ὑπερβολῇ πόσιν πρίασθαι</span>, St1); take on a master of the body (<span class="gk">δεσπότην τε σώματος λαβεῖν</span>, St1); in the husband's house she must play the soothsayer and read him (<span class="gk">δεῖ μάντιν εἶναι</span>, St2); a good or bad husband is a gamble (<span class="gk">ἢ κακὸν λαβεῖν ἢ χρηστόν</span>, St1); and if all fails: <span class="gk">εἰ δὲ μὴ, θανεῖν χρεών</span> (St3) – "if not: one must die". The counterweight: the husband, when sad, walks out to take the air (<span class="gk">ἔξω μολὼν</span>, St3), while the wife may only look towards one single soul (<span class="gk">ἡμῖν δʼ ἀνάγκη πρὸς μίαν ψυχὴν βλέπειν</span>, K3).</p>
+<p><strong>Text I – Step 3 – pointers for discussion:</strong> the "plant" stresses the lot of the planted: she cannot choose her own place; "buying a husband" turns every wedding image we know upside down; "reading a stranger's mind" is the migrant's experience: a new house, new laws, no teacher – only divination.</p>
+<p><strong>Text II – Step 1:</strong> the chain <span class="gk">πρῶτον μὲν… εἶτα… εἶθʼ</span> (S1) packs three actions: praising the wife, recounting the dream, listing the dinner. The condition: <span class="gk">εἰ ποιήσειεν</span> (S2) – a 3rd-person aorist optative "if Zeus (should) give"; the result <span class="gk">τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι</span> (S2) – the future <em>infinitive</em>, exactly the future-capability pattern of section 5. <span class="gk">κἂν ὑπομένῃ</span> (S3) – present optative + <span class="gk">ἄν</span>: "even if someone makes a point of staying behind to listen".</p>
+<p><strong>Text II – Step 2:</strong> (a) the three stories: the wife (<span class="gk">γυναικὸς εἰπεῖν ἐγκώμιον</span>), the dream (<span class="gk">ἐνύπνιον</span>), the menu (<span class="gk">τὰ καθʼ ἕκαστα</span>) – one thing in common: all are about himself, told to a complete stranger (<span class="gk">ὃν μὴ γιγνώσκει</span>); (b) the Zeus supposition lies in sentence 2, with the result right after it: <span class="gk">ἔσεσθαι</span>; (c) the final advice: <span class="gk">Παρασείσαντα… διαράμενον ἀπαλλάττεσθαι</span> (S5) – shove him away, curse, and be off: two violent participles.</p>
+<p><strong>Text II – Step 3 – pointers for discussion:</strong> every detail of the portrait is intact on today's internet: recounting your life to strangers, heated comparisons with "the people of old", listing things of no consequence. What to add each reader may decide for themselves: the possibility that anyone can turn chatterbox without ever meeting a face.</p>
+</div>
+
+<h2 id="vocab">10. Core vocabulary</h2>
+
+<p>18 new words in this lesson, 15 of them priority (<span class="star">★</span> = learn by heart before the Anki batch 21–24). Checked: no overlap with the vocabulary of Lessons 1–20.</p>
+
+<table>
+<thead><tr><th>Greek</th><th>Transliteration</th><th>English</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td class="gk"><span class="star">★</span> ὁ ἄθλιος, -ία, -ον</td><td class="tr">ho áthlios</td><td class="em">wretched, miserable</td><td>comparative <span class="gk">ἀθλιώτερος</span>, superlative <span class="gk">ἀθλιώτατος</span>; kin to <span class="gk">ἆθλον</span> &quot;prize, contest&quot; → an &quot;athlete&quot; is one who contends for <span class="gk">ἆθλον</span> (the race prize)</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ γνώμη, -ης</td><td class="tr">hē gnṓmē</td><td class="em">mind, thought, opinion</td><td>from <span class="gk">γιγνώσκω</span> (Lesson 13): &quot;the (thing) known&quot;; the root of &quot;gnostic&quot;, &quot;diagnosis&quot; (= looking through)</td></tr>
+<tr><td class="gk"><span class="star">★</span> τό φυτόν, -οῦ</td><td class="tr">to phyton</td><td class="em">plant</td><td>the root of &quot;phyto-&quot; (phytoplankton); Mêdeia 231: women are the <span class="gk">ἀθλιώτατον φυτόν</span></td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ δεσπότης, -ου</td><td class="tr">ho despotēs</td><td class="em">master, lord</td><td>the root of &quot;despot&quot;; in the reading: the husband = the <span class="gk">δεσπότης τοῦ σώματος</span></td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ πόσις, πόσεως</td><td class="tr">ho posis, poseōs</td><td class="em">husband</td><td>first declension like <span class="gk">-εως</span>, like <span class="gk">ὁ νεώς</span> (Lesson 13); somewhat literary, prose usually prefers <span class="gk">ὁ ἀνήρ</span></td></tr>
+<tr><td class="gk"><span class="star">★</span> πρίαμαι, aor. ἐπριασάμην</td><td class="tr">priámai, epriasámēn</td><td class="em">to buy (for oneself)</td><td>the middle voice; <span class="gk">πόσιν πρίασθαι</span> &quot;to buy oneself a husband&quot; – Mêdeia 233; kin to <span class="gk">ὠνέομαι</span></td></tr>
+<tr><td class="gk"><span class="star">★</span> τό ζυγόν, -οῦ</td><td class="tr">to zygón</td><td class="em">yoke</td><td>the root of &quot;zygote&quot;, &quot;syzygy&quot;; <span class="gk">μὴ βίᾳ φέρων ζυγόν</span> &quot;without bearing the yoke of force&quot; (242)</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ ἀδολέσχης, -ου</td><td class="tr">ho adoléschēs</td><td class="em">chatterbox, babbler</td><td>the title of the Theophrastos chapter we read; recognise on sight, no need to produce</td></tr>
+<tr><td class="gk"><span class="star">★</span> πονηρός, -ά, -όν</td><td class="tr">ponērós</td><td class="em">worthless, wicked, annoying</td><td>from <span class="gk">ὁ πόνος</span> &quot;toil&quot;: whatever &quot;causes toil&quot; is bad; in Koine: &quot;the evil one&quot; (Matthew 5.37...)</td></tr>
+<tr><td class="gk"><span class="star">★</span> οἱ πυροί, -ῶν</td><td class="tr">hoi pyroí</td><td class="em">wheat</td><td>plural only; kin to <span class="gk">πῦρ</span> &quot;fire&quot; (the orange-yellow of flame); Theophrastos: <span class="gk">ἄξιοι γεγόνασιν οἱ πυροί</span></td></tr>
+<tr><td class="gk"><span class="star">★</span> ἐπιδημέω</td><td class="tr">epidēméō</td><td class="em">to stay in town, visit</td><td><span class="gk">ἐπί</span> + <span class="gk">δῆμος</span>: "among the people"; <span class="gk">πολλοὶ ἐπιδημοῦσι ξένοι</span> – strangers thronging in</td></tr>
+<tr><td class="gk"><span class="star">★</span> πλόιμος, -ον</td><td class="tr">plóimos</td><td class="em">navigable</td><td>from <span class="gk">πλέω</span> &quot;sailing&quot;; a rare, literary word – met chiefly in stories of seafaring</td></tr>
+<tr><td class="gk"><span class="star">★</span> γεωργέω</td><td class="tr">geōrgḗō</td><td class="em">to farm, till the land</td><td><span class="gk">γῆ</span> + <span class="gk">ἔργον</span> = "working the land"; Virgil borrowed it as the title of his <em>Georgica</em> – &quot;Georgics&quot;</td></tr>
+<tr><td class="gk"><span class="star">★</span> τό μυστήριον, -ου</td><td class="tr">to mystḗrion</td><td class="em">mystery rite</td><td>from <span class="gk">μύω</span> &quot;to close the mouth/eyes&quot;: the initiate <span class="gk">ὁ μύστης</span> &quot;the silent one&quot;; the root of &quot;mystery&quot;</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ ἀνάγκη, -ης</td><td class="tr">hē anánkē</td><td class="em">necessity, compulsion</td><td>used as an impersonal cluster: <span class="gk">ἀνάγκη</span> + infinitive &quot;one must...&quot;; Latin <em>necessitās</em>; the famous "ἀνάγκη" carved at Delphi</td></tr>
+<tr><td class="gk">τό ἐγκώμιον, -ου</td><td class="tr">to enkṓmion</td><td class="em">(speech of) praise</td><td><span class="gk">ἐν</span> + <span class="gk">κῶμος</span> &quot;the festal procession&quot; → &quot;encomium&quot;; Theophrastos: the chatterbox opens with an <span class="gk">ἐγκώμιον</span> for his wife</td></tr>
+<tr><td class="gk">ὁ κίων, -ονος</td><td class="tr">ho kíōn</td><td class="em">column, pillar</td><td>third declension like <span class="gk">ὁ ὁδός</span>; <span class="gk">πόσοι εἰσὶ κίονες τοῦ Ὠιδείου</span> – the chatterbox's doorstep question</td></tr>
+<tr><td class="gk">τό ᾨδέιον, -ου</td><td class="tr">to Ōidéion</td><td class="em">concert hall</td><td>from <span class="gk">ἡ ἀοιδή</span> &quot;song&quot; (the root of &quot;ode&quot;); <span class="gk">τὸ ᾨδέιον</span> of Perikles in Athens: the dome modelled on the tent of the Persian king</td></tr>
+</tbody>
+</table>
+
+<h2 id="confusables">11. Summary table of easily confused points</h2>
+
+<table>
+<thead><tr><th>Confusable pair</th><th>How to tell apart</th><th>How to self-check</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">εἰ</span> / <span class="gk">εἴ</span> / <span class="gk">εἶ</span> / <span class="gk">ἦ</span></td><td>&quot;if&quot; (proclitic, accented before a vowel) / &quot;you are&quot; (2nd person <span class="gk">εἶ</span>) / &quot;really? is that so?&quot; (<span class="gk">ἦ</span>, fixed, not &quot;if&quot;)</td><td>Substitute it in the sentence and see whether &quot;if&quot; can be translated there; <span class="gk">ἦ</span> usually opens a startled/astonished question or adds emphasis in a report</td></tr>
+<tr><td><span class="gk">ἐάν</span> vs <span class="gk">εἰ</span></td><td><span class="gk">ἐάν</span> + subj. = future/general; <span class="gk">εἰ</span> + ind. = a real thing / something that has happened</td><td>Does the sentence speak of the past? Yes → <span class="gk">ἐάν</span> is barred. Speaks of &quot;will&quot;? Yes → usually <span class="gk">ἐάν</span></td></tr>
+<tr><td><span class="gk">κἂν</span> vs <span class="gk">κἀν</span></td><td><span class="gk">καὶ ἐάν</span> &quot;if indeed&quot; (with circumflex) vs <span class="gk">καὶ ἐν</span> &quot;and within&quot; (without)</td><td>Look at the accent + the verb behind: subjunctive → <span class="gk">κἂν</span>; a noun/dative → <span class="gk">κἀν</span>. Mêdeia 235 vs 241 is the textbook example</td></tr>
+<tr><td><span class="gk">οὐ</span> vs <span class="gk">μή</span> trong protasis</td><td>indicative &amp; optative take <span class="gk">οὐ</span>; subjunctive takes <span class="gk">μή</span></td><td>Assign the mood first, choose the negation after – do not choose the negation first and only then guess the mood</td></tr>
+<tr><td><span class="gk">ὅταν</span> vs <span class="gk">ὅτε</span></td><td>&quot;whenever&quot; (general, with <span class="gk">ἄν</span> clinging inside) vs &quot;that once&quot; (one-off, indicative)</td><td>If a test translation with &quot;whenever&quot; still sounds right, it is <span class="gk">ὅταν</span>; revision of Lesson 16</td></tr>
+<tr><td><span class="gk">ἐπάν</span> vs <span class="gk">ἐάν</span></td><td>one formula, different voices: <span class="gk">ἐπάν</span> is the Ionic/poetic shell (Herodotos), <span class="gk">ἐάν</span> is Attic</td><td>Reading Herodotos and meeting <span class="gk">ἐπάν</span>, do not take it for an unknown word; Homer even writes <span class="gk">εἰ</span> + subj.</td></tr>
+<tr><td><span class="gk">εἰ δὲ μή</span> vs <span class="gk">ἐὰν μὴ</span></td><td><span class="gk">εἰ δὲ μή</span> &quot;but if not (so)&quot;, elliptical, flipping the preceding clause; <span class="gk">ἐὰν μὴ</span> the full negation of a future protasis</td><td><span class="gk">εἰ δὲ μή</span> usually stands <em>sau</em> after one complete clause; <span class="gk">ἐὰν μὴ</span> opens the sentence</td></tr>
+<tr><td><span class="gk">λύσῃ</span> / <span class="gk">λύσαι</span> / <span class="gk">λύσει</span></td><td>aorist subj. (long ending, iota sub) / aorist opt. (<span class="gk">-σαι</span>) / future ind. (<span class="gk">-σει</span>)</td><td>Sau <span class="gk">ἐάν</span> takes only the first form; after <span class="gk">εἰ</span> the second (potential) or the third (rare); revision of Lesson 17</td></tr>
+<tr><td><span class="gk">ὅστις ἄν</span> vs <span class="gk">ὅστις</span></td><td>relative word + <span class="gk">ἄν</span> + subj. = &quot;whoever&quot; (generalising); without <span class="gk">ἄν</span> = an ordinary indefinite relative (&quot;the one who...&quot;) or an indirect question</td><td>One shell, three lives (Lessons 16, 18): inspect the mood after it and see whether the sentence reports, asks, or states a &quot;general law&quot;</td></tr>
+<tr><td><span class="gk">εἰ μή</span> &quot;unless&quot; vs <span class="gk">ἐὰν μή</span> &quot;if not&quot;</td><td><span class="gk">εἰ μή</span> blocks the clause before it (restrictive); <span class="gk">ἐὰν μή</span> opens the protasis</td><td>If &quot;unless&quot; still makes sense in that slot → it is &quot;unless&quot;; Lesson 16 (Parthenios) met it once</td></tr>
+</tbody>
+</table>
+
+<h2 id="exercises">12. Exercises + answers</h2>
+<p><em>The answers appear only when printing (Ctrl+P → Save as PDF) – work through them first, then print to check.</em></p>
+
+<h3>Exercise 1 – Assign a type to six conditional clauses</h3>
+<p>The six sentences below all use patterns met in this lesson. For each sentence: assign the <strong>type</strong> (real / general / potential / regretful wish / elliptical) and the <strong>tense</strong> (present / future / past), then translate:</p>
+<ol>
+<li class="gk">εἰ ταῦτα λέγεις, ἀληθῆ λέγεις.</li>
+<li class="gk">ἐὰν λέγῃ, ἀκούω.</li>
+<li class="gk">ἐὰν μὴ ἔλθῃς, λυπησόμεθα.</li>
+<li class="gk">εἰ γὰρ ἀπέθανον.</li>
+<li class="gk">εἰ βοηθοίης, εὖ ἂν ἕχοι.</li>
+<li class="gk">εἰ δὲ μὴ, θανεῖν χρεών.</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 1</h4>
+<p>(1) <strong>Real, present</strong>: <span class="gk">εἰ</span> + present indicative in both clauses – &quot;if you say this, you speak the truth&quot; (the opening example of section 2). (2) <strong>General, present</strong>: <span class="gk">ἐάν</span> + present subjunctive, main clause in the present indicative – &quot;whenever he speaks, we hear / whoever speaks, we hear&quot;. (3) <strong>General-future</strong>: <span class="gk">ἐάν</span> + aorist subjunctive, main clause in the future – &quot;if you do not come, we shall be sad&quot;. (4) <strong>Regretful wish, past</strong>: <span class="gk">εἰ</span> + aorist indicative, elliptical main clause – &quot;if only I had died&quot;; the frame of the conditional borrowed by a wish (section 2). (5) <strong>Potential, present</strong>: <span class="gk">εἰ</span> + optative + <span class="gk">ἄν</span> in both clauses – &quot;if you help, everything would surely be fine&quot;. (6) <strong>Elliptical</strong>: <span class="gk">εἰ δὲ μή</span> flips the whole preceding clause, and the main clause is reduced to <span class="gk">χρεών</span> + infinitive – &quot;but if not, one must die&quot; (Mêdeia 243). The pattern drawn out: <strong>the four types divide up the pair &quot;conjunction + mood&quot;</strong> – <span class="gk">εἰ</span> + indicative = real or already happened; <span class="gk">ἐάν</span> + subjunctive = awaiting; <span class="gk">εἰ</span> + optative + <span class="gk">ἄν</span> = the blurred potential; the trailing dots stand for the main clause's tense.</p>
+</div></div>
+
+<h3>Exercise 2 – Fill in the correct mood from the hint</h3>
+<p>Fill in the correct form of the verb in the gap; the hint sits right beside each sentence. Every answer is a form whose &quot;face&quot; you have met today:</p>
+<ol>
+<li><span class="gk">ἐὰν [___], ἀκούω.</span> – <em>λέγω, present subjunctive</em></li>
+<li><span class="gk">ἐὰν μὴ [___], λυπησόμεθα.</span> – <em>ἔρχομαι, aorist subjunctive</em></li>
+<li><span class="gk">ἐὰν [___], χαήσῃ.</span> – <em>λαμβάνω, aorist subjunctive</em></li>
+<li><span class="gk">εἰ [___], εὖ ἂν ἕχοι.</span> – <em>βοηθέω, optative</em></li>
+<li><span class="gk">εἰ γὰρ [___].</span> – <em>ἀποθνῄσκω, aorist indicative</em> (regretful wish, 1st person singular)</li>
+<li><span class="gk">ἀνὴρ δʼ, ὅταν τοῖς ἔνδον [___] ξυνών.</span> – <em>ἄχθομαι, present subjunctive</em></li>
+<li><span class="gk">κἂν [___] τις αὐτόν, μὴ ἀφίστασθαι.</span> – <em>ὑπομένω, present subjunctive</em></li>
+<li><span class="gk">καὶ εἰ [___] ὁ Ζεὺς ὕδωρ πλεῖον, τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι.</span> – <em>ποιέω, oblique optative</em></li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 2</h4>
+<p>(1) <span class="gk">λέγῃ</span> – present subjunctive, short omega ending after <span class="gk">ἐάν</span>. (2) <span class="gk">ἔλθῃς</span> – the 2nd-person aorist subjunctive of <span class="gk">ἔρχομαι</span>; the negation in a subjunctive protasis is <span class="gk">μή</span>. (3) <span class="gk">λάβῃς</span> – the same pattern, verb <span class="gk">λαμβάνω</span>. (4) <span class="gk">βοηθοίης</span> – present optative (the connecting vowel <span class="gk">-οι-</span>, secondary ending, no augment). (5) <span class="gk">ἀπέθανον</span> – the aorist indicative <em>has</em> an augment: the mark distinguishing it from the optative of the same family (section 3). (6) <span class="gk">ἄχθηται</span> – the present middle/passive subjunctive of <span class="gk">ἄχθομαι</span> sau <span class="gk">ὅταν</span>, the exact wording of Mêdeia 244. (7) <span class="gk">ὑπομένῃ</span> – a subjunctive after the crasis <span class="gk">κἂν</span>, the exact wording of Theophrastos. (8) <span class="gk">ποιήσειεν</span> – the &quot;slid&quot; optative of a type 2 condition inside a report, no augment, ending <span class="gk">-σειεν</span>; the apodosis is already given as a future infinitive. Self-check after filling in: read the whole sentence, and if you see <span class="gk">ἐάν/κἂν/ὅταν</span> but the filled-in form is not an omega-type subjunctive, go back to section 7.</p>
+</div></div>
+
+<h3>Exercise 3 – From direct to indirect speech (revision of Lesson 17)</h3>
+<p>The four direct statements below are reported after the given reporting verb. Rewrite them as indirect speech. Remember the two rhythms of Lesson 17: reporting verb in the <strong>present</strong> = primary sequence (everything stays); reporting verb in the <strong>past</strong> = secondary sequence (the present indicative slides into the oblique optative; <span class="gk">ἐὰν</span> + subjunctive slides into <span class="gk">εἰ</span> + optative; the potential optative + <span class="gk">ἄν</span> stands firm):</p>
+<ol>
+<li>Direct: <span class="gk">ἐὰν ἔλθῃς, χαρήσῃ.</span> → reported after: <span class="gk">ὁ ἀνὴρ λέγει ὅτι…</span></li>
+<li>Direct: <span class="gk">εἰ ταῦτα λέγεις, ἀληθῆ λέγεις.</span> → reported after: <span class="gk">ὁ ἀνὴρ ἔφη ὅτι…</span></li>
+<li>Direct: <span class="gk">ἐὰν ὁ Ζεὺς ὕδωρ πλεῖον ποιήσῃ, τὰ ἐν τῇ γῇ βελτίω ἔσται.</span> → reported after: <span class="gk">ἔφη ὅτι…</span></li>
+<li>Direct: <span class="gk">εἰ βοηθοίης, εὖ ἂν ἕχοι.</span> → reported after: <span class="gk">ἔφη ὅτι…</span></li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 3</h4>
+<p>(1) <span class="gk">ὁ ἀνὴρ λέγει ὅτι ἐὰν ἔλθῃς, χαήσῃ.</span> – primary sequence: <span class="gk">ἐάν</span> + subjunctive and the future both stand firm, word for word as in the direct speech. (2) <span class="gk">ὁ ἀνὴρ ἔφη ὅτι εἰ ταῦτα λέγοις, ἀληθῆ λέγοις.</span> – secondary sequence: the present indicative is &quot;snapped&quot; into the present optative (the oblique optative, Lesson 17), while <span class="gk">εἰ</span> stays unchanged because it already fitted the indicative. (3) <span class="gk">ἔφη ὅτι εἰ ὁ Ζεὺς ὕδωρ πλεῖον ποιήσειεν, τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι.</span> – this is the exact wording of Theophrastos 4.3: <span class="gk">ἐάν</span> slides into <span class="gk">εἰ</span>, the subjunctive <span class="gk">ποιήσῃ</span> into the optative <span class="gk">ποιήσειεν</span> (no augment), while the future <span class="gk">ἔσται</span> of the main clause goes into the infinitive <span class="gk">ἔσεσθαι</span> in the reporting structure. (4) <span class="gk">ἔφη ὅτι εἰ βοηθοίης, εὖ ἂν ἕχοι.</span> – the potential optative + <span class="gk">ἄν</span> does not slide when reported: the clause was already &quot;blurred&quot; from the start. Three general rules: <strong>primary keeps everything, secondary blurs (ind → opt), and what is already blurred stays put</strong>.</p>
+</div></div>
+
+<h3>Exercise 4 – Write four conditional sentences from English</h3>
+<p>One type per sentence; every word and form has a pattern in this lesson:</p>
+<ol>
+<li>&quot;If you say this, you speak the truth.&quot; (real condition, present)</li>
+<li>&quot;If you receive it, you will be glad.&quot; (awaiting the future)</li>
+<li>&quot;If someone is willing to stay with him, (he says) do not leave.&quot; (general, with crasis)</li>
+<li>&quot;If you help, everything would surely be fine.&quot; (potential)</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 4</h4>
+<ol>
+<li class="gk">εἰ ταῦτα λέγεις, ἀληθῆ λέγεις.</li>
+<li class="gk">ἐὰν λάβῃς, χαρήσῃ.</li>
+<li class="gk">κἂν ὑπομένῃ τις αὐτόν, μὴ ἀφίστασθαι.</li>
+<li class="gk">εἰ βοηθοίης, εὖ ἂν ἕχοι.</li>
+</ol>
+<p>Notes: (1) real and present, so <span class="gk">εἰ</span> + indicative, no need of <span class="gk">ἄν</span>. (2) future, so <span class="gk">ἐάν</span> + aorist subjunctive <span class="gk">λάβῃς</span>, main clause in the future <span class="gk">χαρήσῃ</span>. (3) general with the crasis <span class="gk">κἂν</span> (remember the circumflex distinguishing it from <span class="gk">κἀν</span> = <span class="gk">καὶ ἐν</span>); the main clause is the negative infinitive <span class="gk">μὴ ἀφίστασθαι</span> – the exact wording of Theophrastos. (4) potential, so both clauses are optative, and only the main clause adds <span class="gk">ἄν</span> – Plato's pattern <span class="gk">εὖ ἂν λέγοις</span> and the whole extended family.</p>
+</div></div>
+
+<h3>Exercise 5 – Unpack six conditional clauses from the readings</h3>
+<p>The six clusters below are quoted word for word from Mêdeia and Theophrastos. For each cluster: point out the <strong>protasis</strong> and <strong>apodosis</strong>, assign the condition type, then translate. Note: one cluster is an &quot;impostor&quot; that looks like a condition but is not:</p>
+<ol>
+<li class="gk">κἀν τῷδʼ ἀγὼν μέγιστος ἢ κακὸν λαβεῖν ἢ χρηστόν.</li>
+<li class="gk">κἂν μὲν τάδʼ ἡμῖν ἐκπονουμέναισιν εὖ πόσις ξυνοικῇ μὴ βίᾳ φέρων ζυγόν, ζηλωτὸς αἰών.</li>
+<li class="gk">εἰ δὲ μὴ, θανεῖν χρεών.</li>
+<li class="gk">ἀνὴρ δʼ, ὅταν τοῖς ἔνδον ἄχθηται ξυνών, ἔξω μολὼν ἔπαυσε καρδίαν ἄσης·</li>
+<li class="gk">καὶ εἰ ποιήσειεν ὁ Ζεὺς ὕδωρ πλεῖον, τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι.</li>
+<li class="gk">κἂν ὑπομένῃ τις αὐτόν, μὴ ἀφίστασθαι.</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 5</h4>
+<p>(1) <strong>The impostor</strong>: <span class="gk">κἀν</span> this is the <span class="gk">καὶ ἐν</span> &quot;and within&quot; (no accent), followed by a noun – &quot;and in this contest the hardest thing is to end up with a bad husband or a good one&quot; (Mêdeia 235). Inspect the circumflex and the form behind: a subjunctive → a condition; a noun → <span class="gk">καὶ ἐν</span>. (2) Protasis: <span class="gk">κἂν … ξυνοικῇ</span> (crasis + aorist subjunctive); apodosis: <span class="gk">ζηλωτὸς αἰών</span> – general-future: &quot;if our husband lives well with us, who work hard at it, and does not clip on the yoke of force, then our life is to be envied&quot; (241–242). (3) <span class="gk">εἰ δὲ μή</span> elliptical: the negative clause flips the preceding sentence (242), and the apodosis is reduced to <span class="gk">θανεῖν χρεών</span> – &quot;but if not, one must die&quot; (243). (4) Protasis: <span class="gk">ὅταν τοῖς ἔνδον ἄχθηται ξυνών</span> (a generalising time condition, <span class="gk">ὅταν</span> + middle/passive subjunctive); apodosis: <span class="gk">ἔξω μολὼν ἔπαυσε καρδίαν ἄσης</span> – &quot;men, whenever they live with them and are vexed with those indoors, need only step outside to be rid of the gnawing ache in the heart&quot; (244–245). (5) Protasis: <span class="gk">εἰ ποιήσειεν ὁ Ζεὺς</span>; apodosis: <span class="gk">τὰ ἐν τῇ γῇ βελτίω ἔσεσθαι</span> – potential inside an indirect report (secondary): &quot;(he says that) if Zeus were to send more rain, everything on earth would surely be better&quot; (Theophrastos 4.3). (6) Protasis: <span class="gk">κἂν ὑπομένῃ τις αὐτόν</span>; apodosis: <span class="gk">μὴ ἀφίστασθαι</span> – generalising: &quot;if anyone is willing to stay with him, do not leave&quot; (4.5). The six clusters cover all four lives of <span class="gk">ἄν</span>: borrowed through crasis (2, 6), hidden inside <span class="gk">ὅταν</span> (4), slid into the optative (5), and even the impostor that is not <span class="gk">ἄν</span> at all (1).</p>
+</div></div>
+
+<h3>Exercise 6 – Translate three English sentences into Greek</h3>
+<p>Every sentence has its exact model in today's readings – writing them closes a full circle of &quot;coming home&quot; to the words of Euripides and Theophrastos:</p>
+<ol>
+<li>&quot;But if not, one must die.&quot;</li>
+<li>&quot;If someone is willing to stay behind (listening to him), do not leave.&quot;</li>
+<li>&quot;Men, whenever they are vexed with those they live with, need only step outside to be rid of the gnawing ache in the heart.&quot;</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 6</h4>
+<ol>
+<li class="gk">εἰ δὲ μὴ, θανεῖν χρεών.</li>
+<li class="gk">κἂν ὑπομένῃ τις αὐτόν, μὴ ἀφίστασθαι.</li>
+<li class="gk">ἀνὴρ δʼ, ὅταν τοῖς ἔνδον ἄχθηται ξυνών, ἔξω μολὼν ἔπαυσε καρδίαν ἄσης·</li>
+</ol>
+<p>Notes: (1) Mêdeia 243 word for word: four words holding a whole elliptical protasis and a nominalised apodosis; (2) Theophrastos 4.5 word for word: the crasis <span class="gk">κἂν</span> + subjunctive, main clause a negative infinitive; (3) Mêdeia 244–245 word for word: <span class="gk">ὅταν</span> + middle/passive subjunctive <span class="gk">ἄχθηται</span>, the main clause parsed as an aorist indicative <span class="gk">ἔπαυσε</span> with the participle <span class="gk">μολὼν</span> – Lesson 19 is still of use. All three sentences are taken from one of the two readings: the goal is not composition but remembering the exact words.</p>
+</div></div>
+
+<hr>
+<p style="font-size:0.85em; color:#64748b;">Lesson 21 – Graecum VN · Compiled by Trần Quốc Tân · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · When citing or reusing, give credit: &quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot; · Answers appear only when printing (Ctrl+P → Save as PDF). Reference reading: Euripides, Medeia 230–247 (via HODOI ELEKTRONIKAI, Université catholique de Louvain, public domain); Theophrastos, Charaktere 4 (via ancientlibrary.net, public domain).</p>
+
+</main>
+</body>
+</html>
