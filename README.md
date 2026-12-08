@@ -8,7 +8,7 @@
 
 **Bốn trang tra cứu trên portal:** [Bảng thuật ngữ chuẩn](https://qtan-tran.github.io/graecum-vn/terminology.html) · [Ngữ pháp tóm lược](https://qtan-tran.github.io/graecum-vn/grammar.html) · [Dòng thời gian](https://qtan-tran.github.io/graecum-vn/timeline.html) · [Tên riêng theo bài](https://qtan-tran.github.io/graecum-vn/proper-names.html)
 
-**Bản tiếng Anh:** [README.en.md](README.en.md) · [Portal tiếng Anh](https://qtan-tran.github.io/graecum-vn/en/) (đã dịch đủ Bài 1–16 + 09b, tiếp tục song song cùng lớp tiếng Việt)
+**Bản tiếng Anh:** [README.en.md](README.en.md) · [Portal tiếng Anh](https://qtan-tran.github.io/graecum-vn/en/) (đã dịch đủ Bài 1–22 + 09b, tiếp tục song song cùng lớp tiếng Việt)
 
 ## Vì sao có project này?
 
@@ -105,7 +105,7 @@ Nếu có chỉnh sửa, ghi thêm "có chỉnh sửa". Trường hợp thương
 | Kiến trúc + tài liệu nền + template chuẩn | ✅ hoàn tất |
 | **Graecum I** (Bài 1–24 + 09b + Ôn tập #1–#5) | ✅ đã xuất bản trọn vẹn |
 | **Graecum II** (Bài 25–48) | 🔄 Bài 25–28 đã xuất bản; còn 29–48 |
-| Bản tiếng Anh (en/) | 🔄 Bài 1–16 + 09b đã dịch đủ; tiếp tục theo lớp VN |
+| Bản tiếng Anh (en/) | 🔄 Bài 1–22 + 09b đã dịch đủ; tiếp tục theo lớp VN |
 | Vocab TSV + Anki decks (nhóm 1–24) | ✅ đã xuất bản |
 | Toolkit repo (ancient-greek-toolkit) | ✅ đã tách, đã live |
 | Platform phân tích câu (satzanalyse-vn / satzanalyse) | ✅ đã tách, đã live |

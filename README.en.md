@@ -6,7 +6,7 @@
 
 **Start right away – the portal links straight into every lesson:** **https://qtan-tran.github.io/graecum-vn/**
 
-**English edition** of the repository (Lessons 1–16 + 09b translated so far, mirroring the Vietnamese class). Original (Tiếng Việt): [README.md](README.md) · [English portal](https://qtan-tran.github.io/graecum-vn/en/)
+**English edition** of the repository (Lessons 1–22 + 09b translated so far, mirroring the Vietnamese class). Original (Tiếng Việt): [README.md](README.md) · [English portal](https://qtan-tran.github.io/graecum-vn/en/)
 
 **Three lookup pages on the portal:** [Terminology](https://qtan-tran.github.io/graecum-vn/terminology.html) · [Timeline](https://qtan-tran.github.io/graecum-vn/timeline.html) · [Proper names](https://qtan-tran.github.io/graecum-vn/proper-names.html)
 
@@ -100,7 +100,7 @@ If you modify the content, add "with modifications". The same principles apply t
 | Architecture + foundation docs + lesson template | ✅ complete |
 | Vietnamese **Graecum I** (Lessons 1–24 + 09b + Reviews #1–#5) | ✅ published in full |
 | Vietnamese **Graecum II** (Lessons 25–48) | 🔄 25–28 published; 29–48 on the roadmap |
-| English edition | 🔄 portal + Lessons 1–16 + 09b published |
+| English edition | 🔄 portal + Lessons 1–22 + 09b published |
 | Vocab TSV + Anki decks (blocks 1–5) | ✅ published |
 | Toolkit repo (ancient-greek-toolkit) | ✅ split out, live |
 | Sentence-analysis platform (satzanalyse-vn / satzanalyse) | ✅ split out, live |
