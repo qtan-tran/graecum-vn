@@ -30,7 +30,7 @@
         "động từ ngôi 3 hiện tại",
         "nguyên mẫu",
         "tiểu từ",
-        "vị trí thuộc ngữ",
+        "vị trí định ngữ",
         "tặng cách sở hữu",
         "danh từ cái nhóm o: ἡ νῆσος, ἡ ὁδός, ἡ βίβλος"
       ],
@@ -104,11 +104,11 @@
       "id": "05-medium-passive",
       "num": 5,
       "level": "graecum-1",
-      "title": "Hiện tại trung/bị động, động từ deponent, tính từ danh hóa & τις/τι – khi việc làm quay về với chính mình",
+      "title": "Hiện tại trung/bị động, động từ khuyết chủ động, tính từ danh hóa & τις/τι – khi việc làm quay về với chính mình",
       "topics": [
         "hiện tại trung/bị động (thức chỉ định, mệnh lệnh, nguyên mẫu)",
         "cách dịch bị động vs trung",
-        "động từ deponent",
+        "động từ khuyết chủ động",
         "tính từ danh hóa",
         "τις/τι vs τί; pattern dấu trọng âm \"hỏi = dấu âm đầu\" tái xuất ở cặp πότε/ποτέ (bài 10)",
         "bảng chia đầy đủ của đại từ bất định τις/τι (Acc. τινά, Dat. τινί, Pl. τινές/τινάς, τινά, τινῶν, τισί(ν))"
@@ -147,11 +147,11 @@
       "level": "graecum-1",
       "title": "δύναμαι, đại từ chỉ định & εἶναι – cái này, cái kia và điều có thể",
       "topics": [
-        "δύναμαι (deponent không chủ đề)",
+        "δύναμαι (khuyết chủ động không chủ đề)",
         "động từ có chủ đề vs không chủ đề (thematic/athematic)",
         "đại từ trực chỉ ὅδε, ἥδε, τόδε",
         "đại từ trực chỉ ἐκεῖνος, ἐκείνη, ἐκεῖνο",
-        "vị trí vị ngữ – dịch như thuộc ngữ",
+        "vị trí vị ngữ – dịch như định ngữ",
         "trực chỉ (deixis)",
         "εἶναι: bảng chia đầy đủ",
         "εἶ vs εἰ"
@@ -223,7 +223,7 @@
         "tạo trạng từ: thân từ trung tính + -ως (σοφῶς, ἀληθῶς, εὐδαιμόνως); εὖ",
         "ôn danh hóa: τὸ ἀληθές \"chân lý\", τὸ εὐδαίμον \"hạnh phúc\"",
         "πᾶς, πᾶσα, πᾶν: bảng chia ba giống + ba cửa nghĩa (cả một / mỗi / tất cả)",
-        "tính từ vị ngữ vs thuộc ngữ (ἑκόντες hai vị trí); đối cách chỉ quan hệ (κάμνω τὴν κεφαλήν)",
+        "tính từ vị ngữ vs định ngữ (ἑκόντες hai vị trí); đối cách chỉ phương diện (κάμνω τὴν κεφαλήν)",
         "danh hóa mở rộng: οἱ ἐκεῖ, οἱ ἐν τῇ πόλει, τὰ τῶν Ἑλλήνων, τὸ μάχεσθαι",
         "tính từ kén cách (adjective with case complement): κοινός + sở hữu/tặng cách; bộ ba \"kén cách\" động từ – giới từ – tính từ"
       ],
@@ -261,13 +261,13 @@
       "id": "10-present-medpass-complete-deponents",
       "num": 10,
       "level": "graecum-1",
-      "title": "Hiện tại trung/bị động đủ sáu ngôi & deponent mở rộng – mặt trung, lòng chủ động",
+      "title": "Hiện tại trung/bị động đủ sáu ngôi & khuyết chủ động mở rộng – mặt trung, lòng chủ động",
       "topics": [
         "ôn bản đồ sáu ngôi × hai thể (παιδεύω): -όμεθα, -ονται vs -ουσι(ν), 2 Sg. -ει trùng 3 Sg. chủ động",
         "mệnh lệnh ngôi 3 trung/bị động (-έσθω/-έσθωσαν) + nguyên mẫu -εσθαι",
         "tác nhân ὑπό + sở hữu cách: ôn sâu bài 5, lật chủ động ↔ bị động; Latin ā/ab + cách xóa",
-        "bốn làn nghĩa của -ομαι: trung trực tiếp (λούεται), trung gián tiếp (μισθόεται), bị động, deponent",
-        "deponent mở rộng: ἔρχομαι, ἀπέρχομαι, ἀποκρίνομαι, αἰσθάνομαι + ôn 7 động từ cũ",
+        "bốn làn nghĩa của -ομαι: trung trực tiếp (λούεται), trung gián tiếp (μισθοῦται), bị động, khuyết chủ động",
+        "khuyết chủ động mở rộng: ἔρχομαι, ἀπέρχομαι, ἀποκρίνομαι, αἰσθάνομαι + ôn 7 động từ cũ",
         "ghi chú vocab: βλέπω εἰς + đối cách (dịch gọn thành tân ngữ trơn); ποτέ vs πότε – pattern τίς/τις của bài 5"
       ],
       "reading": [
@@ -289,7 +289,7 @@
       ],
       "topics": [
         "tóm tắt ngữ pháp chính Bài 6–10",
-        "εἶναι + deponent; παιδεύομαι; hệ mệnh lệnh đầy đủ ngôi 2 + 3",
+        "εἶναι + khuyết chủ động; παιδεύομαι; hệ mệnh lệnh đầy đủ ngôi 2 + 3",
         "mạo từ đủ 3 giống; chia thứ ba I/II + bản đồ đuôi",
         "đại từ trực chỉ + số từ + tính từ",
         "bộ Anki nhóm Bài 6–10 (apkg + vocab/anki-06-10.txt) + cách import",
@@ -308,7 +308,7 @@
         "khái niệm aspect: imperfect = hiện tại 'nhìn từ bên trong' neo vào quá khứ (tường thuật nền, thói quen, tiến triển bị cắt ngang)",
         "augment (âm tăng đầu): âm tiết ἐ- + âm tăng đầu nguyên âm (ἀκούω → ἤκουον); ρ đôi; ngoại lệ ἔχω → εἶχον; Homer bỏ augment",
         "imperfect chủ động đủ 6 ngôi (ἐπαίδευον…): đuôi thứ cấp, 1 Sg. = 3 Pl., ν di động",
-        "imperfect trung/bị động + deponent (ἐβουλόμην…): 2 Sg. -ου khác -ῃ của hiện tại; εἰμί quá khứ ἦν, ἦσαν",
+        "imperfect trung/bị động + khuyết chủ động (ἐβουλόμην…): 2 Sg. -ου khác -ῃ của hiện tại; εἰμί quá khứ ἦν, ἦσαν",
         "biểu thức thời gian: τότε, πρότερον, ἔτι, οὐκέτι, ἀεί, πάλαι + công thức biên niên ἐπ' ἄρχοντος + gen",
         "chiến lược đọc: 'bóc augment' để tra từ điển; preview động từ ghép (προέκρινεν) và động từ co -έω (bài 12)",
         "tặng cách chỉ thời điểm & đối cách chỉ độ dài thời gian (dative of time / accusative of extent): τῇ νυκτί vs τὴν νύκτα",
@@ -329,12 +329,12 @@
       "title": "Tương lai chủ động/trung & động từ co nguyên âm – nói về điều chưa đến",
       "topics": [
         "tương lai (future) chủ động: thân từ + σ + đuôi (παιδεύσω, γράψω, ἄξω); quy tắc phụ âm + σ (ψ/ξ/σ); ngoại lệ ἔχω → ἕξω; không augment",
-        "tương lai m/p + deponent (βουλήσομαι, ἀκολουθήσω); nhóm đổi thể λήψομαι, τέξομαι, ἀκούσομαι; εἰμί tương lai ἔσομαι, ἔσται",
+        "tương lai m/p + khuyết chủ động (βουλήσομαι, ἀκολουθήσω); nhóm đổi thể λήψομαι, τέξομαι, ἀκούσομαι; εἰμί tương lai ἔσομαι, ἔσται",
         "ἀκούω + sở hữu cách (người/nguồn được nghe) / + đối cách (điều được nghe): ἀκούσεσθε ἐμοῦ τὴν ἀλήθειαν",
         "thì tương lai thân lưu âm (liquid future) của thân từ λ/μ/ν/ρ: μενῶ, κρῑνῶ (sụt phụ âm bù)",
         "động từ co (contract verb) 3 họ: ποιέω/τιμάω/δηλόω hiện tại (ποιῶ, τιμᾷ, δηλοῖ) + quy tắc co + accent tròn",
         "imperfect động từ co (ἐποίει, ἐτίμα, ἐδήλου) và tương lai KHÔNG co (ποιήσω, accent đứng trên η/α/ω); giải mã ἐπολέμει, ἐνομοθέτει (bài 11)",
-        "hiện tại lịch sử (historic present) δίδωσιν; biểu thức thời gian αὔριον; chiến lược 'bóc tương lai' và preview aorist λύσω vs ἔλυσα"
+        "hiện tại kịch tính (historic present) δίδωσιν; biểu thức thời gian αὔριον; chiến lược 'bóc tương lai' và preview aorist λύσω vs ἔλυσα"
       ],
       "reading": [
         "Xenophon, Anabasis 1,9",
@@ -351,10 +351,10 @@
       "topics": [
         "khái niệm aorist (ἀόριστος) và khía cạnh (aspect): chốt sự kiện vs imperfect vẽ nền; Latin corner vēnī, vīdī, vīcī",
         "aorist biến tố -σ- chủ động: ἔλυσα 6 ngôi; phụ âm + σ (ἔγραψα, ἐκήρυξα); động từ co ἐποίησα; λύσω vs ἔλυσα",
-        "aorist m/p: ἐλυσάμην; deponent ἐβουλευσάμην, ἡγήσατο, ἠκολούθησα; Latin corner dīxī ↔ ἔδειξα",
+        "aorist m/p: ἐλυσάμην; khuyết chủ động ἐβουλευσάμην, ἡγήσατο, ἠκολούθησα; Latin corner dīxī ↔ ἔδειξα",
         "aorist chủ đề (thematic): ἦλθον, ἔλαβον, εὗρον, ἐγενόμην, εἶπον; ἔλαβον vs ἐλάμβανον",
         "aorist thân từ lỏng (liquid): ἔμεινα, ἔκρῑνα, ἔστειλα, ἀπεκρινάμην",
-        "bản đồ aspect và chiến lược bóc aorist 4 bước; hiện tại lịch sử ὁρῶ; imperfect trá hình προὔτεινεν"
+        "bản đồ aspect và chiến lược bóc aorist 4 bước; hiện tại kịch tính ὁρῶ; imperfect trá hình προὔτεινεν"
       ],
       "reading": [
         "Aristides, Or. 51 Keil (= 27 Dindorf) 61-63",
@@ -436,7 +436,7 @@
       "topics": [
         "bản đồ bốn thức: thức chỉ định, mệnh lệnh, subjunctive (hôm nay), optative (sau này); khi nào động từ 'mặc' thức nào; Latin coniunctivus corner",
         "dạng chủ động: quy tắc 'đuôi dài' -ω/-ῃ/-ωμεν/-ωσι(ν) và aorist subjunctive 'không augment': λύωμεν/λύσῃ vs thức chỉ định λύομεν/λύσει",
-        "trung/bị động & deponent + động từ co + εἰμί: ὦ, ᾖς, ᾖ, ὦμεν, ἦτε, ὦσι(ν); bẫy λύσηται vs λύσεται",
+        "trung/bị động & khuyết chủ động + động từ co + εἰμί: ὦ, ᾖς, ᾖ, ὦμεν, ἦτε, ὦσι(ν); bẫy λύσηται vs λύσεται",
         "chiến lược 'bóc' subjunctive: đuôi dài, không augment, tiểu từ dẫn đường, ngữ cảnh; bẫy τιμᾷ trùng chính tả cả hai thức",
         "ἄν & ἐάν: điều kiện tương lai ἐὰν + subj vế con + tương lai vế chính; general condition; ὡς ἂν 'như thể'",
         "mệnh đề mục đích ἵνα/ὅπως/ὡς + subjunctive; ἵνα μή phủ định; ưa khác chủ ngữ; hortatory ἴωμεν",
@@ -502,16 +502,16 @@
       "id": "19-participle-1",
       "num": 19,
       "level": "graecum-1",
-      "title": "Phân từ (participle) I – tính từ khoác áo động từ: thuộc ngữ & tình huống",
+      "title": "Phân từ (participle) I – tính từ khoác áo động từ: định ngữ & tình huống",
       "topics": [
         "phân từ = động từ khoác da tính từ: kế thừa thân từ, thì, thể; thêm giống-cách-số như tính từ; sổ nợ participle học mặt từ bài 13–18 (εἰπών, ἀκούσας, λαβών, τεθνεῶτι, ληψομένους, ἀμφιγνοήσασαν)",
         "phân từ hiện tại chủ động: λύων, λύουσα, λῦον đầy đủ 3 giống; động từ contract ποιῶν; quà kèm ὤν, οὖσα, ὄν (gen ὄντος, οὔσης – mồi genitive absolute bài 20)",
         "phân từ aorist chủ động: λύσας, λύσασα, λῦσαν; thân từ bất quy tắc λαβών, εἰπών, ἰδών, ἐλθών, ἀγαγών; không augment; tam thể λύσας/λύσαι/λῦσαι",
-        "phân từ trung/dân và perfect: λυόμενος, λυσάμενος, λυθείς, λελυκώς, λελυμένος; deponent chia như chủ động nghĩa bị động",
-        "phân từ hoàn cảnh: 5 nghĩa (khi/vì/mặc dù/bằng cách/nếu) + 3 quy tắc cứng: cùng chủ thể, thời gian tương đối, phủ định οὐ (điều kiện & câu sợ: μὴ)",
-        "phân từ thuộc ngữ & danh hóa: mạo từ lặp τοῦ φυλάσσοντος; mạo từ vắng sau giới từ (ἐπὶ τεθνεῶτι Δαρείῳ); τὸ γενόμενον",
-        "đối cách + phân từ (AccP): trả nợ Arrian bài 18 καταιδεσθεῖσαν, ἀμφιγνοήσασαν, ληψομένους; Longos φωράσαντες, δεδηγμένον ἀγαγόντες; Latin corner accusativus cum participio",
-        "phân từ tương lai λύσων: 2 nghề (thuộc ngữ \"sắp\"; sau động từ chuyển động = mục đích: πέμπε... ληψομένους)",
+        "phân từ trung/dân và perfect: λυόμενος, λυσάμενος, λυθείς, λελυκώς, λελυμένος; khuyết chủ động chia như chủ động nghĩa bị động",
+        "phân từ tình huống: 5 nghĩa (khi/vì/mặc dù/bằng cách/nếu) + 3 quy tắc cứng: cùng chủ thể, thời gian tương đối, phủ định οὐ (điều kiện & câu sợ: μὴ)",
+        "phân từ định ngữ & danh hóa: mạo từ lặp τοῦ φυλάσσοντος; mạo từ vắng sau giới từ (ἐπὶ τεθνεῶτι Δαρείῳ); τὸ γενόμενον",
+        "đối cách + phân từ (AcP): trả nợ Arrian bài 18 καταιδεσθεῖσαν, ἀμφιγνοήσασαν, ληψομένους; Longos φωράσαντες, δεδηγμένον ἀγαγόντες; Latin corner accusativus cum participio",
+        "phân từ tương lai λύσων: 2 nghề (định ngữ \"sắp\"; sau động từ chuyển động = mục đích: πέμπε... ληψομένους)",
         "bản đồ 10 khuôn participle 4 thì × 3 hệ đuôi + 4 bước bóc tách",
         "bài đọc: Longos, Daphnis and Chloe 1,20–21 (Dorcon hóa sói); lịch sử present, λανθάνω + participle"
       ],
@@ -530,11 +530,11 @@
         "sở hữu cách tuyệt đối (genitive absolute): mệnh đề phụ rút gọn thả về sở hữu cách, đứng trơ trụi, không liên từ, không động từ chia; mở khóa ba khoản nợ bài 17–18: προσδραμούσης, Ἀλεξάνδρου ὄντος, τῶν θεῶν μοι δόντων; ngôi sao kinh điển Ἰσθμίων ὄντων",
         "hình thái: chủ thể khoác sở hữu cách, mười khuôn phân từ bài 19 dùng lại nguyên xi; γενόμεν- khuôn di động; ba bẫy khi xoay về sở hữu cách",
         "bốn nghĩa của genitive absolute (khi/vì/mặc dù/bằng cách) và đồng hồ thời gian: aorist = trước, hiện tại = cùng lúc",
-        "quy tắc vàng: chủ thể genitive absolute phải khác chủ thể động từ chính; trùng thì dùng phân từ hoàn cảnh chủ cách; bảng so sánh AcI – AccP – GA",
+        "quy tắc vàng: chủ thể genitive absolute phải khác chủ thể động từ chính; trùng thì dùng phân từ tình huống chủ cách; bảng so sánh AcI – AcP – GA",
         "góc Latin: ablativus absolutus làm cùng một việc (urbe captā ↔ ἁλούσης τῆς πόλεως; Caesare interfectō ↔ Καίσαρος ἀναιρεθέντος)",
         "phân từ và nguyên mẫu: nguyên mẫu không chia chỉ làm tân ngữ; phân từ chia nên bám được mọi chủ thể; cặp ὁρῶ/νομίζω",
-        "genitive absolute trong văn thật: Ἰσθμίων ὄντων, εἰπόντος Ἀρχίνου, ὄντος δέ μοι Πατροκλέους ἐπιτηδείου, κρίσεως γενομένης, Μάχης αὐτοῖς γενομένης; ba giả-GA (sau giới từ, phân từ thuộc ngữ, tặng cách)",
-        "bản đồ quyết định: gặp phân từ hỏi bốn câu (sau giới từ? thuộc ngữ? tân ngữ cảm nhận? gen trơ trụi khác chủ thể?); thang cân 4 nấc",
+        "genitive absolute trong văn thật: Ἰσθμίων ὄντων, εἰπόντος Ἀρχίνου, ὄντος δέ μοι Πατροκλέους ἐπιτηδείου, κρίσεως γενομένης, Μάχης αὐτοῖς γενομένης; ba giả-GA (sau giới từ, phân từ định ngữ, tặng cách)",
+        "bản đồ quyết định: gặp phân từ hỏi bốn câu (sau giới từ? định ngữ? tân ngữ cảm nhận? gen trơ trụi khác chủ thể?); thang cân 4 nấc",
         "bài đọc: Dio Chrysostomos Or. 9 (Diogenes ở hội thi Isthmia) §§1, 13–17, 22; Isokrates 18 (trận παραγραφή hậu nội chiến Athens 403)",
         "gieo trước: Ôn tập #4 (bài 16–20, Anki nhóm 16–20); bài 21 câu điều kiện (Euripides Medeia 230–247; Theophrastos Charaktere)"
       ],
@@ -559,7 +559,7 @@
         "tóm tắt ngữ pháp chính Bài 16–20",
         "bảng tổng quan động từ: subjunctive – optative (hiện tại + aorist, chủ động + m/p, động từ co, εἰμί/γίγνομαι)",
         "bản đồ mệnh đề phụ thuộc sau Bài 20: ἵνα/ἐάν/ὅταν + subj, εἰ + thức chỉ định/optative, gián tiếp ὅτι/ὡς theo sự hòa phối thì–thức, câu hỏi gián tiếp, AcI",
-        "bảng tổng quan phân từ: 10 khuôn chủ cách – sở hữu cách, các nghề (hoàn cảnh/thuộc ngữ/AccP/tương lai), quy tắc vàng GA + bảng AcI–AccP–GA",
+        "bảng tổng quan phân từ: 10 khuôn chủ cách – sở hữu cách, các nghề (hoàn cảnh/định ngữ/AcP/tương lai), quy tắc vàng GA + bảng AcI–AcP–GA",
         "bộ Anki nhóm Bài 16–20 (apkg + vocab/anki-16-20.txt) + cách import",
         "chiến lược ôn tập nhóm + tự kiểm tra 5 câu"
       ],
@@ -767,14 +767,14 @@
         "mở màn: đọc sâu (close reading) là ghép các mảnh đã học thành một nghề đọc; hai kênh văn xuôi Hy Lạp: văn mô tả (descriptive prose) và văn lập luận (argumentative prose)",
         "văn mô tả: danh từ liệt kê dồn dập, phân từ tình huống (circumstantial participle) làm camera di động, danh hóa và tính từ quý tộc gán cho đồ dân dã; kỹ thuật của bữa ăn cuối khối 4",
         "văn lập luận: nhịp hỏi–đáp; tiểu từ dẫn hướng δή (chuyển ô), οὖν, γάρ (cài lý do), μέν...δέ (bố cục hai vế), γε (nhọn đèn); từ đệm của người đáp (ἴσως, ἔμοιγε, ἀληθῆ, πάνυ γε)",
-        "câu hỏi tu từ (rhetorical question) và câu hỏi lựa chọn (alternative question, ποτέρον...ἢ); Latin corner: utrum...an",
+        "câu hỏi tu từ (rhetorical question) và câu hỏi lựa chọn (alternative question, πότερον...ἤ); Latin corner: utrum...an",
         "năm cấu trúc trục của hai bài đọc: ἕνεκα τοῦ + nguyên mẫu có mạo từ; ὅταν + giả định khái quát; optative tiềm năng với ἄν; ἵνα/ὅπως mục đích theo nhịp thì chính (Bài 25); mệnh đề quan hệ khái quát (generic relative, ὅς ἄν + optative)",
         "đọc giọng (register): câu đùa hay phản biện – \"thành phố lợn\" (ὑῶν πόλιν) của Glaukon và va chạm đăng ký giữa giọng thánh ca và giọng chợ phiên ở Lukian; tương lai ngôi 2 làm mệnh lệnh lịch sự",
         "chiến lược đọc sâu năm bước: khối hóa, động từ + tiểu từ, gán cấu trúc trục, dựng cột sống, đọc giọng",
         "bài đọc 1: Platon, Politeia 369d–372d – \"thành phố đầu tiên\" từ ba nhu cầu cơ bản qua phép chia nghề tới bữa ăn lúa mạch và cú \"thành phố lợn\" (4 khối, 25 câu; ἀλλὰ μὴν, τοῦ εἶναί τε καὶ ζῆν ἕνεκα, ὅταν μίαν εἷς, ὧν ἂν ἕκαστοι ἐργάζωνται)",
         "bài đọc 2: Lukian, Deorum dialogi 4 – Zeus và Ganymede: đại bàng hóa người, hợp lưu nguyên âm κἀνταῦθα, ὅπως + giả định, ὡς χρὴ + nguyên mẫu, sở hữu cách tuyệt đối, mệnh lệnh cho Hermes (5 khối, 30 câu)",
         "từ vựng 18 từ (★15): χρεία, τροφή, οἰκοδόμος, ὑφάντης, σκυτοτόμος, ἀγορά, νόμισμα, ἔμπορος, ἄλφιτον, μάζα, αἰετός, ἀμβροσία, νέκταρ, οἰνοχοός, ἁρπάζω, κισσύβιον, σκύφος, ἰσχύς",
-        "cặp dễ nhầm 11 hàng: ποτέρον...ἢ / ἢ / ἦ; ὅταν + giả định / ὅτε + chỉ định; εἰδῇς / εἶδεν sau động từ chính hiện tại; κἀνταῦθα crasis; οἰνοχός / οἰνοπότης; μάζα / μαγίς; ἄλφιτον / ἄλευρα; αὐτός / αὑτός; ἁρπάζω aorist ἥρπασα / ἀνήρπασα; ὥσπερ / ὡς; νόστος / νόμος / νόμισμα"
+        "cặp dễ nhầm 11 hàng: πότερον...ἤ / ἢ / ἦ; ὅταν + giả định / ὅτε + chỉ định; εἰδῇς / εἶδεν sau động từ chính hiện tại; κἀνταῦθα crasis; οἰνοχός / οἰνοπότης; μάζα / μαγίς; ἄλφιτον / ἄλευρα; αὐτός / αὑτός; ἁρπάζω aorist ἥρπασα / ἀνήρπασα; ὥσπερ / ὡς; νόστος / νόμος / νόμισμα"
       ],
       "reading": [
         "Platon, Politeia 369d–372d (bản tiếng Hy Lạp Perseus Hopper theo bản Burnet, public domain)",

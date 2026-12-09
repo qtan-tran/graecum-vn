@@ -25,18 +25,18 @@ Trong hai bảng dưới đây: ✅ = đã xuất bản, 📋 = trong kế hoạ
 
 | Bài | Chủ đề ngữ pháp | Bài đọc (nguồn gốc, public domain) |
 | --- | --- | --- |
-| 1 ✅ | Nền tảng: các loại từ, thành phần câu, khái niệm cách; mạo từ giống đực; danh từ nhóm o (o-declension); động từ ngôi 3 hiện tại; nguyên mẫu (infinitive) I; tiểu từ (particle); vị trí thuộc ngữ (attributive position); tặng cách sở hữu (dative of possession) | Mimnermos, Frg. 12 West; Homer, Ilias 15,187–193 |
+| 1 ✅ | Nền tảng: các loại từ, thành phần câu, khái niệm cách; mạo từ giống đực; danh từ nhóm o (o-declension); động từ ngôi 3 hiện tại; nguyên mẫu (infinitive) I; tiểu từ (particle); vị trí định ngữ (attributive position); tặng cách sở hữu (dative of possession) | Mimnermos, Frg. 12 West; Homer, Ilias 15,187–193 |
 | 2 ✅ | Chia động từ hiện tại chủ động đủ các ngôi; hô cách; nguyên mẫu II (chủ ngữ vs tân ngữ); song đối cách (double accusative); né vực nguyên âm & ν di động | Platon, Apologie 26c–d; Lukian, Deorum dialogi 10 |
 | 3 ✅ | Tỉnh lược; chủ ngữ trung tính số nhiều; trạng từ | Aristoteles, Magna Moralia 1,1; Anaxagoras, DK 59A42 |
 | 4 ✅ | Đại từ nhân xưng; thức mệnh lệnh; phủ định (οὐ/μή); các dụng pháp tặng cách; nguyên mẫu tân ngữ bước đầu | Diogenes Laertios 7,7; Epikur, Brief an Menoikeus 128; 131–132 |
-| 5 ✅ | Hiện tại trung/bị động; động từ hình thức trung/bị động – nghĩa chủ động (deponent); tính từ danh hóa; τις/τι | Stobaios II 7,11g–i; Marc Aurel, Tà eis heautón 9,40 |
+| 5 ✅ | Hiện tại trung/bị động; động từ khuyết chủ động (deponent); tính từ danh hóa; τις/τι | Stobaios II 7,11g–i; Marc Aurel, Tà eis heautón 9,40 |
 | Ôn tập #1 ✅ | Bài 1–5: tóm tắt ngữ pháp, bảng tổng quan, bộ thẻ Anki, chiến lược ôn | – |
 | 6 ✅ | δύναμαι; đại từ chỉ định (ὅδε, ἐκεῖνος); εἶναι II | Homer, Odyssee 6,187–197; 16,181–206 |
 | 7 ✅ | Chia thứ ba I: thân từ phụ âm; hệ thống mệnh lệnh đủ số/ngôi; câu cấm đoán | Dio Chrysostomos, Or. 7; Longos 1,9–13 |
 | 8 ✅ | Chia thứ ba II: thân từ nguyên âm, trung tính; số từ 1–999 | Plutarch, Lykurgos; Longos 3 |
 | 9 ✅ | Tính từ 3/2 đuôi; tạo trạng từ; ôn danh hóa; tính từ kén cách (κοινός + Gen./Dat.) | Xenophon, Agesilaos; Lukian, Deorum dialogi 24 |
 | 09b ✅ | **Bài bổ sung** – So sánh của tính từ & trạng từ: Typ I/II, bất quy tắc, μᾶλλον/μάλιστα, ἤ & sở hữu cách so sánh, sở hữu cách bộ phận, elative, bản đồ sở hữu cách | Platon, Apologie 21a; Aesop 18 |
-| 10 ✅ | Hiện tại trung/bị động đủ; deponent mở rộng | Platon, Politeia 375b–e; Diogenes Laertios 6,37 |
+| 10 ✅ | Hiện tại trung/bị động đủ; khuyết chủ động mở rộng | Platon, Politeia 375b–e; Diogenes Laertios 6,37 |
 | Ôn tập #2 ✅ | Bài 6–10: tóm tắt ngữ pháp, bảng tổng quan, bộ thẻ Anki, chiến lược ôn | – |
 | 11 ✅ | Thì quá khứ chưa hoàn thành (imperfect): âm tăng đầu (augment); biểu thức thời gian; tặng cách chỉ thời điểm & đối cách chỉ độ dài | Herodot 1,207; Diodor 12,13 |
 | 12 ✅ | Tương lai chủ động/trung; động từ co nguyên âm | Xenophon, Anabasis 1,9; Plutarch, Lykurgos 14 |
@@ -47,7 +47,7 @@ Trong hai bảng dưới đây: ✅ = đã xuất bản, 📋 = trong kế hoạ
 | 16 ✅ | Thức giả định; mệnh đề mục đích; ἄν / ἐάν | Athenaios 4,151e–152b; Parthenios 30 |
 | 17 ✅ | Thức cầu mong; tường thuật gián tiếp (ὅτι); optative tiềm năng | Platon, Protagoras 311b–319a; Aesop 245 |
 | 18 ✅ | Nguyên mẫu tân ngữ mở rộng; câu hỏi gián tiếp | Arrian, Anabasis 2,14; 2,12 |
-| 19 ✅ | Phân từ (participle) I: thuộc ngữ & tình huống (circumstantial) | Longos 1,20–21 |
+| 19 ✅ | Phân từ (participle) I: định ngữ & tình huống (circumstantial) | Longos 1,20–21 |
 | 20 ✅ | Phân từ II: tuyệt phối sở hữu cách; phân từ vs nguyên mẫu | Dio Chrysostomos, Or. 9,14–15; Isokrates 18 |
 | Ôn tập #4 ✅ | Bài 16–20: tóm tắt ngữ pháp, bảng tổng quan, bộ thẻ Anki, chiến lược ôn | – |
 | 21 ✅ | Câu điều kiện I (điều kiện thực/lý tưởng) | Euripides, Medeia 230–247; Theophrast, Charaktere |
