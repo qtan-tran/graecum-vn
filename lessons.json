@@ -177,14 +177,15 @@
         "bản đồ đuôi chia thứ ba + chiến lược đọc mạo từ",
         "hệ thống mệnh lệnh hiện tại đủ số/ngôi (ngôi 3: -έτω/-έτωσαν/-έσθω/-έσθωσαν)",
         "câu cấm đoán: μή + mệnh lệnh",
-        "ôn tập οὐ vs μή"
+        "ôn tập οὐ vs μή",
+        "họ ντ (gốc οντ): ὁ λέων, ὁ ὀδούς – chủ cách asigmatisch (Dehnstufe ο→ω) vs sigmatisch (Ersatzdehnung ο→ου); Dat.Pl λέουσι(ν)/ὀδοῦσι(ν)"
       ],
       "reading": [
         "Dio Chrysostomos, Or. 7",
         "Longos 1,9-13"
       ],
       "status": "published",
-      "rev": 2
+      "rev": 3
     },
     {
       "id": "08-third-declension-neuters-numerals",
@@ -200,14 +201,16 @@
         "số từ 1–10: εἷς, μία, ἕν biến cách đầy đủ; τρεῖς, τέτταρες",
         "số từ 11–99: đơn vị + καί + hàng chục",
         "số từ 100–999: ἑκατόν đứng im, hàng trăm biến cách",
-        "biến cách (declinable) vs bất biến cách (indeclinable) trong câu"
+        "biến cách (declinable) vs bất biến cách (indeclinable) trong câu",
+        "mẫu đặc biệt ὁ/ἡ βοῦς (gốc digamma βοϝ-: hai gốc βοῠ-/βο-; Dat.Sg βοΐ có Trema; Nom.Sg = Acc.Pl)",
+        "danh từ chung hai giống (Communie): ὁ/ἡ βοῦς như ὁ/ἡ θεός"
       ],
       "reading": [
         "Plutarch, Lykourgos",
         "Longos 3"
       ],
       "status": "published",
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "09-adjectives-two-three-endings-adverbs",
@@ -513,13 +516,14 @@
         "đối cách + phân từ (AcP): trả nợ Arrian bài 18 καταιδεσθεῖσαν, ἀμφιγνοήσασαν, ληψομένους; Longos φωράσαντες, δεδηγμένον ἀγαγόντες; Latin corner accusativus cum participio",
         "phân từ tương lai λύσων: 2 nghề (định ngữ \"sắp\"; sau động từ chuyển động = mục đích: πέμπε... ληψομένους)",
         "bản đồ 10 khuôn participle 4 thì × 3 hệ đuôi + 4 bước bóc tách",
-        "bài đọc: Longos, Daphnis and Chloe 1,20–21 (Dorcon hóa sói); lịch sử present, λανθάνω + participle"
+        "bài đọc: Longos, Daphnis and Chloe 1,20–21 (Dorcon hóa sói); hiện tại kịch tính (historic present), λανθάνω + participle",
+        "danh hóa triết học: τὸ ὄν (das Seiende – Parmenides, Plato; đối cực τὸ μὴ ὄν)"
       ],
       "reading": [
         "Longos, Daphnis and Chloe 1,20–21"
       ],
       "status": "published",
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "20-participle-2",
