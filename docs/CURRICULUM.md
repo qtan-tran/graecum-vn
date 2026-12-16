@@ -32,8 +32,8 @@ Trong hai bảng dưới đây: ✅ = đã xuất bản, 📋 = trong kế hoạ
 | 5 ✅ | Hiện tại trung/bị động; động từ khuyết chủ động (deponent); tính từ danh hóa; τις/τι | Stobaios II 7,11g–i; Marc Aurel, Tà eis heautón 9,40 |
 | Ôn tập #1 ✅ | Bài 1–5: tóm tắt ngữ pháp, bảng tổng quan, bộ thẻ Anki, chiến lược ôn | – |
 | 6 ✅ | δύναμαι; đại từ chỉ định (ὅδε, ἐκεῖνος); εἶναι II | Homer, Odyssee 6,187–197; 16,181–206 |
-| 7 ✅ | Chia thứ ba I: thân từ phụ âm; hệ thống mệnh lệnh đủ số/ngôi; câu cấm đoán | Dio Chrysostomos, Or. 7; Longos 1,9–13 |
-| 8 ✅ | Chia thứ ba II: thân từ nguyên âm, trung tính; số từ 1–999 | Plutarch, Lykurgos; Longos 3 |
+| 7 ✅ | Chia thứ ba I: thân từ phụ âm (kể cả họ ντ: λέων, ὀδούς); hệ thống mệnh lệnh đủ số/ngôi; câu cấm đoán | Dio Chrysostomos, Or. 7; Longos 1,9–13 |
+| 8 ✅ | Chia thứ ba II: thân từ nguyên âm, trung tính; mẫu đặc biệt ὁ/ἡ βοῦς; danh từ chung hai giống; số từ 1–999 | Plutarch, Lykurgos; Longos 3 |
 | 9 ✅ | Tính từ 3/2 đuôi; tạo trạng từ; ôn danh hóa; tính từ kén cách (κοινός + Gen./Dat.) | Xenophon, Agesilaos; Lukian, Deorum dialogi 24 |
 | 09b ✅ | **Bài bổ sung** – So sánh của tính từ & trạng từ: Typ I/II, bất quy tắc, μᾶλλον/μάλιστα, ἤ & sở hữu cách so sánh, sở hữu cách bộ phận, elative, bản đồ sở hữu cách | Platon, Apologie 21a; Aesop 18 |
 | 10 ✅ | Hiện tại trung/bị động đủ; khuyết chủ động mở rộng | Platon, Politeia 375b–e; Diogenes Laertios 6,37 |
