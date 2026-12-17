@@ -91,6 +91,7 @@
         "thức mệnh lệnh hiện tại chủ động",
         "phủ định (οὐ/μή)",
         "các dụng pháp tặng cách",
+        "trạng ngữ tặng cách chỉ cách thức (dativus modi)",
         "nguyên mẫu tân ngữ (AcI) bước đầu"
       ],
       "reading": [
@@ -98,7 +99,7 @@
         "Epikur, Brief an Menoikeus 128; 131-132"
       ],
       "status": "published",
-      "rev": 2
+      "rev": 3
     },
     {
       "id": "05-medium-passive",
@@ -178,14 +179,15 @@
         "hệ thống mệnh lệnh hiện tại đủ số/ngôi (ngôi 3: -έτω/-έτωσαν/-έσθω/-έσθωσαν)",
         "câu cấm đoán: μή + mệnh lệnh",
         "ôn tập οὐ vs μή",
-        "họ ντ (gốc οντ): ὁ λέων, ὁ ὀδούς – chủ cách asigmatisch (Dehnstufe ο→ω) vs sigmatisch (Ersatzdehnung ο→ου); Dat.Pl λέουσι(ν)/ὀδοῦσι(ν)"
+        "họ ντ (gốc οντ): ὁ λέων, ὁ ὀδούς – chủ cách asigmatisch (Dehnstufe ο→ω) vs sigmatisch (Ersatzdehnung ο→ου); Dat.Pl λέουσι(ν)/ὀδοῦσι(ν)",
+        "họ -ήρ ba bậc: ὁ πατήρ (Dehnstufe/Vollstufe/Nullstufe; liquida sonans → Dat.Pl πατράσι(ν)) và ngoại lệ ὁ ἀνήρ (ἀνδρ- chèn δ; Gen.Pl ἀνδρῶν)"
       ],
       "reading": [
         "Dio Chrysostomos, Or. 7",
         "Longos 1,9-13"
       ],
       "status": "published",
-      "rev": 3
+      "rev": 4
     },
     {
       "id": "08-third-declension-neuters-numerals",
@@ -785,7 +787,7 @@
         "Lukian, Deorum dialogi 4, \"Zeus und Ganymedes\" (bản tiếng Hy Lạp Perseus Hopper theo bản Jacobitz, public domain)"
       ],
       "status": "published",
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "29-fear-effort-indirect-commands",
