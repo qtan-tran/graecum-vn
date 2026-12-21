@@ -112,14 +112,15 @@
         "động từ khuyết chủ động",
         "tính từ danh hóa",
         "τις/τι vs τί; pattern dấu trọng âm \"hỏi = dấu âm đầu\" tái xuất ở cặp πότε/ποτέ (bài 10)",
-        "bảng chia đầy đủ của đại từ bất định τις/τι (Acc. τινά, Dat. τινί, Pl. τινές/τινάς, τινά, τινῶν, τισί(ν))"
+        "bảng chia đầy đủ của đại từ bất định τις/τι (Acc. τινά, Dat. τινί, Pl. τινές/τινάς, τινά, τινῶν, τισί(ν))",
+        "cách tang cách làm trạng từ (adverbial accusative): τί, οὐδέν, πολύ, τἆλλα"
       ],
       "reading": [
         "Stobaios II 7,11g-i",
         "Marc Aurel 9,40"
       ],
       "status": "published",
-      "rev": 2
+      "rev": 3
     },
     {
       "id": "review-01-05",
@@ -339,14 +340,15 @@
         "thì tương lai thân lưu âm (liquid future) của thân từ λ/μ/ν/ρ: μενῶ, κρῑνῶ (sụt phụ âm bù)",
         "động từ co (contract verb) 3 họ: ποιέω/τιμάω/δηλόω hiện tại (ποιῶ, τιμᾷ, δηλοῖ) + quy tắc co + accent tròn",
         "imperfect động từ co (ἐποίει, ἐτίμα, ἐδήλου) và tương lai KHÔNG co (ποιήσω, accent đứng trên η/α/ω); giải mã ἐπολέμει, ἐνομοθέτει (bài 11)",
-        "hiện tại kịch tính (historic present) δίδωσιν; biểu thức thời gian αὔριον; chiến lược 'bóc tương lai' và preview aorist λύσω vs ἔλυσα"
+        "hiện tại kịch tính (historic present) δίδωσιν; biểu thức thời gian αὔριον; chiến lược 'bóc tương lai' và preview aorist λύσω vs ἔλυσα",
+        "hiện tại + imperfect trung/bị động, nguyên mẫu, mệnh lệnh, phân từ của động từ co (ποιούμεθα vs τιμώμεθα); einsilbig δέομαι"
       ],
       "reading": [
         "Xenophon, Anabasis 1,9",
         "Plutarch, Lykurgos 14"
       ],
       "status": "published",
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "13-aorist-sigmatic-thematic",
