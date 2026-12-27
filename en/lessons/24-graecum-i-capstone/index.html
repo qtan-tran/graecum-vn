@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 24 – Graecum I capstone: the morphological map + continuous reading</title>
+<style>
+  :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #1f2421; background: #fdfcf9; line-height: 1.55; }
+  body { margin: 0; background: #fdfcf9; }
+  main { max-width: 920px; margin: 0 auto; padding: 24px 28px 60px; background: #ffffff; }
+  h1 { color: #1d4e89; font-size: 1.6em; border-bottom: 2px solid #1d4e89; padding-bottom: 8px; }
+  h2 { color: #1d4e89; font-size: 1.35em; margin-top: 2em; border-bottom: 1px solid #dcd8ce; padding-bottom: 4px; }
+  h3 { color: #1d4e89; font-size: 1.1em; margin-top: 1.5em; }
+  h4 { color: #1d4e89; margin-bottom: 4px; }
+  a { color: #1d4e89; } /* link accent – matches the v2 palette (instead of default bright blue) */
+  .gk { font-family: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif; font-size: 1.08em; }
+  .tr { font-style: italic; color: #5a625e; } /* transliteration */
+  table { border-collapse: collapse; width: 100%; margin: 14px 0 20px; }
+  th, td { border: 1px solid #dcd8ce; padding: 7px 10px; text-align: left; vertical-align: top; }
+  thead th { background: #f3f0e8; color: #2b302d; }
+  tbody tr:nth-child(even) { background: #faf8f3; }
+  .achtung { background: #fbeeec; border: 2px solid #b3413a; border-radius: 6px; padding: 12px 16px; margin: 16px 0; }
+  .achtung p:first-child { margin-top: 0; } .achtung p:last-child { margin-bottom: 0; }
+  .tipp { background: #eef4fa; border-left: 5px solid #1d4e89; border-radius: 4px; padding: 10px 16px; margin: 16px 0; }
+  .tipp p:first-child { margin-top: 0; } .tipp p:last-child { margin-bottom: 0; }
+  .latin { background: #f1eef9; border-left: 5px solid #6d5bb8; border-radius: 4px; padding: 10px 16px; margin: 16px 0; }
+  .latin p:first-child { margin-top: 0; } .latin p:last-child { margin-bottom: 0; }
+  .info { background: #eef5ef; border-left: 5px solid #4f7d5c; border-radius: 4px; padding: 10px 16px; margin: 16px 0; font-size: 0.95em; }
+  .info p:first-child { margin-top: 0; } .info p:last-child { margin-bottom: 0; }
+  .notyet { display: inline-block; background: #ede9fe; color: #5b21b6; border: 1px solid #a78bfa; border-radius: 10px; font-size: 0.78em; padding: 1px 8px; white-space: nowrap; }
+  .star { color: #b45309; font-weight: bold; }
+  .sn { color: #94a3b8; font-size: 0.8em; } /* sentence numbers */
+  .toc { background: #faf8f3; border: 1px solid #dcd8ce; border-radius: 8px; padding: 12px 22px; }
+  .toc ol { margin: 8px 0; padding-left: 20px; }
+  .answer { display: none; }
+  .loesung { border: 1px dashed #5a625e; border-radius: 6px; padding: 10px 16px; margin: 10px 0 22px; }
+  @media print {
+    .answer { display: block !important; }
+    .achtung, body, main { background: #fff !important; }
+    table, tr, .achtung { page-break-inside: avoid; }
+    h2 { page-break-after: avoid; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Lesson 24: The Graecum I capstone – the morphological map, three crystallized texts and a real stone inscription</h1>
+
+<div class="toc">
+<p><strong>Contents of this lesson</strong></p>
+<ol>
+<li><a href="#s1">The Graecum I morphological map: two lookup tables by lesson number</a></li>
+<li><a href="#s2">Today&#39;s three &quot;signature&quot; nouns: <span class="gk">ναῦς, βορρᾶς, γραμματεύς</span> (full paradigms)</a></li>
+<li><a href="#s3">The five-step reading method: from map to translation</a></li>
+<li><a href="#s4">From <span class="gk">ψῆφος</span> to <span class="gk">ψήφισμα</span>: the anatomy of an honorific decree</a></li>
+<li><a href="#s5">Reading inscriptions: four epigraphic conventions and the IG II³ numbering</a></li>
+<li><a href="#reading1">Reading 1: Xenophon, Anabasis 1,1 (the younger son who craved the throne)</a></li>
+<li><a href="#reading2">Reading 2: Aelianus, Varia historia 12,61 (the wind that received citizenship)</a></li>
+<li><a href="#reading3">Reading 3: the honorific decree IG II³ 1137 (a decree carved in stone, 228/7 BC)</a></li>
+<li><a href="#s9">Closing Graecum I: what you now hold, and the bridge to Graecum II</a></li>
+<li><a href="#vocab">Core vocabulary</a></li>
+<li><a href="#confusables">Confusable pairs at a glance</a></li>
+<li><a href="#exercises">Exercises + answers</a></li>
+</ol>
+</div>
+
+
+<h2 id="s1">1. The Graecum I morphological map: two lookup tables by lesson number</h2>
+
+<p>The final lesson of level I does not teach a &quot;new star&quot;; it does what every language learner must do before moving up a level: <strong>pull the map out of twenty-three journeys</strong>. From Lesson 1 to Lesson 23, morphology entered your house piece by piece, one piece per lesson; today we lay everything out on the table. The two tables below are simple to use: when a reading trips you on an unfamiliar ending, do not guess – <em>look it up</em>: whichever row covers that ending, the &quot;Lesson&quot; column points to where the rules were learned. These two tables are also exactly the &quot;bag of tools&quot; you are allowed to carry into Graecum II.</p>
+
+<h3>Table 1: nouns, adjectives, pronouns (the world of &quot;naming&quot;)</h3>
+
+<table>
+<thead><tr><th>Pattern</th><th>What you already know</th><th>Representative examples</th><th>Lesson</th></tr></thead>
+<tbody>
+<tr><td>The o-group &amp; a-group (endings -ος/-η/-ον, -α/-ης)</td><td>The article, the two most basic declensions; substantivization (τὸ ἀδικεῖν)</td><td class="gk">ὁ λόγος, ἡ ὁδός, τὸ ἔργον</td><td>1–3</td></tr>
+<tr><td>Third declension I (stems ending in a mute consonant)</td><td>Stems in -τ/-δ/-θ, closely similar endings</td><td class="gk">ἡ ἐλπίς, ὁ πέλεκυς</td><td>7–8</td></tr>
+<tr><td>Third declension II (broken, stubborn stems)</td><td>Stems ending -ντ/-ρ/-ς; plurals that &quot;escape&quot; their ending</td><td class="gk">ὁ ποιμήν, ὁ πατήρ, ὁ ἀνήρ</td><td>7–8</td></tr>
+<tr><td>Numerals from one to infinity</td><td>εἷς/μία/ἕν, two three four..., cardinal numbers</td><td class="gk">εἷς, δύο, τρεῖς, δέκα, μυρίοι</td><td>8</td></tr>
+<tr><td>Adjectives with 3/2 endings, adverbs, comparison</td><td>two-ending -ος/-ον, forming adverbs, substantivized adjectives</td><td class="gk">ἀγαθός, σοφός, βέλτιστος</td><td>9</td></tr>
+<tr><td>Pronouns: personal, demonstrative, relative, possessive, reflexive</td><td>The whole -ος/-η/-ο family + irregular ἐγώ, σύ, αὐτός</td><td class="gk">ἐγώ, οὗτος, ὅς, αὑτοῦ</td><td>4, 6, 15</td></tr>
+<tr><td>&quot;Signature&quot; irregular nouns</td><td>Mixed stems, Attic -εύς, the -ᾶς ending; today three more members</td><td class="gk">ὁ βασιλεύς, ἡ πόλις, ναῦς, βορρᾶς, γραμματεύς</td><td>2, 5, 24</td></tr>
+</tbody>
+</table>
+
+<h3>Table 2: verbs (the world of &quot;doing&quot;)</h3>
+
+<table>
+<thead><tr><th>Tense system</th><th>What you already know</th><th>Recognition endings</th><th>Lesson</th></tr></thead>
+<tbody>
+<tr><td>Present</td><td>Six persons active + middle/passive, deponents</td><td class="gk">-ω/-εις/-ει, -ομαι</td><td>1–10</td></tr>
+<tr><td>Imperfect</td><td>The augment ἐ-, the storytelling past</td><td class="gk">ἐ- + -ον/-ες/-ε(ν)</td><td>11</td></tr>
+<tr><td>Future + vowel-stem contract verbs</td><td>The future -σ-, contraction of -άω/-έω/-όω</td><td class="gk">-σω, -ῶ</td><td>12</td></tr>
+<tr><td>Aorist active/middle</td><td>Sigmatic + thematic (second aorist)</td><td class="gk">-σα, ἔλαβον</td><td>13</td></tr>
+<tr><td>Passive aorist, future passive, perfect middle/passive</td><td>-θη-, perfect m/p</td><td class="gk">-θη-, -σαι/-σῃ/-ται</td><td>14, 19</td></tr>
+<tr><td>Perfect active</td><td>Reduplication + -κα, the meaning &quot;done and still so&quot;</td><td class="gk">λέλυκα, τέθνηκα</td><td>14, 19, 23</td></tr>
+<tr><td>Pluperfect</td><td>Perfect with added augment + -ει/-εσαν: &quot;had already… (before)&quot;</td><td class="gk">ἐλελύκει, ἀπωλώλεσαν</td><td>22, 24</td></tr>
+<tr><td>Subjunctive</td><td>Long endings -ω/-ῃ, ἄν/ἐάν, purpose clauses</td><td class="gk">-ω/-ῃ/-ωσι(ν)</td><td>16, 23</td></tr>
+<tr><td>Optative</td><td>-οι/-σειεν, indirect speech, potential</td><td class="gk">-οι, -σε</td><td>17, 23</td></tr>
+<tr><td>Participles I–II</td><td>Attributive, circumstantial, genitive absolute</td><td class="gk">-ων/-ουσα/-ον, -σαι/-σει</td><td>19–20</td></tr>
+<tr><td>Athematic (mi) verbs</td><td>τίθημι/ἵστημι/δίδωμι/ἵημι/φημί + the table of 16 core irregulars</td><td class="gk">-μι/-ς/-σι/-ασι</td><td>23</td></tr>
+</tbody>
+</table>
+
+<p>On the syntax side, the six sentence-joining patterns are all contained in a single line: <strong>AcI</strong> (Lessons 4, 18), <strong>conditionals</strong> (Lesson 21), <strong>time/causation clauses</strong> (Lesson 22), <strong>participles and the genitive absolute</strong> (Lessons 19–20), <strong>subjunctive/optative</strong> (Lessons 16–17), <strong>indirect speech</strong> (Lessons 17–18). Today&#39;s three readings will call every item in the bag by name: if any pattern still feels &quot;blurry&quot;, that is exactly the box you should review before Review #5.</p>
+
+<div class="tipp">
+<p><strong>How to use the map while reading:</strong> do not memorize the tables above like a multiplication table. Use them as a city map: when you meet an unfamiliar form, (1) peel off the final ending (consult Table 2), (2) strip away what remains of the stem, (3) ask &quot;which system does this stem belong to, and which lesson showed it to me?&quot;. A quick example from today&#39;s Reading 2: <span class="gk">ἀπεκλήρωσαν</span> – spot the <span class="gk">-σαν</span> (past plural) + the augment ἀπ(ε)-: aorist or imperfect; the stem <span class="gk">-κλήρω-</span> points straight to <span class="gk">ὁ κλῆρος</span> &quot;the allotted plot&quot; (Lesson 8) → &quot;they allotted him a plot&quot;. Three steps, no guesswork.</p>
+</div>
+
+<div class="latin">
+<p><strong>Latin corner: the same inherited mess, two ways of tidying up.</strong> Greek and Latin both inherited irregular verbs from their Indo-European parent, but each tidied the house in its own way. Latin &quot;closes the ledger&quot;: the perfect is a single ending -ī (dīxī, vēnī, cēpī), even though the root underneath may hop through three shapes (dīc-, dīx-, dīct-). Greek &quot;keeps the ledger open&quot;: each piece has its own system of endings (λέλυκα, ἔλυσα, ἐλύθην), so a Greek verb is like a multi-compartment pencil case. The consequence: once you know the Greek tables and turn to Latin, do not look for &quot;the perfect of δίδωμι&quot; in the Latin pattern – Greek gives you <span class="gk">δέδωκα</span> (ending -κα), Latin gives <em>dedī</em> (ending -ī): the same meaning &quot;has given&quot;, two non-matching lists of endings. As for nouns, today brings a valuable pair: <span class="gk">ἡ ναῦς, νεώς</span> and Latin <em>nāvis, nāvis</em> – dissected in section 2.</p>
+</div>
+
+
+<h2 id="s2">2. Today&#39;s three &quot;signature&quot; nouns: <span class="gk">ναῦς, βορρᾶς, γραμματεύς</span> (full paradigms)</h2>
+
+<p>Today&#39;s three readings happen to run straight into the three &quot;thorny&quot; nouns that grammar books usually push to an appendix: the ship <span class="gk">ναῦς</span> (Reading 2: Dionysios leads three hundred warships), the north wind <span class="gk">βορρᾶς</span> (the very &quot;main character&quot; of Reading 2), and the secretary <span class="gk">γραμματεύς</span> (the man ordered by the decree in Reading 3 to carve the text onto stone). All three belong to families already present in the course: since Lesson 2 you have known <span class="gk">ὁ βασιλεύς</span> (the Attic -εύς pattern); today we complete the trio of the most common prose patterns of Attic.</p>
+
+<h3><span class="gk">ἡ ναῦς, νεώς</span>: the ship with two bodies</h3>
+
+<p><span class="gk">ναῦς</span> is a noun ending in a root <strong>-ς</strong> from an ancient word: the old stem <strong>νη-</strong> (yielding <span class="gk">νεώς, νεΐ</span>) is a twin of the new stem <strong>ναυ-</strong> (yielding <span class="gk">ναυσί(ν)</span>). That is why its table is a &quot;two-panel&quot; table:</p>
+
+<table>
+<thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead>
+<tbody>
+<tr><td>Nominative</td><td class="gk">ἡ ναῦς</td><td class="gk">αἱ νεῆς (poetic: νήες)</td></tr>
+<tr><td>Genitive</td><td class="gk">τῆς νεώς</td><td class="gk">τῶν νεῶν</td></tr>
+<tr><td>Dative</td><td class="gk">τῇ νεΐ</td><td class="gk">ταῖς ναυσί(ν)</td></tr>
+<tr><td>Accusative</td><td class="gk">τὴν ναῦν</td><td class="gk">τὰς νᾶς (or νέας)</td></tr>
+<tr><td>Vocative</td><td class="gk">ναῦ</td><td class="gk">νεῆς</td></tr>
+</tbody>
+</table>
+
+<div class="achtung">
+<p><strong>Achtung: <span class="gk">ναῦς</span> has two jobs.</strong> Reading 2 opens: <span class="gk">τριακοσίας ἦγεν ἐπʼ αὐτοὺς ναῦς ὁπλιτῶν πεπληρωμένας</span> &quot;he led against them three hundred… loaded with hoplites&quot;. Three hundred what? The word before it is the numeral <span class="gk">τριακοσίας</span> (accusative plural) and the participle after it is <span class="gk">πεπληρωμένας</span> (feminine accusative plural) – so this <span class="gk">ναῦς</span> is not the nominative singular &quot;a ship&quot; but the <strong>accusative plural &quot;ships&quot;</strong>. One written shape, two jobs; the agreement words around it tell you which role it is holding. Self-check: count the agreeing endings around it – if the whole phrase is accusative plural, it is &quot;ships (being led)&quot;.</p>
+</div>
+
+<h3><span class="gk">ὁ βορρᾶς, βορρᾶ</span>: the Attic north wind</h3>
+
+<p>Attic likes to call the north wind by the <strong>-ᾶς</strong> pattern (like <span class="gk">ὁ νεανίας</span> &quot;young man&quot;, same shape): the plump stem <span class="gk">βορρᾶ-</span> takes endings glued straight on. (Poetry and later literature usually use <span class="gk">ὁ βορέας, βορέου</span> – the same wind in the o-group costume.)</p>
+
+<table>
+<thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead>
+<tbody>
+<tr><td>Nominative</td><td class="gk">ὁ βορρᾶς</td><td class="gk">οἱ βορρᾶνες</td></tr>
+<tr><td>Genitive</td><td class="gk">τοῦ βορρᾶ</td><td class="gk">τῶν βορρᾶνων</td></tr>
+<tr><td>Dative</td><td class="gk">τῷ βορρᾷ</td><td class="gk">τοῖς βορρᾶσι(ν)</td></tr>
+<tr><td>Accusative</td><td class="gk">τὸν βορρᾶν</td><td class="gk">τοὺς βορρᾶνας</td></tr>
+<tr><td>Vocative</td><td class="gk">βορρᾶ</td><td class="gk">βορρᾶνες</td></tr>
+</tbody>
+</table>
+
+<p>Reading 2 uses precisely the dative <span class="gk">τῷ βορρᾷ</span>: the people of Thourioi <em>sacrifice to</em> the north wind – the recipient of a sacrifice always stands in the dative. The circumflex on <span class="gk">ᾷ</span> (long alpha + iota subscript) is the most recognizable face of this pattern: <span class="gk">-ᾷ</span> dative, <span class="gk">-ᾶν</span> accusative, <span class="gk">-ᾶ</span> genitive.</p>
+
+<h3><span class="gk">ὁ γραμματεύς, γραμματέως</span>: the Attic -εύς pattern in full</h3>
+
+<p>To meet <span class="gk">ὁ γραμματεῖς</span> (plural) is to knock on the door of the <strong>Attic -εύς</strong> pattern, kin of <span class="gk">βασιλεύς</span> from Lesson 2: compound stem <span class="gk">γραμματε-</span> + contracted endings. The &quot;busiest&quot; point of this pattern lies in the singular genitive <span class="gk">-έως</span> and accusative <span class="gk">-έα</span>, unlike the familiar o-group (<span class="gk">-ου, -ον</span>):</p>
+
+<table>
+<thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead>
+<tbody>
+<tr><td>Nominative</td><td class="gk">ὁ γραμματεύς</td><td class="gk">οἱ γραμματεῖς</td></tr>
+<tr><td>Genitive</td><td class="gk">τοῦ γραμματέως</td><td class="gk">τῶν γραμματέων</td></tr>
+<tr><td>Dative</td><td class="gk">τῷ γραμματεῖ</td><td class="gk">τοῖς γραμματεῦσι(ν)</td></tr>
+<tr><td>Accusative</td><td class="gk">τὸν γραμματέα</td><td class="gk">τοὺς γραμματέας</td></tr>
+<tr><td>Vocative</td><td class="gk">γραμματεῦ</td><td class="gk">γραμματεῖς</td></tr>
+</tbody>
+</table>
+
+<p>Reading 3 gives the job its ceremonial form: <span class="gk">ἀναγράψαι... τὸν γραμματέα τοῦ δήμου</span> &quot;let the secretary of the people inscribe (this decree)&quot; – the accusative <span class="gk">γραμματέα</span> is carved on the stone exactly so. Hellenistic Athenian inscriptions teem with titles of the same pattern: <span class="gk">ὁ ἀγωνοθέτης</span> &quot;contest supervisor&quot;, <span class="gk">ὁ ταμίας</span> &quot;treasurer&quot; (o-group!), <span class="gk">ὁ σωτήρ</span> &quot;savior&quot;. Remember the spirit of it: <strong>-εύς = &quot;a trade, an office&quot;</strong>: <span class="gk">βασιλεύς</span> king, <span class="gk">γραμματεύς</span> secretary, <span class="gk">ἱππεύς</span> cavalryman, <span class="gk">χαλκεύς</span> smith.</p>
+
+<div class="latin">
+<p><strong>Latin corner: <span class="gk">ναῦς</span> and <em>nāvis</em> – one ship across the ocean of languages.</strong> The two words are siblings from the common parent <em>*nāus-</em> &quot;ship&quot;: Greek pushed the vowel into <span class="gk">αυ</span> (<span class="gk">ναῦς</span>), Latin kept the long <em>ā</em> (<em>nāvis</em> – note that the Latin genitive <em>nāvis</em> is also exactly the shape of Homeric <span class="gk">νηός</span>!). From this one ship both sides launched whole fleets of vocabulary: Greek has <span class="gk">ὁ ναύτης</span> &quot;sailor&quot;, <span class="gk">ἡ ναυμαχία</span> &quot;sea-battle&quot;; Latin borrowed the Greek word outright as <em>nauta</em>, and English today speaks with both routes: <em>navy, naval, navigate</em> (the Latin route) and <em>nautical, nausea</em> (the Greek route – <span class="gk">ἡ ναυσία</span> &quot;seasickness&quot;: landsmen unaccustomed to the sea). And <span class="gk">βορρᾶς</span>? Latin calls the north wind <em>aquilo</em> or <em>boreas</em> – borrowing the Greek word <span class="gk">βορέας</span> whole: the Romans asked a Greek wind to blow for them.</p>
+</div>
+
+
+<h2 id="s3">3. The five-step reading method: from map to translation</h2>
+
+<p>Twenty-three lessons in, you have practiced unpacking sentences along several routes: four steps for clauses (Lessons 21, 22), four steps for mi-verbs (Lesson 23), step by step for participles (Lessons 19–20). The final lesson of level I gathers them into <strong>a single track</strong> for you to carry into Graecum II and use for life. The five steps below are not a rigid one-way procedure; they are a checklist that your hand will gradually condense into reflex.</p>
+
+<h3>The five steps</h3>
+<ol>
+<li><strong>Find the axis:</strong> scan the sentence and circle every finite verb. Greek does not need the subject up front; the pivot verb and any other finite verbs determine how many strands the sentence has. A sentence consists of exactly one main axis + branches.</li>
+<li><strong>Name the noun phrases:</strong> for each phrase around the axis, determine gender, number, case (the article and the ending are your two measuring hands). The dative often plays &quot;recipient&quot;; the genitive is &quot;of whom&quot;; the accusative &quot;takes the direct impact&quot;.</li>
+<li><strong>Peel the subordinate shells:</strong> every participle and infinitive is a &quot;leaf branch&quot; trailing after some subject – ask who its subject is (same case, same number?), and what relative time it draws (before/after/simultaneous with the axis?).</li>
+<li><strong>Match the syntax patterns:</strong> recognize the learned patterns – AcI, conditional, temporal, purpose, indirect clauses, the genitive absolute, petrified prepositional formulas – then assign each branch to its pattern.</li>
+<li><strong>Assemble and cross-check:</strong> build the English meaning, then try translating one stretch back: if your reverse translation would pick a different case or ending than the original, stop and reread from step 2.</li>
+</ol>
+
+<h3>Worked example: one sentence, five steps, not one word dropped</h3>
+
+<p>Take a sentence from today&#39;s Reading 1 (Xenophon tells how the mother of Kyros saves her son):</p>
+<p class="gk">ἡ δὲ μήτηρ ἐξαιτησαμένη αὐτὸν ἀποπέμπει πάλιν ἐπὶ τὴν ἀρχήν.</p>
+
+<p><strong>Step 1 (axis):</strong> there is exactly one finite verb: <span class="gk">ἀποπέμπει</span> (present indicative, 3sg) – &quot;(she) sends back&quot;. The axis carries the historic present (Lesson 12): Xenophon makes the past come alive. There is no separate pronoun subject – it hides inside the article of the nominative phrase <span class="gk">ἡ δὲ μήτηρ</span>.</p>
+<p><strong>Step 2 (noun phrases):</strong> (a) <span class="gk">ἡ δὲ μήτηρ</span>: feminine, singular, nominative – the axis&#39; subject; the little word <span class="gk">δὲ</span> turns the stage: the queen mother Parysatis just mentioned above. (b) <span class="gk">αὐτόν</span>: masculine, singular, accusative – &quot;him&quot;, namely Kyros, just arrested in the previous clause. (c) <span class="gk">ἐπὶ τὴν ἀρχήν</span>: preposition <span class="gk">ἐπί</span> + accusative – motion toward &quot;to, back to&quot;: <span class="gk">ἡ ἀρχή</span> is Kyros&#39; satrapy.</p>
+<p><strong>Step 3 (subordinate shells):</strong> <span class="gk">ἐξαιτησαμένη</span> is an aorist middle participle, feminine singular (the ending <span class="gk">-σαμένη</span> shows both) – its subject must be <span class="gk">ἡ μήτηρ</span>. Aorist: the action happens <em>before</em> the axis – &quot;after begging him back&quot;. <span class="gk">πάλιν</span> is the adverb &quot;back, again&quot;, and together with <span class="gk">ἐπί</span> + acc it packs the direction of motion.</p>
+<p><strong>Step 4 (patterns):</strong> one big pattern governs the sentence: the <strong>aorist circumstantial participle</strong> (Lesson 19) before the axis. Note also that <span class="gk">ἐξαιτέομαι</span> means &quot;to beg for oneself&quot; (<span class="gk">ἐξ-</span> + <span class="gk">αἰτέω</span>, middle: the benefit flows to the asker) – hence the accusative <span class="gk">αὐτόν</span> is the thing begged for.</p>
+<p><strong>Step 5 (assembly):</strong> &quot;The mother, after begging him back, sends him again to his province.&quot; Cross-check: to translate &quot;begging him back&quot; into Greek you would need the feminine aorist middle participle (<span class="gk">ἐξαιτησαμένη</span> ✓) and &quot;sends&quot; would have to be <span class="gk">ἀποπέμπει</span> with an accusative (<span class="gk">αὐτόν</span> ✓). No word dropped, no word extra.</p>
+
+<h3>The syntax map of a long passage</h3>
+<p>Continuous reading (many sentences) differs from single-sentence reading in only one respect: you must see the <em>tree</em>, not just the <em>branch</em>. For each passage, draw a three-layer map in your head:</p>
+<ul>
+<li><strong>Axis layer:</strong> the finite verbs form the backbone of the story – who does what, in the temporal order of the narrative.</li>
+<li><strong>Branch layer:</strong> participles and subordinate clauses hang off the axis, each branch pinned to one time marker (before/simultaneous/after) and one subject.</li>
+<li><strong>Connector layer:</strong> the small but steering particles (<span class="gk">δὲ, μέν, γάρ, οὖν, τε...καί</span>) are the lane-change signals of the highway: miss one and you drift into the wrong lane of the story.</li>
+</ul>
+<p>In section 12 (Exercises) you will be asked to draw exactly this map for a passage from the stone – the genuine work of an epigrapher.</p>
+
+
+<h2 id="s4">4. From <span class="gk">ψῆφος</span> to <span class="gk">ψήφισμα</span>: the anatomy of an honorific decree</h2>
+
+<p>Reading 3 today is a real resolution of the Athenian people, carved in stone. Before reading the stele, get acquainted with the <em>language of state</em> that the stone speaks – an administrative register so formulaic that you can &quot;unpack it without a dictionary for every word&quot;. Everything revolves around one word family you met in Lesson 20: the pebble <span class="gk">ἡ ψῆφος</span>.</p>
+
+<h3>The three-generation family of the pebble</h3>
+<table>
+<thead><tr><th>Word</th><th>Shape</th><th>Meaning</th><th>Example / note</th></tr></thead>
+<tbody>
+<tr><td class="gk">ἡ ψῆφος, -ου</td><td>a pebble; in the Athenian assembly, the &quot;voting pebble&quot;</td><td>a vote; in general: a small stone (Homer)</td><td>the parent of the whole family; learned in Lesson 20</td></tr>
+<tr><td class="gk">ψηφίζομαι</td><td>a middle-voice verb built on the &quot;statecraft&quot; pattern</td><td>to vote, to resolve by vote</td><td>canonical formula: <span class="gk">ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην</span> &quot;they voted that the wind be a citizen&quot; (Reading 2!)</td></tr>
+<tr><td class="gk">τὸ ψήφισμα, -τος</td><td>an action noun: the result of the vote</td><td>a decree, a resolution</td><td>the final product: the thing written onto the <span class="gk">στήλη</span> in Reading 3</td></tr>
+</tbody>
+</table>
+
+<p>The relationship runs exactly along the logic of state: <em>pebble</em> (the instrument) → <em>vote</em> (the act) → <em>decree</em> (the product). Meet any one of the three generations and you can summon the whole family – learning vocabulary by &quot;family tree&quot; instead of loose words.</p>
+
+<h3>Anatomy of a decree: six layers in ceremonial order</h3>
+<p>Not only Athens: Greek resolution texts from the Athenian democracy down to the Hellenistic age all follow one six-layer frame. Reading a stele = reading the frame first, the words second:</p>
+<ol>
+<li><strong>The gods line:</strong> <span class="gk">θεοί</span> (or <span class="gk">ἀγαθῇ τύχῃ</span> &quot;for good fortune&quot;) – an opening blessing.</li>
+<li><strong>The date:</strong> <span class="gk">ἐπὶ Ἡλιοδώρου ἄρχοντος</span> &quot;when Heliodoros was archon&quot; + prytany (council session) + Attic month – the Athenians dated by the archon in office.</li>
+<li><strong>The proposer:</strong> <span class="gk">Λύσιστρατος Φυλαρχίδου Οἰ̣ναῖος εἶπεν</span> &quot;Lysistratos son of Phylarchides, of the deme Oineus, said (proposed)&quot; – name + father&#39;s name + deme: the three-part identity card of an Athenian citizen.</li>
+<li><strong>The <span class="gk">ἐπειδὴ</span> clause (the reason):</strong> recounts the merits of the person being honored – why they deserve a reward. This is the longest and the easiest part to read: pure storytelling.</li>
+<li><strong>The resolution (<span class="gk">δεδόχθαι</span> + infinitives):</strong> the concrete decisions, one aorist infinitive each: <span class="gk">ἐπαινέσαι</span> &quot;(the council) praises&quot;, <span class="gk">στεφανῶσαι</span> &quot;crowns&quot;, <span class="gk">στῆσαι</span> &quot;sets up (a statue)&quot;, <span class="gk">ἀναγράψαι</span> &quot;inscribes (on stone)&quot;.</li>
+<li><strong>Execution orders:</strong> who pays (<span class="gk">μερίσαι τὸν ταμίαν</span> &quot;the treasurer shall allocate&quot;), where it is set up, how many copies are carved.</li>
+</ol>
+
+<h3><span class="gk">δεδόχθαι</span>: the heart of the decree</h3>
+<p>The word that switches the register from &quot;narrating&quot; to &quot;deciding&quot; is <span class="gk">δεδόχθαι τῶι δήμωι</span>: a perfect passive infinitive of <span class="gk">δοκέω</span> – literally &quot;it has been resolved for the people&quot;. Three points to unpack:</p>
+<ul>
+<li><strong>Perfect + passive:</strong> the decision is presented as a thing <em>already done</em> and <em>settled by</em> the assembly – the grammar itself expresses the constitution: the opinion (<span class="gk">τὸ δοκοῦν</span>) has become the resolution (<span class="gk">τὸ δεδογμένον</span>).</li>
+<li><strong>Infinitive:</strong> no personal ending – because the subject is the assembly, already present in <span class="gk">τῶι δήμωι</span>; every decision listed after shares that same subject.</li>
+<li><strong>Do not confuse with <span class="gk">δοκεῖ</span> &quot;it seems&quot;:</strong> the same verb, but in a decree <span class="gk">δεδόχθαι</span> is a technical term (see the confusable pairs in section 11). Latin translates it neatly: <em>placuit</em> &quot;(this) has been resolved&quot; – the same subjectless passive syntax.</li>
+</ul>
+
+<h3><span class="gk">ἕνεκα</span>: the preposition that &quot;stands after&quot;</h3>
+<p>One small particle that is hard to dodge: <span class="gk">ἕνεκα</span> &quot;for the sake of, for the benefit of&quot; always takes the genitive, and usually <strong>stands after</strong> the noun naming the reason: <span class="gk">εὐνοίας ἕνεκα</span> &quot;for the sake of goodwill&quot; (Reading 3), <span class="gk">τοῦ παιδὸς ἕνεκα</span> &quot;for the sake of the child&quot;. Beginners often translate it inside-out and wonder why the word for &quot;for the sake of&quot; comes last. The principle: treat <span class="gk">ἕνεκα</span> as a <em>postposition</em> – it hooks backward to the noun in front of it. Latin has no direct equivalent (you must use <em>grātiā</em>, also postposed: <em>amicī grātiā</em> &quot;for a friend&#39;s sake&quot;) – two grammars, one habit.</p>
+
+<div class="tipp">
+<p><strong>Tipp for the fast reading of resolution texts:</strong> when you meet a Greek stele without time for a dictionary, (1) scan for <span class="gk">ἐπὶ</span> + a genitive name to find the archon (the approximate year), (2) scan for <span class="gk">εἶπεν</span> to find the proposer, (3) scan for <span class="gk">δεδόχθαι</span> – from there on it is the &quot;administrative conclusion&quot;, (4) every aorist infinitive after it = one decision. These four markers are enough to sketch the entire content of a decree you have never read.</p>
+</div>
+
+
+<h2 id="s5">5. Reading inscriptions: four epigraphic conventions and the IG II³ numbering</h2>
+
+<p>Reading 3 opens a class of text that the previous twenty-three lessons never touched: <strong>real letters on real stone</strong>. Stone cracks, wears, loses corners; later hands add and erase. The science of inscriptions (epigraphy) therefore has its own editorial conventions – and remarkably, all four of the most important ones appear in today&#39;s stele. Learn these four marks and you can read nearly every published inscription in a textbook.</p>
+
+<h3>The four conventions</h3>
+<table>
+<thead><tr><th>Convention</th><th>On the page</th><th>Meaning</th><th>Example in today&#39;s stele</th></tr></thead>
+<tbody>
+<tr><td>Square brackets <span class="gk">[ ]</span></td><td><span class="gk">τὸ[ν] Ἀθηναίων, τῶι δήμω[ι]</span></td><td>letters <em>no longer on the stone</em> (chipped, lost), restored by the editor from grammar and parallel texts</td><td>nearly every Attic stele has some; the fewer restorations, the more trustworthy the text</td></tr>
+<tr><td>Underdot</td><td><span class="gk">Οἰ̣ναῖος, δι̣αμένειν</span></td><td>a letter <em>still legible but worn or uncertain</em> – the editor records it with a small dot beneath the letter</td><td>the proposer&#39;s deme name and one mid-text vowel: readable, but the stone is worn</td></tr>
+<tr><td>Blank space (<em>vacat</em>)</td><td>after the decision section the stele leaves a stretch of blank stone</td><td>an <em>intentional</em> gap: separating parts of the text like a blank line in a modern document</td><td>recorded in the edition as <em>vacat</em> with the length measured in meters</td></tr>
+<tr><td>Iota adscript</td><td><span class="gk">τῶι δήμωι, χρυσῶι, ἐμ παντὶ καιρῶι</span></td><td>the stone-cutter writes the iota <em>in full</em> after the long vowel (ᾳ written as αι, separately), not lowered beneath as in modern printed texts (ᾳ subscript)</td><td>iota subscript is merely a modern typographic fashion; on the stone the iota stands on the line like any other letter</td></tr>
+</tbody>
+</table>
+
+<div class="achtung">
+<p><strong>Achtung: adscript is the &quot;real writing&quot;, subscript is a &quot;print fashion&quot;.</strong> In every earlier lesson you knew <span class="gk">τῷ δήμῳ</span> (iota subscript). On the stele the same word is written <span class="gk">τῶι δήμωι</span>. The reading is exactly the same; only the writing habit differs. So the <span class="gk">καιρῶι</span> of the stele is precisely the <span class="gk">καιρῷ</span> you have been reading for twenty lessons. Conversely, do not rush to call <span class="gk">τῶι</span> a &quot;misspelling&quot; when copying the stele into an exercise: remember the two principles: (1) the inscription itself keeps the adscript, (2) when converting to literary spelling use the subscript.</p>
+</div>
+
+<h3>Before labial consonants: <span class="gk">ἐμ</span>, not <span class="gk">ἐν</span></h3>
+<p>Today&#39;s stele contains two grammatical curiosities. One: <span class="gk">ἐμ παντὶ καιρῶι</span> &quot;at every moment&quot; – why does <span class="gk">ἐν</span> turn into <span class="gk">ἐμ</span>? Two: <span class="gk">ἐγ Κρήτει</span> &quot;in Crete&quot; – why <span class="gk">ἐγ</span>? This is a phenomenon of <strong>spoken assimilation</strong> faithfully recorded on the stone: <span class="gk">ἐν</span> borrows the lips of the word that follows: before <span class="gk">π, β, φ, μ</span> → <span class="gk">ἐμ</span>; before <span class="gk">κ, γ, χ</span> → <span class="gk">ἐγ</span> (the stone spells the way the mouth pronounces). Printed literature usually &quot;planes&quot; this back down to <span class="gk">ἐν</span>; the stele records the spoken form. These two little words are worth remembering because they are living evidence: <em>the Greeks of old read aloud exactly like this, and the stone wrote it down</em>.</p>
+
+<h3>What does the number IG II³ mean?</h3>
+<p>Today&#39;s stele carries three kinds of identity numbers:</p>
+<ul>
+<li><strong>IG II² 844:</strong> the number in <em>Inscriptiones Graecae</em> volume II, second edition (Kirchner, 1913) – the classic collection of Attic stones; all older books cite by this number.</li>
+<li><strong>IG II³ 1137:</strong> the number in the third edition of volume II, part III, appearing since 2012 – every Attic stone is being renumbered. The two numbers refer to <em>the same stone</em>: old books say 844, new books say 1137. The lesson for citation: always check both numbers.</li>
+<li><strong>PHI 347432:</strong> the number in the PHI (Packard Humanities Institute) electronic inscription bank – where you can read the text free online; AIO (Attic Inscriptions Online) adds photographs of the real stele and English translations.</li>
+</ul>
+
+<div class="tipp">
+<p><strong>Tipp on stoichedon lines:</strong> a stele does not write like a book: the cutter divides <em>columns</em>, each line runs the full width of the stone before dropping to the next, sometimes even splitting a word across lines. The text of Reading 3 has rejoined the split words and dropped the line numbers (1, 5, 10…) so that the text flows. When you look up a stele on PHI or AIO, use the numbered lines as landmarks.</p>
+</div>
+
+
+<h2 id="reading1">6. Reading 1: Xenophon, Anabasis 1,1 (the younger son who craved the throne)</h2>
+
+<div class="info">
+<p><strong>Text – Xenophon, <em>Anabasis</em> 1,1 (the opening):</strong> The Anabasis is &quot;the march up-country&quot; that posterity calls simply &quot;the Ten Thousand&quot;: an army of Greeks serving the Persian prince Kyros, and, after their commander died, fighting their way home. The problem of the whole book lies in the very first sentence of the first chapter: Kyros, the younger brother of King Artaxerxes by the same mother, wants his brother&#39;s throne. Today&#39;s three blocks unpack that opening: block 1 is a <strong>simplification prepared by this project</strong> from 1,1,1–2 (what changed from the original is listed in the table below); blocks 2 and 3 are the <strong>original wording</strong> of 1,1,3–4 and 1,1,6, checked letter by letter against the Marchant text on the Perseus Digital Library (public domain). Display normalization (differs from the source, read as printed): the &quot;:&quot; of the source edition is printed as &quot;·&quot; between clauses and &quot;.&quot; at sentence end; elision marks normalized to ʼ; no space before punctuation.</p>
+</div>
+
+<h3>Block 1 (simplified from 1,1,1–2): two princes, one throne</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">1</span> Δαρεῖος ὁ βασιλεὺς καὶ Παρύσατις εἶχον παῖδας δύο· πρεσβύτερος μὲν ἦν Ἀρταξέρξης, νεώτερος δὲ Κῦρος. <span class="sn">2</span> ἐπεὶ δὲ Δαρεῖος ἠσθένει, ἐβούλετο τοὺς παῖδας ἀμφοτέρους παρεῖναι. <span class="sn">3</span> ὁ μὲν οὖν Ἀρταξέρξης παρὼν ἐτύγχανεν· Κῦρον δὲ ὁ πατὴρ μεταπέμπεται ἀπὸ τῆς ἀρχῆς, ἧς αὐτὸν σατράπην ἐποίησε. <span class="sn">4</span> ὁ δὲ Κῦρος ἀνέβη λαβὼν ὡς φίλον Τισσαφέρνην καὶ ὁπλίτας τῶν Ἑλλήνων τριακοσίους.</p>
+
+<p><strong>Table of simplifications (after reading block 1, check against this):</strong></p>
+<table>
+<thead><tr><th>Original (1,1,1–2)</th><th>Simplified</th><th>Why the change</th></tr></thead>
+<tbody>
+<tr><td class="gk">Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο</td><td class="gk">Δαρεῖος ὁ βασιλεὺς καὶ Παρύσατις εἶχον παῖδας δύο</td><td>a genitive naming the parents (<span class="gk">Δαρείου</span> &quot;of Darius&quot;) + <span class="gk">γίγνομαι</span> &quot;are born&quot; is a more indirect pattern; replaced with a nominative + a familiar verb of possession</td></tr>
+<tr><td class="gk">ὑπώπτευε τελευτὴν τοῦ βίου</td><td>(cut)</td><td>the idiom &quot;suspected the end of his life&quot; – a beautiful Xenophontic touch but secondary; keeping <span class="gk">ἠσθένει</span> &quot;fell ill&quot; as the single milestone</td></tr>
+<tr><td class="gk">ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι</td><td class="gk">ἐβούλετο τοὺς παῖδας ἀμφοτέρους παρεῖναι</td><td>the dual number (<span class="gk">τὼ παῖδε</span> &quot;both children&quot;) – the plural is easier to catch on a first reading</td></tr>
+<tr><td class="gk">καὶ στρατηγὸν δὲ αὐτὸν ἀπέδειξε πάντων ὅσοι ἐς Καστωλοῦ πεδίον ἁθροίζονται</td><td>(cut)</td><td>the defining clause about the office &quot;commander of all who muster into the plain of Kastolos&quot; – many proper names, saved for a later full-text reading</td></tr>
+<tr><td class="gk">ἀναβαίνει οὖν ὁ Κῦρος</td><td class="gk">ὁ δὲ Κῦρος ἀνέβη</td><td>the historic present (Lesson 12) turned into an aorist with <span class="gk">δὲ</span> added to smooth the narrative flow – a display choice, not a grammar fix</td></tr>
+<tr><td class="gk">ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον</td><td>(cut)</td><td>the name of the commander of the three hundred – a secondary detail</td></tr>
+</tbody>
+</table>
+
+<h3>Block 2 (original 1,1,3–4): slander, arrest, a mother&#39;s rescue, and one great design</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">5</span> ἐπεὶ δὲ ἐτελεύτησε Δαρεῖος καὶ κατέστη εἰς τὴν βασιλείαν Ἀρταξέρξης, Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ. <span class="sn">6</span> ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν· ἡ δὲ μήτηρ ἐξαιτησαμένη αὐτὸν ἀποπέμπει πάλιν ἐπὶ τὴν ἀρχήν. <span class="sn">7</span> ὁ δʼ ὡς ἀπῆλθε κινδυνεύσας καὶ ἀτιμασθείς, βουλεύεται ὅπως μήποτε ἔτι ἔσται ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν δύνηται, βασιλεύσει ἀντʼ ἐκείνου. <span class="sn">8</span> Παρύσατις μὲν δὴ ἡ μήτηρ ὑπῆρχε τῷ Κύρῳ, φιλοῦσα αὐτὸν μᾶλλον ἢ τὸν βασιλεύοντα Ἀρταξέρξην.</p>
+
+<h3>Block 3 (original 1,1,6): gathering an army in silence</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">9</span> τὴν δὲ Ἑλληνικὴν δύναμιν ἥθροιζεν ὡς μάλιστα ἐδύνατο ἐπικρυπτόμενος, ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα. <span class="sn">10</span> ὧδε οὖν ἐποιεῖτο τὴν συλλογήν. <span class="sn">11</span> ὁπόσας εἶχε φυλακὰς ἐν ταῖς πόλεσι παρήγγειλε τοῖς φρουράρχοις ἑκάστοις λαμβάνειν ἄνδρας Πελοποννησίους ὅτι πλείστους καὶ βελτίστους, ὡς ἐπιβουλεύοντος Τισσαφέρνους ταῖς πόλεσι. <span class="sn">12</span> καὶ γὰρ ἦσαν αἱ Ἰωνικαὶ πόλεις Τισσαφέρνους τὸ ἀρχαῖον ἐκ βασιλέως δεδομέναι, τότε δὲ ἀφειστήκεσαν πρὸς Κῦρον πᾶσαι πλὴν Μιλήτου·</p>
+<p><em>The original continues into §7 (the affair of Miletos); we stop here to cross over to Reading 2.</em></p>
+
+<div class="tipp">
+<p><strong>The three reading steps (Reading 1)</strong> – work through them in order before scrolling down to the <strong>Reference translation</strong>; the answers appear only when printed, for checking. The sentences are numbered continuously across the three blocks: block 1 is C1–C4, block 2 is C5–C8, block 3 is C9–C12.</p>
+<ol>
+<li><strong>Step 1 – Formal observation:</strong> (a) C5 contains exactly one optative – <span class="gk">ἐπιβουλεύοι</span> – which pattern of Lesson 17 does it stand in, and who is the subject being denounced? (b) The pair <span class="gk">ὡς ἀποκτενῶν</span> (C6) and <span class="gk">ὡς ἐπιβουλεύοντος Τισσαφέρνους</span> (C11): one side a case-agreeing participle, the other a genitive – how do the two &quot;as if / on the alleged ground that&quot; patterns (Lesson 20) differ in their subject? (c) C12: <span class="gk">ἀφειστήκεσαν</span> carries an augment <em>and</em> a reduplication – is it a perfect, or one of the &quot;fourth tenses&quot; listed in Table 2, row 1?</li>
+<li><strong>Step 2 – Meaning and structure:</strong> draw a table of the story&#39;s three rings: family (C1–C4: who bore the two princes, who fell ill, who summoned whom, who traveled with whom), politics (C5–C8: who slandered, who believed, who rescued, who plotted), army-gathering (C9–C12: why the secrecy, whom he recruited, which cities followed). Then: (a) what role do the two balance-beams <span class="gk">ἐπεὶ δὲ</span> opening C2 and C5 play in the story&#39;s flow? (b) the three participle clusters <span class="gk">λαβὼν</span> (C4), <span class="gk">ἐπικρυπτόμενος</span> (C9), <span class="gk">κινδυνεύσας καὶ ἀτιμασθείς</span> (C7) – whom does each describe? (c) block 2 closes with whom, and block 3 widens into what?</li>
+<li><strong>Step 3 – Discussion and connection:</strong> these are the four opening sentences of the whole Anabasis: one family, one throne, one silent army-gathering. As you read: Xenophon narrates without judging – which sentence shows that the mother loves her younger son more, and which shows that the king believed the slander? Compare the tone of Anabasis 3,1 read in Lesson 22: the same author, the same book – where do the two storytelling registers differ?</li>
+</ol>
+</div>
+
+<h3>Reference translation</h3>
+<p><em>Block 1:</em> &quot;King Darius and Parysatis had two children; the elder was Artaxerxes, the younger Kyros. When Darius fell ill, he wished both sons to be present. Artaxerxes happened to be at hand; Kyros the father summoned back from his province, where he had appointed him satrap. Kyros set out, taking Tissaphernes with him as a friend, and three hundred Greek hoplites.&quot;</p>
+<p><em>Block 2:</em> &quot;When Darius died and Artaxerxes came to the throne, Tissaphernes slandered Kyros to his brother, saying that he was plotting against him. The king believed it and arrested Kyros intending to kill him; but his mother, having begged him back, sends him again to his province. Having departed in danger and disgrace, Kyros plots how never again to be subject to his brother, but, if he can, to reign in his place. Parysatis, the mother, was devoted to Kyros: she loved him more than the reigning King Artaxerxes.&quot;</p>
+<p><em>Block 3:</em> &quot;The Greek force he gathered, as many as he could, concealing it, so as to catch the king as unprepared as possible. This was how he made his levy. To every garrison he kept in the cities he gave orders to the garrison commanders to take Peloponnesian men, as many and as good as possible, on the ground that Tissaphernes was plotting against the cities. For the Ionian cities had of old been granted to Tissaphernes by the king, but had by then all revolted to Kyros except Miletos…&quot;</p>
+
+<h3>Phrase-by-phrase analysis (read after your own attempt)</h3>
+<ul>
+<li><strong><span class="gk">ἐπειδὴ δὲ ἐτελεύτησε Δαρεῖος</span> (block 2):</strong> the one-way temporal clause of Lesson 22: <span class="gk">ἐπεί</span> + aorist = &quot;after / when&quot;. <span class="gk">ἐτελεύτησε</span> is the aorist active of <span class="gk">τελευτάω</span> &quot;reach the end, pass away&quot; – today&#39;s vocabulary word; historians like it for kings as a respectful way of saying &quot;he died&quot;.</li>
+<li><strong><span class="gk">κατέστη εἰς τὴν βασιλείαν Ἀρταξέρξης</span> (block 2):</strong> <span class="gk">καθίστημι</span> (a child of <span class="gk">ἵστημι</span> – Lesson 23!) in the aorist: &quot;was established, was brought to&quot;; <span class="gk">ἡ βασιλεία</span> is both &quot;kingship&quot; and &quot;kingdom&quot; – today&#39;s vocabulary word. With <span class="gk">εἰς</span> + acc: motion &quot;into the office&quot;.</li>
+<li><strong><span class="gk">Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ</span> (block 2):</strong> <span class="gk">διαβάλλω</span> is today&#39;s vocab: &quot;throw (<span class="gk">ἐμβάλλω</span> – <span class="gk">δια-</span>) across between two parties&quot; = slander; per the Lesson 17 pattern, <span class="gk">ὡς</span> + optative reports the indirect claim &quot;that he was plotting&quot; – the subject of <span class="gk">ἐπιβουλεύοι</span> is Kyros (already named in the preceding <span class="gk">τὸν Κῦρον</span>), while <span class="gk">αὐτῷ</span> &quot;against him&quot; is the king – indirect speech manages its subjects by substitution.</li>
+<li><strong><span class="gk">ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν</span> (block 2):</strong> <span class="gk">συλλαμβάνω</span> = <span class="gk">συν</span> + <span class="gk">λαμβάνω</span> &quot;seize, arrest&quot; (today&#39;s vocab); <span class="gk">ὡς ἀποκτενῶν</span> is a future participle of purpose: &quot;in order (afterwards) to kill him&quot; – do not translate &quot;as a killer&quot;; the Lesson 19 pattern of the purposive participle. The subject of the participle: the king.</li>
+<li><strong><span class="gk">ἡ δὲ μήτηρ ἐξαιτησαμένη αὐτὸν ἀποπέμπει πάλιν ἐπὶ τὴν ἀρχήν</span> (block 2):</strong> precisely the worked example of section 3 – now you can unpack it in one pass.</li>
+<li><strong><span class="gk">ὁ δʼ ὡς ἀπῆλθε κινδυνεύσας καὶ ἀτιμασθείς, βουλεύεται...</span> (block 2):</strong> <span class="gk">ὡς</span> + indicative here is temporal <span class="gk">ὡς</span>: &quot;when he had departed…&quot;; the two aorist participles passive/active (<span class="gk">ἀτιμασθείς</span> passive: &quot;having been dishonored&quot;) explain the circumstances of the departure. <span class="gk">βουλεύεται ὅπως μήποτε ἔτι ἔσται...</span> – a <span class="gk">ὅπως</span> purpose clause with the future-periphrastic subjunctive (<span class="gk">ἔσται</span>), the Lesson 16 pattern.</li>
+<li><strong><span class="gk">ἀλλά, ἢν δύνηται, βασιλεύσει ἀντʼ ἐκείνου</span> (block 2):</strong> the future conditional of Lesson 21: <span class="gk">ἢν (= ἐάν) + δύνηται</span> (subjunctive of <span class="gk">δύναμαι</span>, Lesson 6) + the future <span class="gk">βασιλεύσει</span>. <span class="gk">ἀντʼ ἐκείνου</span>: elision before a vowel (dissected in section 11); <span class="gk">ἀντί</span> + genitive = &quot;in his stead&quot;.</li>
+<li><strong><span class="gk">τὴν δὲ Ἑλληνικὴν δύναμιν ἥθροιζεν... ἐπικρυπτόμενος</span> (block 3):</strong> the imperfect <span class="gk">ἥθροιζεν</span> (&quot;he kept gathering, bit by bit&quot;) + a tenacious middle participle: &quot;so as to remain hidden&quot;. The very first sentence flashes a purpose structure before your eyes: <span class="gk">ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα</span> &quot;so as to catch the king in the least prepared state&quot; – <span class="gk">ὅπως</span> + optative (after the historic <span class="gk">ὡς</span> of intention), exactly the Lesson 16–17 pattern.</li>
+<li><strong><span class="gk">παρήγγειλε τοῖς φρουράρχοις ἑκάστοις λαμβάνειν ἄνδρας</span> (block 3):</strong> a command verb + double AcI (Lesson 18): <span class="gk">παρήγγειλε [τοῖς φρουράρχοις] [ἄνδρας λαμβάνειν]</span> &quot;he instructed the garrison commanders to take men&quot;. <span class="gk">ὅτι πλείστους καὶ βελτίστους</span> – &quot;that (they take) as many and as good as possible&quot;: a content clause after the command verb.</li>
+<li><strong><span class="gk">ὡς ἐπιβουλεύοντος Τισσαφέρνους</span> (block 3):</strong> compare with block 2: this is <span class="gk">ὡς</span> + genitive participle – &quot;on the alleged ground that Tissaphernes was plotting&quot;: the participle&#39;s subject (Tissaphernes) stands in the genitive because of the &quot;alleged reason&quot; pattern (Lesson 20); in block 2 the optative after <span class="gk">ὡς</span> is reported slander. The same <span class="gk">ὡς</span>, three functions on one page: the structure that follows decides the function.</li>
+<li><strong><span class="gk">ἀφειστήκεσαν</span> (block 3):</strong> augment <span class="gk">ἀφ(ε)-</span> + reduplication <span class="gk">ι</span> + the perfect stem <span class="gk">-στηκ-</span> + the ending <span class="gk">-εσαν</span>: the <strong>pluperfect</strong> (Table 2, row 1; the Lesson 22 debt) of <span class="gk">ἀφίστημι</span> – &quot;the cities had (already) revolted (beforehand)&quot;. Four pieces make one written shape: the answer to the question was available before the translation.</li>
+</ul>
+
+
+<div class="answer"><div class="loesung">
+<h4>Answers to the three reading steps – Reading 1 (print to check)</h4>
+<p><strong>Step 1 – Formal observation.</strong></p>
+<ul>
+<li>(a) <span class="gk">ἐπιβουλεύοι</span> is an optative inside a reported accusation: <span class="gk">διαβάλλει</span> (present) + <span class="gk">ὡς</span> + optative, the Lesson 17 pattern – the denounced subject is Kyros: Tissaphernes tells the king that &quot;he is plotting against him&quot;.</li>
+<li>(b) <span class="gk">ὡς ἀποκτενῶν</span> (C6): a purposive participle, attached to <span class="gk">Κῦρον</span>: &quot;arresting Kyros in order to kill him&quot;; the participle&#39;s subject is the man doing the arresting. Whereas <span class="gk">ὡς ἐπιβουλεύοντος Τισσαφέρνους</span> (C11): genitive, the reason standing first: &quot;on the ground that Tissaphernes was plotting against the cities&quot; – the subject in the genitive, detached from the sentence&#39;s main verb.</li>
+<li>(c) <span class="gk">ἀφειστήκεσαν</span>: augment + reduplication = pluperfect (the &quot;fourth tense&quot; of Table 2, row 1): the Ionian cities belonged to Tissaphernes, but at narrative time &quot;had (already) revolted to Kyros&quot; – one step ahead of the reader&#39;s eye, exactly the sentence&#39;s narrative rhythm.</li>
+</ul>
+<p><strong>Step 2 – Meaning and structure.</strong></p>
+<ul>
+<li>Three rings: family C1–C4 (two princes, the father&#39;s illness, summoning the younger son to the satrapy), politics C5–C8 (slander, arrest, the mother&#39;s ransom, the plot for the throne), army-gathering C9–C12 (secrecy, recruiting Peloponnesians, the Ionian cities following).</li>
+<li>The two <span class="gk">ἐπεὶ δέ</span> phrases are the hinges: C2 &quot;when the father fell ill&quot; and C5 &quot;when the father died&quot; – each one a step up the crisis ladder; C9 opens with <span class="gk">τὴν δὲ</span> pivoting to the instruments.</li>
+<li>Three participle clusters: <span class="gk">λαβὼν ὡς φίλον Τισσαφέρνην</span> (C4, Kyros on the road to court), <span class="gk">ἐπικρυπτόμενος</span> (C9, Kyros gathering the army), <span class="gk">κινδυνεύσας καὶ ἀτιμασθείς</span> (C7, Kyros escaped from death) – all three paint the same man.</li>
+<li>Block 2 closes with the mother Parysatis (<span class="gk">φιλοῦσα αὐτὸν μᾶλλον</span>, C8); block 3 widens to the Ionian cities: the family affair of one house becomes an international affair.</li>
+</ul>
+<p><strong>Step 3 – discussion pointers.</strong> There are no right/wrong answers. C8 speaks of love, C5–C6 speak of accusation: the historian passes no verdict on who was right; the reader watches the throne turn a family into a conspiracy. Compare Anabasis 3,1 (Lesson 22): there an insider narrates the desperate night, here an outside narrator opens the whole book – the same technique of stacking clauses after <span class="gk">ἐπεὶ</span>, two utterly different focal lengths.</p>
+</div></div>
+
+<h2 id="reading2">7. Reading 2: Aelianus, Varia historia 12,61 (the wind that received citizenship)</h2>
+
+<div class="info">
+<p><strong>Text – Aelianus (Aelian), <em>Varia historia</em> (Ποικίλη ἱστορία) 12,61:</strong> Aelianus, an Atticist essayist of the 2nd–3rd century AD, compiled a magazine of curious facts about the ancient world; §61 tells of the strangest honorary citizen in history: <em>the north wind</em>. Background you need first: at Athens the north wind Boreas was &quot;the nation&#39;s son-in-law&quot; – the god carried off Oreithyia, daughter of the Athenian king Erechtheus, as his wife; and according to Herodotos (7,189), it was Boreas who smashed the Persian fleet off Cape Sepias &quot;to repay&quot; his wife&#39;s family. Herodotos reports that the Athenians believed this; Aelianus pushes the story one step further into comedy: the people of Thourioi (in Italy, founded by Athens) were once attacked by the tyrant Dionysios of Syracuse, and when the north wind wrecked his fleet, they enrolled the wind as a citizen – with a house, a plot of land, and an annual sacrifice. Pausanias even adds the people of Megalopolis. The text follows the Hercher edition (Teubner 1866, public domain; via Gadsden Classics and poesialatina), the whole of §61, with spacing before punctuation normalized and elision marks as ʼ.</p>
+</div>
+
+<h3>Quick gloss (read before you begin)</h3>
+<table>
+<thead><tr><th>Word</th><th>Meaning</th><th>Quick note</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">ἐπέπλει</span></td><td>sailed against (to attack)</td><td>imperfect of <span class="gk">ἐπιπλέω</span> (a vowel-contract verb, Lesson 12): &quot;he was sailing against&quot; – the act that opens a war</td></tr>
+<tr><td><span class="gk">πεπληρωμένας</span></td><td>(ships) loaded full</td><td>perfect passive participle of <span class="gk">πίμπλημι</span> &quot;fill to the brim&quot; – the Lesson 23 mi-verb! <span class="gk">πι-πληρ-ο-</span> is exactly the doubling pattern of <span class="gk">δί-δω-μι</span></td></tr>
+<tr><td><span class="gk">ἀντιπνεύσας</span></td><td>(after) blowing back against</td><td>aorist active participle of <span class="gk">ἀντιπνέω</span>; <span class="gk">πνέω</span> &quot;blow&quot;: kin of <span class="gk">ἄνεμος</span> (in the sentence!) and of <em>pneuma</em></td></tr>
+<tr><td><span class="gk">τὰ σκάφη</span></td><td>the hulls, the vessels</td><td>neuter plural (<span class="gk">τὸ σκάφος</span> &quot;hull, trough&quot;): literally &quot;the thing dug out&quot; – from <span class="gk">σκάπτω</span> &quot;dig&quot;</td></tr>
+<tr><td><span class="gk">ἠφάνισεν</span></td><td>wiped out, annihilated</td><td>aorist of <span class="gk">ἀφανίζω</span>; <span class="gk">ἀφανής</span> &quot;no longer visible&quot;: used of disasters and of bankruptcies alike</td></tr>
+<tr><td><span class="gk">ἔθυσαν</span></td><td>sacrificed</td><td>aorist of <span class="gk">θύω</span> &quot;sacrifice to a god&quot; (Lesson 22): the backbone of every human–divine relationship</td></tr>
+<tr><td><span class="gk">ἀπεκλήρωσαν</span></td><td>allotted (him) a plot</td><td>aorist of <span class="gk">ἀποκληρόω</span>, built on <span class="gk">ὁ κλῆρος</span> &quot;the allotted portion&quot; (Lesson 8) – as if the wind received a land-plot like any other citizen</td></tr>
+<tr><td><span class="gk">ἐπετέλουν</span></td><td>celebrated in full</td><td>imperfect of <span class="gk">ἐπετελέω</span> &quot;bring to completion&quot; (<span class="gk">τελευτ-</span> shares a root with today&#39;s vocab word <span class="gk">τελευτάω</span>): they celebrated his rites <em>every year</em></td></tr>
+<tr><td><span class="gk">ὁ κηδεστής, -οῦ</span></td><td>kin by marriage</td><td><span class="gk">ὁ κηδεστής</span> = &quot;a relative by marriage&quot;: marriage creates obligations of support – this is the title Athens gave Boreas, husband of Oreithyia</td></tr>
+<tr><td><span class="gk">ἐπέγραψαν</span></td><td>inscribed, enrolled</td><td>aorist of <span class="gk">ἐπιγράφω</span> &quot;write upon&quot;: the very word of the stone inscription (section 8 today) – <em>γράφω</em> is kin to <span class="gk">γραμματεύς</span></td></tr>
+</tbody>
+</table>
+
+<h3>Text (the whole of §61)</h3>
+<p><strong>Block 1 (the wind&#39;s lever):</strong></p>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">1</span> Θουρίοις ἐπέπλει Διονύσιος, καὶ τριακοσίας ἦγεν ἐπʼ αὐτοὺς ναῦς ὁπλιτῶν πεπληρωμένας· βορρᾶς δὲ ἀντιπνεύσας τὰ σκάφη συνέτριψε, καὶ τὴν δύναμιν αὐτοῦ τὴν ναυτικὴν ἠφάνισεν.</p>
+<p><strong>Block 2 (the &quot;citizenship package&quot; with house and land):</strong></p>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">2</span> ἐκ δὴ τούτων οἱ Θούριοι τῷ βορρᾷ ἔθυσαν, καὶ ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην, καὶ οἰκίαν αὐτῷ καὶ κλῆρον ἀπεκλήρωσαν, καὶ καθʼ ἕκαστον ἔτος ἐπετέλουν αὐτῷ. <span class="sn">3</span> οὔκουν Ἀθηναῖοι μόνοι κηδεστὴν αὐτὸν ἐνόμιζον, ἀλλὰ καὶ Θούριοι εὐεργέτην αὐτὸν ἐπέγραψαν. <span class="sn">4</span> Παυσανίας δέ φησιν ὅτι καὶ Μεγαλοπολῖται.</p>
+
+<div class="tipp">
+<p><strong>The three reading steps (Reading 2)</strong> – work through them in order before scrolling down to the <strong>Reference translation</strong>; the answers appear only when printed, for checking. The text is short: block 1 is C1 (the wind&#39;s lever), block 2 is C2–C4 (the citizenship package with house and land).</p>
+<ol>
+<li><strong>Step 1 – Formal observation:</strong> (a) C1: which role does <span class="gk">ναῦς</span> hold today – nominative singular or accusative plural (check with the achtung in section 2)? (b) C2: <span class="gk">ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην</span> is the AcI pattern after a resolution verb – in Reading 3, with which verb does the same pattern recur? (c) C2–C4 contain only past-tense verbs: collect them and name each tense correctly (<span class="gk">ἔθυσαν, ἐψηφίσαντο, ἀπεκλήρωσαν, ἐπετέλουν, ἐνόμιζον, ἐπέγραψαν</span>).</li>
+<li><strong>Step 2 – Meaning and structure:</strong> draw the sequence of ceremonies in sentence order: sacrifice – resolution – house and land grant – annual rite – enrollment. Then: (a) <span class="gk">βορρᾶς</span> in C1 and <span class="gk">βορρᾷ</span> in C2: one wind, which two roles? (b) what is the ship-smashing instrument in C1 (<span class="gk">τὰ σκάφη συνέτριψε</span>), and where is the ship count? (c) the cast keeps widening: the Thourioians (C2), the Athenians (C3), the <span class="gk">Μεγαλοπολῖται</span> (C4): is this story told as one city&#39;s private affair, or as a story on the move?</li>
+<li><strong>Step 3 – Discussion and connection:</strong> granting citizenship to a wind: solemn or funny? Set it beside Reading 3: the Thourioians regularize a source of damage, the Athenian stele honors a money-lender – how do the two communities handle &quot;gratitude&quot; and &quot;debt&quot;? And beside the Lesson 23 text II: telling stories about the gods sitcom-style is entertainment, while this is real ritual – where does the boundary lie?</li>
+</ol>
+</div>
+
+<h3>Reference translation</h3>
+<p><em>Block 1:</em> &quot;Dionysios sailed against Thourioi, and led against them three hundred ships loaded with hoplites; but the north wind, blowing back against him, smashed the vessels, and wiped out his naval power.&quot;</p>
+<p><em>Block 2:</em> &quot;From that time the Thourioians sacrificed to the north wind, voted that the wind be a citizen, allotted him a house and a plot of land, and celebrated his rites every year. So the Athenians were not the only ones who reckoned him a kinsman by marriage: the Thourioians also inscribed him as a benefactor. Pausanias says that the people of Megalopolis did so as well.&quot;</p>
+
+<h3>Phrase-by-phrase analysis (read after your own attempt)</h3>
+<ul>
+<li><strong><span class="gk">Θουρίοις ἐπέπλει Διονύσιος</span> (block 1):</strong> <span class="gk">ἐπιπλέω</span> is a vowel-contract verb (Lesson 12): the imperfect <span class="gk">ἐπέπλει</span> paints the scene in progress; <span class="gk">Θουρίοις</span>, dative plural = &quot;sailed against the Thourioians&quot; – in Greek, war at sea is &quot;sailing <em>against</em> someone&quot; (dative of hostility).</li>
+<li><strong><span class="gk">τριακοσίας ἦγεν ἐπʼ αὐτοὺς ναῦς ὁπλιτῶν πεπληρωμένας</span> (block 1):</strong> a chain of feminine accusative plural agreement: <span class="gk">τριακοσίας (ναῦς) πεπληρωμένας</span> – numeral, noun, participle all in the same ending; this is precisely what exposes <span class="gk">ναῦς</span> as accusative plural (section 2). <span class="gk">ὁπλιτῶν</span> is a genitive coloring the whole phrase: &quot;ships-of-hoplites&quot;. <span class="gk">ἐπʼ αὐτούς</span> + accusative: &quot;against them&quot; – elision before a vowel.</li>
+<li><strong><span class="gk">βορρᾶς δὲ ἀντιπνεύσας τὰ σκάφη συνέτριψε</span> (block 1):</strong> the subject <span class="gk">βορρᾶς</span> (the -ᾶς pattern, table in section 2) steps onto the stage like a character, with <span class="gk">δὲ</span> turning the spotlight; the aorist participle <span class="gk">ἀντιπνεύσας</span> = action before the axis <span class="gk">συνέτριψε</span>: &quot;having blown against, he smashed&quot; – the Lesson 19 circumstantial participle pattern.</li>
+<li><strong><span class="gk">τὴν δύναμιν αὐτοῦ τὴν ναυτικὴν ἠφάνισεν</span> (block 1):</strong> accusative with repeated article + adjective: <span class="gk">τὴν... τὴν ναυτικήν</span> (Lesson 9): &quot;his <em>naval</em> power&quot; – it sounds like the official report of a fleet wiped out.</li>
+<li><strong><span class="gk">ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην</span> (block 2):</strong> the treasure of the whole lesson: <span class="gk">ψηφίζομαι</span> + AcI (<span class="gk">τὸν ἄνεμον</span> subject + <span class="gk">εἶναι</span> + predicative <span class="gk">πολίτην</span>) – <em>exactly the language of resolutions</em>: in today&#39;s stele the pattern returns as <span class="gk">ἐψηφίσατο ἀναθεῖναι</span> &quot;(the people) resolved to dedicate (the statue)&quot;. Aelianus writes comedy in bureaucratic style: enrolling the wind as a citizen, granting a house, allotting land – every decision &quot;goes through the paperwork&quot;.</li>
+<li><strong><span class="gk">οἰκίαν αὐτῷ καὶ κλῆρον ἀπεκλήρωσαν</span> (block 2):</strong> two accusatives in parallel; <span class="gk">αὐτῷ</span> dative &quot;for him&quot; – the recipient of the gift; <span class="gk">ἀποκληρόω</span> is built on <span class="gk">ὁ κλῆρος</span> (Lesson 8): Athens once distributed land to citizens by lot-drawing – now the wind gets its own &quot;allotment register&quot;.</li>
+<li><strong><span class="gk">καὶ καθʼ ἕκαστον ἔτος ἐπετέλουν αὐτῷ</span> (block 2):</strong> the imperfect <span class="gk">ἐπετέλουν</span> (a vowel-contract verb) = &quot;they celebrated his rites year after year&quot;: the stretched past of repeated custom.</li>
+<li><strong><span class="gk">οὔκουν Ἀθηναῖοι μόνοι κηδεστὴν αὐτὸν ἐνόμιζον</span> (block 2):</strong> <span class="gk">οὐκοῦν</span> = <span class="gk">οὐκ</span> + <span class="gk">οὖν</span> &quot;so then, not (only)&quot;; <span class="gk">νομίζω</span> (Lesson 2) + double accusative with a predicative noun: &quot;reckoned him a kinsman by marriage&quot; – for the Greeks, to <em>reckon</em> (nomizein) something is to sacrifice for it and to confer office on it: the word sums up a whole social relation.</li>
+<li><strong><span class="gk">Παυσανίας δέ φησιν ὅτι καὶ Μεγαλοπολῖται</span> (block 2):</strong> indirect discourse (Lesson 17): <span class="gk">φησιν</span> from the Lesson 23 <span class="gk">φημί</span> + <span class="gk">ὅτι</span> + indicative &quot;that the Megalopolitans too (do so)&quot; – the verb is understood after <span class="gk">καί</span>: a storyteller&#39;s economy.</li>
+</ul>
+
+
+<div class="answer"><div class="loesung">
+<h4>Answers to the three reading steps – Reading 2 (print to check)</h4>
+<p><strong>Step 1 – Formal observation.</strong></p>
+<ul>
+<li>(a) The <span class="gk">ναῦς</span> of C1 is accusative plural: <span class="gk">τριακοσίας</span> (three hundred, accusative) + <span class="gk">ναῦς</span> – exactly the &quot;one shape, two jobs&quot; of the section 2 achtung: nominative singular and accusative plural share one written form.</li>
+<li>(b) <span class="gk">ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην</span>: resolution verb + AcI; in Reading 3 the same pattern lives on after <span class="gk">δεδόχθαι</span> (C3): &quot;it has been resolved (that)&quot; + the chain of infinitives.</li>
+<li>(c) <span class="gk">ἔθυσαν</span>, <span class="gk">ἐψηφίσαντο</span>, <span class="gk">ἀπεκλήρωσαν</span>, <span class="gk">ἐπέγραψαν</span> are aorists (single, concluded actions); <span class="gk">ἐπετέλουν</span> and <span class="gk">ἐνόμιζον</span> are imperfects (repeated habits: the annual rite, the long-held view).</li>
+</ul>
+<p><strong>Step 2 – Meaning and structure.</strong></p>
+<ul>
+<li>The sequence of ceremonies: sacrifice (<span class="gk">ἔθυσαν</span>) – citizenship vote (<span class="gk">ἐψηφίσαντο</span>) – house and land grant (<span class="gk">οἰκίαν</span> + <span class="gk">κλῆρον</span>, by the very verb <span class="gk">ἀπεκλήρωσαν</span> &quot;allotted a portion&quot;) – annual rite (<span class="gk">ἐπετέλουν</span>) – enrollment (<span class="gk">ἐπέγραψαν</span>).</li>
+<li>One wind, two roles: in C1 <span class="gk">βορρᾶς</span> wrecks ships (the punishing agent), in C2 <span class="gk">βορρᾷ</span> receives sacrifice (the honored recipient): a Greek ear hears the rhyme of punishment and appeasement immediately.</li>
+<li>The cast widens: Dionysios loses his fleet (C1), the Thourioians make peace with the wind (C2), the comparison with the Athenians who &quot;married into&quot; the wind (C3), up to <span class="gk">Παυσανίας</span> adding the Megalopolitans (C4): the story travels from city to city, each one adding a copy.</li>
+</ul>
+<p><strong>Step 3 – discussion pointers.</strong> There are no right/wrong answers. The ritual is real (a real storm, real damage, real temples and sacrifices) but the object is a wind: the regularization is both real and funny – the community turns a source of harm into a member so that no grudge remains. Beside the stele of Reading 3: Athens carves stone to honor a money-lender and sets up a bronze statue on the Acropolis, while Thouriois builds a house for the wind: two versions of the same motif &quot;record gratitude, confer status&quot;; beside Lukian (Lesson 23): there the gods are mocked, here the gods have a house number.</p>
+</div></div>
+
+<h2 id="reading3">8. Reading 3: the honorific decree IG II³ 1137 (a decree carved in stone, 228/7 BC)</h2>
+
+<div class="info">
+<p><strong>Text – IG II³ 1137 (= IG II² 844), the honorific decree for Eumaridas of Kydonia:</strong> a slab of white marble (the top carved with a pediment, found in the Athenian Agora, broken at the bottom), on which a stone-cutter inscribed <em>three</em> successive decrees for a Cretan father and son: Eumaridas (phase I, 228/7 BC) and his son Charmion (phase III, 193/2 BC). Phase I – the part we read today – tells a real-life story: the pirate Boukris ravaged the Athenian countryside and dragged people off to Crete; many citizens were captured; Eumaridas, a man of Kydonia (Crete), contributed his own money toward the twenty-talent ransom for the prisoners, lent travel money, and then kept lobbying for Athens in embassies. The Athenians answered with a fully formulaic honorific decree – and the very word <span class="gk">εὐεργέτην</span> that Aelianus used of the north wind (Reading 2) appears here as a real title on stone: &quot;benefactor&quot;. The text follows PHI Greek Inscriptions (no. 347432, public domain), keeping the epigraphic conventions intact (section 5): iota adscript, restoration brackets, underdots, elision ʼ, with angle brackets marking letters restored over an erasure; the stone&#39;s line numbers have been dropped so that the text flows.</p>
+</div>
+
+<h3>Quick gloss (read before you begin)</h3>
+<table>
+<thead><tr><th>Word</th><th>Meaning</th><th>Quick note</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">ἡ πρυτανεία, -ας</span></td><td>prytany, council session</td><td>the Athenian council was divided into fifty &quot;shifts&quot; (one tribe on duty at a time); numbered by order + month = the assembly&#39;s internal calendar</td></tr>
+<tr><td><span class="gk">καταδραμόντα</span></td><td>(after) ravaging</td><td>aorist participle of <span class="gk">κατατρέχω</span> &quot;run down, raid&quot;: this is the very <span class="gk">τὸ κατάδρομον</span> &quot;raiding inroad&quot; that every reader of Athenian history knows</td></tr>
+<tr><td><span class="gk">ἡ χρεία, -ας</span></td><td>service, benefit</td><td>in resolution language always plural: <span class="gk">πολλὰς καὶ μεγάλας χρείας παρέσχετο</span> &quot;provided many great services&quot; – the standard eulogy formula</td></tr>
+<tr><td><span class="gk">ὁ αἰχμάλωτος, -ου</span></td><td>prisoner of war</td><td><span class="gk">αἰχμή</span> &quot;spear-point&quot; + <span class="gk">ἁλωτός</span> &quot;captured&quot;: &quot;one taken by the spear&quot; – the word means a prisoner of war; people seized by pirates are called so by extension</td></tr>
+<tr><td><span class="gk">ἐφόδια</span></td><td>travel money, provisions for the road</td><td>neuter plural: <span class="gk">τὰ ἐφόδια</span> &quot;road-money&quot; – the sum that Eumaridas <em>lent</em> (not gave): the inscription chooses its word carefully</td></tr>
+<tr><td><span class="gk">τὸ λάφυρον, -ου</span></td><td>booty, plunder</td><td>with <span class="gk">ἀποδέδοται</span> &quot;be handed back&quot;: Athens demands that the Cretan commanders not divide booty taken from Athenians</td></tr>
+<tr><td><span class="gk">ἀναδέχομαι</span></td><td>to undertake, promise to see through</td><td>middle of <span class="gk">ἀναδέχομαι</span> &quot;take upon oneself&quot; – the honored man keeps undertaking responsibility: a commitment, not a finished story</td></tr>
+<tr><td><span class="gk">ἡ αἵρεσις, -εως</span></td><td>choice</td><td>in the stele: <span class="gk">ἣν ἔχουσιν αἵρεσιν ἐμ παντὶ καιρῶι</span> &quot;according to the choice they hold at every moment&quot; – the formula that leaves the decision with the assembly; only later does the word mean &quot;sect, heresy&quot;</td></tr>
+<tr><td><span class="gk">χρυσῶι στεφάνωι</span></td><td>a golden crown</td><td>tax exemption conferred by the state as &quot;gold&quot; on stone – the highest form of Athenian <em>τιμή</em> (honor); the adscript <span class="gk">ῶι</span> follows the stele convention (section 5)</td></tr>
+<tr><td><span class="gk">ὁ ταμίας, -ου</span></td><td>treasurer</td><td>&quot;the one who apportions&quot; (<span class="gk">τάμνω</span> &quot;cut, divide&quot;): the treasury official – the man who signs off payment for the carving and the statue</td></tr>
+</tbody>
+</table>
+
+<h3>Text (four blocks from phase I of the stele)</h3>
+<p><strong>Block 1 (gods line, date, proposer):</strong></p>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">1</span> θεοί· ἐπὶ Ἡλιοδώρου ἄρχοντος, ἐπὶ τῆς Κεκροπίδος ἑνδεκάτης πρυτανείας· Θαργηλιῶνος· Λύσιστρατος Φυλαρχίδου Οἰ̣ναῖος εἶπεν·</p>
+<p><strong>Block 2 (the <span class="gk">ἐπειδὴ</span> clause – the reason for the honor):</strong></p>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">2</span> ἐπειδὴ Εὐμαρ〚․〛ίδας πρότερόν τε καθʼ ὃν καιρὸν συνέβη Βοῦκριν καταδραμόντα τὴν χώραν καταγαγεῖν εἰς Κρήτην τῶν τε πολιτῶν πλείους κα[ὶ] τῶν ἄλλων τῶν ἐκ τῆς πόλεως, πολλὰς καὶ μεγάλας χρείας παρέσχετο τῶι δήμωι καὶ προεισήνεγκε χρήματα ἐκ τῶν ἰδίων εἰς τὰ εἴκοσι τάλαντα τὰ συνφωνηθέντα ὑπὲρ τῶν αἰχμαλώτων, ἐδάνεισε δὲ καὶ τοῖς ἁλοῦσιν εἰς ἐφόδια, καὶ νῦν ἀποστείλαντος τοῦ δήμου πρεσβευτάς, ὅπως τά τε φιλάνθρωπα διαμένει πρὸς πάντας Κρηταιεῖς καὶ ἵνα, εἴ που λάφυρον ἀποδέδοται τοῖς καταπλέουσιν, ἀρθεῖ τοῦτο, συνηγόρησεν εἰς τὸ πάντα πραχθῆναι τὰ συνφέροντα τῶι δήμωι, συνεπρέσβευσεν δὲ καὶ εἰς Κνωσὸν καὶ τοὺς συμμάχους, ἔδωκε δὲ καὶ ἐπιστολὰς τοῖς πρεσβευταῖς εἰς Πολύρηνα πρὸς τοὺς φίλους, ὅπως συνπραγματεύωνται μετʼ αὐτῶν περὶ τῶν συμφερόντων, ἀναδέχεται δὲ τὴν πᾶσαν ἐπιμέλειαν ποιήσεσθαι τοῦ δι̣αμένειν τὰ φιλάνθρωπα τῶι δήμω[ι] πρὸς τοὺς οἰκοῦντας ἐγ Κρήτει πάντας·</p>
+<p><strong>Block 3 (the resolution – from <span class="gk">δεδόχθαι</span> onward):</strong></p>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">3</span> ὅπως ἂν οὖν καὶ ὁ δῆμος φαίνηται τιμῶν τοὺς ἀποδεικνυμένους, ἣν ἔχουσιν αἵρεσιν ἐμ παντὶ καιρῶι, ἀγαθεῖ τύχει, δεδόχθαι τῶι δήμωι· ἐπαινέσαι Εὐμ<αρί>δαν Πανκλέους Κυδωνιάτην καὶ στεφανῶσαι αὐτὸν χρυσῶι στεφάνωι κατὰ τὸν νόμον εὐνοίας ἕνεκα καὶ φιλοτιμίας τῆς εἰς τὴν βουλὴν καὶ τὸν δῆμον τὸ[ν] Ἀθηναίων, στῆσαι δὲ αὐτοῦ καὶ εἰκόνα χαλκῆν ἐν ἀκροπόλει· εἶναι δʼ αὐτῶι καὶ εἰς τὸ λοιπὸν χρείας παρεχομένωι τιμηθῆναι καταξίως, ὧν ἂν εὐεργετήσει·</p>
+<p><strong>Block 4 (execution orders – carve on stone, who pays):</strong></p>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">4</span> ἀναγράψαι δὲ τόδε τὸ ψήφισμα τὸν γραμματέα τοῦ δήμου εἰς στήλην λιθίνην καὶ στῆσαι παρὰ τὴν εἰκόνα· τὸ δὲ γενόμενον ἀνάλωμα εἰς τὴν ἀνάθεσιν τῆς εἰκόνος καὶ τῆς στήλης μερίσαι τὸν ταμίαν τῶν στρατιωτικῶν καὶ τοὺς ἐπὶ τεῖ διοικήσει.</p>
+<p><em>The stele carries two further decrees (211/0 and 193/2 BC) for setting up statues in the temple of Demos and the Kharites, and for honoring the son Charmion; the lower part of the stele is lost.</em></p>
+
+<div class="tipp">
+<p><strong>The three reading steps (Reading 3)</strong> – work through them in order before scrolling down to the <strong>Reference translation</strong>; the answers appear only when printed, for checking. The sentences are numbered by block: C1 (gods line, date, proposer), C2 (the motive clause), C3 (the resolution), C4 (execution orders); the epigraphic marks (<span class="gk">〚․〛</span>, square brackets, angle brackets) are kept as on the stone – the map of conventions is in section 5.</p>
+<ol>
+<li><strong>Step 1 – Formal observation:</strong> (a) C1: identify the three layers of information in the dating formula (archon – prytany – month) and the three-part citizen identity of the proposer. (b) C2 contains one genitive absolute (Lesson 20) – which words wrap it? (c) C3: count the aorist infinitives after <span class="gk">δεδόχθαι</span> – each infinitive is one decision; how many do you count?</li>
+<li><strong>Step 2 – Meaning and structure:</strong> read C2 as a merits dossier in three groups: ransoming prisoners (<span class="gk">τὰ εἴκοσι τάλαντα</span>), travel loans (<span class="gk">εἰς ἐφόδια</span>), diplomacy (<span class="gk">συνεπρέσβευσεν</span> to <span class="gk">Κνωσὸν</span>); then: (a) with what does C3 reward him (<span class="gk">χρυσῶι στεφάνωι</span>, <span class="gk">εἰκόνα χαλκῆν ἐν ἀκροπόλει</span>)? (b) to whom does C4 assign the work (<span class="gk">τὸν γραμματέα τοῦ δήμου</span>, <span class="gk">τὸν ταμίαν</span>) with the two verbs <span class="gk">ἀναγράψαι</span> and <span class="gk">μερίσαι</span>? (c) how often does <span class="gk">φιλάνθρωπα</span> appear in C2, and what guarantees that virtue?</li>
+<li><strong>Step 3 – Discussion and connection:</strong> today&#39;s three texts are three genres: historiography (Xenophon), a miscellany of curious lore (Aelianus), an administrative record carved in stone (this stele). As you read: all three are Graecum-I Greek – how many ways of recording &quot;what happened&quot; do the three texts show? Carving a decree on stone and paying for it coin by coin – is this a city&#39;s way of &quot;remembering a debt&quot; different from storytelling, and how does it differ from granting citizenship to the north wind in Reading 2?</li>
+</ol>
+</div>
+
+<h3>Reference translation</h3>
+<p><em>Block 1:</em> &quot;(In the name of) the gods. In the archonship of Heliodoros, in the eleventh prytany of the tribe Kekropis; in the month Thargelion. Lysistratos son of Phylarchides, of the deme Oineus, proposed.&quot;</p>
+<p><em>Block 2:</em> &quot;Whereas Eumaridas, previously, at the time when Boukris chanced to ravage the countryside and carry off to Crete many of the citizens and others of the city, rendered many great services to the people, and contributed money from his own means toward the twenty talents agreed upon for the prisoners of war, and lent travel-money to those captured; and now, the people having dispatched ambassadors so that the goodwill toward all the Cretans may continue, and so that, if anywhere booty is to be handed back to those sailing out, that may be lifted, he supported that everything benefiting the people be carried out, and served on the embassy to Knossos and the allies, and gave letters to the ambassadors to Polyrena for the friends, so that they might conduct business together with them about matters of common interest; and he undertakes the entire care that the goodwill of the people may be maintained toward all who dwell in Crete;&quot;</p>
+<p><em>Block 3:</em> &quot;So that the people may be seen to honor those who prove themselves worthy, according to the choice it holds at every moment, with good fortune: it has been resolved by the people: to praise Eumaridas son of Pankles of Kydonia, and to crown him with a golden crown according to the law, for the sake of his goodwill and of his honorable ambition toward the council and the Athenian people; to set up his bronze image on the Acropolis; and that henceforth, whenever he continues to provide services, he be honored worthily for the benefits he will confer;&quot;</p>
+<p><em>Block 4:</em> &quot;And let the secretary of the people inscribe this decree on a stone slab and set it up beside the image; and the expense incurred for the dedication of the image and the slab, let the treasurer of the military treasury and those in charge of the administration apportion.&quot;</p>
+
+<h3>Phrase-by-phrase analysis (read after your own attempt)</h3>
+<ul>
+<li><strong><span class="gk">ἐπὶ Ἡλιοδώρου ἄρχοντος</span> (block 1):</strong> <span class="gk">ἐπί</span> + genitive = &quot;in the term of office of&quot; (compare <span class="gk">ἐπὶ τὴν ἀρχήν</span> + accusative &quot;back to the province&quot; in Reading 1: one preposition, two cases, two meanings – the pair in section 11). Athens has only one archon per year: the man&#39;s name = the year&#39;s compass; modern scholars built it into a lookup table, which is how this stele was dated to 228/7 BC.</li>
+<li><strong><span class="gk">Λύσιστρατος Φυλαρχίδου Οἰ̣ναῖος εἶπεν</span> (block 1):</strong> name + genitive of the father&#39;s name + the deme adjective = the Athenian identity card; <span class="gk">Οἰ̣ναῖος</span> carries the underdot (section 5): a legible but worn letter. Is <span class="gk">εἶπεν</span> the aorist of <span class="gk">λέγω</span>? Not quite – in the ritual of decrees, <span class="gk">εἶπεν</span> is (<span class="gk">ὁ δεῖνα</span>) &quot;(so-and-so) proposed&quot;: a fossilized verb that every epigraphic dictionary lists like a piece of punctuation.</li>
+<li><strong><span class="gk">συνέβη Βοῦκριν καταδραμόντα τὴν χώραν καταγαγεῖν εἰς Κρήτην τῶν τε πολιτῶν πλείους</span> (block 2):</strong> the <span class="gk">συνέβη</span> + AcI pattern (Lesson 18): &quot;it happened that…&quot;; the accusative subject <span class="gk">Βοῦκριν</span> + two infinitives: the aorist participle <span class="gk">καταδραμόντα</span> (the earlier action) and <span class="gk">καταγαγεῖν</span>; <span class="gk">τῶν τε πολιτῶν πλείους</span> is a partitive genitive construction (<span class="gk">πλείους</span> accusative: &quot;more <em>of</em> the citizens&quot;) as the object of <span class="gk">καταγαγεῖν</span>: Boukris dragged <em>Athenians</em> off to Crete – the opening of the ransom tragedy.</li>
+<li><strong><span class="gk">προεισήνεγκε χρήματα ἐκ τῶν ἰδίων εἰς τὰ εἴκοσι τάλαντα τὰ συνφωνηθέντα</span> (block 2):</strong> the aorist <span class="gk">προεισήνεγκε</span> &quot;brought in as a contribution&quot; (<span class="gk">προεισφέρω</span>) + <span class="gk">ἐκ τῶν ἰδίων</span> &quot;from his own means&quot; – the standard formula of benefaction; <span class="gk">τὸ τάλαντον</span> (today&#39;s vocab) is a large money unit (about 26 kg of silver): twenty talents is a colossal sum for one private man; <span class="gk">τὰ συνφωνηθέντα</span> is an adjectival perfect passive participle: &quot;the sum (that had been) agreed upon&quot;.</li>
+<li><strong><span class="gk">ἐδάνεισε δὲ καὶ τοῖς ἁλοῦσιν εἰς ἐφόδια</span> (block 2):</strong> <span class="gk">ἁλοῦσιν</span> is an aorist passive participle, dative plural, of <span class="gk">ἁλίσκωμαι</span> &quot;be captured&quot;: &quot;those who had been captured&quot; – he <em>lent</em>, recorded exactly so: legal language does not inflate.</li>
+<li><strong><span class="gk">καὶ νῦν ἀποστείλαντος τοῦ δήμου πρεσβευτάς</span> (block 2):</strong> the answer to the &quot;before you look at the translation&quot; question (2): this is the genitive absolute (Lesson 20) – <span class="gk">ἀποστείλαντος τοῦ δήμου</span> genitive + aorist participle: &quot;now that the people has dispatched…&quot;; the two subjects are kept apart (the people sends – Eumaridas helps), exactly the golden rule of two subjects.</li>
+<li><strong><span class="gk">ὅπως τά τε φιλάνθρωπα διαμένει... καὶ ἵνα... ἀρθεῖ τοῦτο</span> (block 2):</strong> two purpose clauses in parallel (Lesson 16): <span class="gk">ὅπως</span> + indicative, then <span class="gk">ἵνα</span> + passive <span class="gk">ἀρθεῖ</span> &quot;let it be lifted&quot; – note the stone&#39;s spelling: the stone-cutter carved the subjunctive ending <span class="gk">ΕΙ</span> for a long vowel (the standard literary form is <span class="gk">ἀρθῇ</span>), exactly the &quot;the stone keeps the old spelling&quot; trait of section 5; on the same pattern the stone leaves the unassimilated <span class="gk">νφ</span> in <span class="gk">τὰ συνφέροντα</span> (standard literary spelling: <span class="gk">συμφέροντα</span>); <span class="gk">τὸ φιλάνθρωπον</span> here is a term of diplomacy: &quot;the friendly disposition&quot; between the two sides – Crete keeps &quot;holding goodwill&quot; with Athens, not letting pirates spoil it.</li>
+<li><strong><span class="gk">ἀναδέχεται... ποιήσεσθαι τοῦ δι̣αμένειν</span> (block 2):</strong> a commitment verb (<span class="gk">ἀναδέχομαι</span>) + the future infinitive <span class="gk">ποιήσεσθαι</span> (Lesson 12): &quot;he undertakes <em>that he will</em> see it through&quot;; what follows is the articular infinitive <span class="gk">τοῦ διαμένειν</span> + a genitive complement: the &quot;so that / to ensure&quot; mould – you only need to recognize: neuter article + <span class="gk">τοῦ</span> + infinitive = a purpose packet. The word <span class="gk">δι̣αμένειν</span> carries the underdot (section 5): an uncertain vowel on the stone.</li>
+<li><strong><span class="gk">ὅπως ἂν οὖν... φαίνηται τιμῶν</span> (block 3):</strong> a purpose clause with <span class="gk">ἵνα/ὅπως ἄν</span> + present subjunctive <span class="gk">φαίνηται</span>, with the present participle <span class="gk">τιμῶν</span> for the durative sense: &quot;so that the people <em>always</em> appears to be honoring&quot;; <span class="gk">ἀγαθεῖ τύχει</span> (dative without the article) is the blessing formula framing every resolution – you saw it in the opening layer of the six-layer decree (section 4).</li>
+<li><strong><span class="gk">δεδόχθαι τῶι δήμωι· ἐπαινέσαι... στεφανῶσαι... στῆσαι</span> (block 3):</strong> the heart of the decree (section 4): after the resolution command comes a chain of aorist infinitives, one item per task: praise (<span class="gk">ἐπαινέσαι</span> – today&#39;s vocab!), the golden crown (<span class="gk">στεφανῶσαι</span>), the bronze statue on the citadel (<span class="gk">στῆσαι</span>). Count also <span class="gk">εἶναι</span> later in the clause and <span class="gk">ἀναγράψαι... στῆσαι... μερίσαι</span> in block 4: the whole stele is one assembly line of infinitives.</li>
+<li><strong><span class="gk">εὐνοίας ἕνεκα καὶ φιλοτιμίας τῆς εἰς τὴν βουλὴν καὶ τὸν δῆμον</span> (block 3):</strong> postposed <span class="gk">ἕνεκα</span> (section 4): &quot;for the sake of his goodwill and of his honorable ambition toward the council and the people&quot;; <span class="gk">ἡ φιλοτιμία</span> is love of honorable distinction – one of the administrative virtues of an honor-giving society: doing good in order to be named for it.</li>
+<li><strong><span class="gk">εἶναι δʼ αὐτῶι καὶ εἰς τὸ λοιπὸν χρείας παρεχομένωι τιμηθῆναι καταξίως, ὧν ἂν εὐεργετήσει</span> (block 3):</strong> the most easily missed clause of the stele – and the one that &quot;opens the future&quot;: the infinitive <span class="gk">εἶναι</span> + the dative of interest <span class="gk">αὐτῶι</span> &quot;(let there) be for him&quot;; <span class="gk">χρείας παρεχομένωι</span> is a masculine dative participle (<span class="gk">-μένωι</span>) agreeing with <span class="gk">αὐτῶι</span>: &quot;whenever he continues to provide services&quot;; <span class="gk">τιμηθῆναι καταξίως</span> is an aorist passive infinitive &quot;to be honored worthily&quot;; <span class="gk">ὧν ἂν εὐεργετήσει</span> is a generic relative clause (<span class="gk">ὅσων ἄν</span> + future): &quot;for whatever benefits he will confer&quot;. The whole clause = a lifetime contract of honor, not a one-time compliment.</li>
+<li><strong><span class="gk">τόδε τὸ ψήφισμα... εἰς στήλην λιθίνην</span> (block 4):</strong> <span class="gk">τόδε</span> (the old ending -ε in place of -ο: the ceremonial look of inscriptions) + <span class="gk">τόδε τὸ ψήφισμα</span> &quot;this decree&quot;; <span class="gk">στήλη λιθίνη</span> (an adjective from <span class="gk">ὁ λίθος</span> &quot;stone&quot;) = &quot;a slab <em>of stone</em>&quot; – the phrase is itself the final command of the Graecum I program: a resolution only becomes truly &quot;hard&quot; when it goes onto stone. <span class="gk">παρὰ τὴν εἰκόνα</span>: the slab stands <em>beside</em> the statue – two texts traveling together: mass and line.</li>
+<li><strong><span class="gk">μερίσαι τὸν ταμίαν... καὶ τοὺς ἐπὶ τεῖ διοικήσει</span> (block 4):</strong> even now someone must &quot;sign the check&quot;: the treasurer of the military treasury apportions (<span class="gk">μερίς/μερίζω</span> – &quot;divide into portions&quot;); <span class="gk">τεῖ διοικήσει</span> is the old dative (for <span class="gk">τῇ</span>) – exactly the stone-cutting fashion: the stone keeps older forms than contemporary literature; <span class="gk">οἱ ἐπὶ τεῖ διοικήσει</span> &quot;those (placed) over the administration&quot;: a compact way of naming a whole office.</li>
+</ul>
+
+
+<div class="answer"><div class="loesung">
+<h4>Answers to the three reading steps – Reading 3 (print to check)</h4>
+<p><strong>Step 1 – Formal observation.</strong></p>
+<ul>
+<li>(a) C1, three layers of the date: archon <span class="gk">ἐπὶ Ἡλιοδώρου ἄρχοντος</span>, prytany <span class="gk">ἐπὶ τῆς Κεκροπίδος ἑνδεκάτης πρυτανείας</span>, month <span class="gk">Θαργηλιῶνος</span>; the three-part identity: <span class="gk">Λύσιστρατος Φυλαρχίδου Οἰ̣ναῖος εἶπεν</span> – name, father, deme (the letters <span class="gk">Οἰ̣</span> carry the epigrapher&#39;s underdot).</li>
+<li>(b) The genitive absolute in C2: <span class="gk">ἀποστείλαντος τοῦ δήμου</span> – participle in the genitive + genitive noun: &quot;now that the people has sent the ambassadors&quot;, detached from the other two subjects (Eumaridas and the people).</li>
+<li>(c) Aorist infinitives after <span class="gk">δεδόχθαι</span> in C3: <span class="gk">ἐπαινέσαι</span> (praise), <span class="gk">στεφανῶσαι</span> (the crown), <span class="gk">στῆσαι</span> (the statue) – three decisions; add <span class="gk">τιμηθῆναι</span> (aorist passive: the future privilege) and that makes four; <span class="gk">εἶναι</span> is a present, do not count it.</li>
+</ul>
+<p><strong>Step 2 – Meaning and structure.</strong></p>
+<ul>
+<li>The merits dossier (C2): the twenty-talent ransom (<span class="gk">εἰς τὰ εἴκοσι τάλαντα</span>), the interest-free travel loans (<span class="gk">ἐδάνεισε</span> + <span class="gk">εἰς ἐφόδια</span>), the embassies (<span class="gk">συνεπρέσβευσεν</span> to <span class="gk">Κνωσὸν</span>), letters to friends in <span class="gk">Πολύρηνα</span>, the undertaking of the whole package <span class="gk">τὴν πᾶσαν ἐπιμέλειαν</span>.</li>
+<li>C3 confers: praise – the golden crown (<span class="gk">χρυσῶι στεφάνωι</span>) – the bronze statue on the Acropolis (<span class="gk">εἰκόνα χαλκῆν ἐν ἀκροπόλει</span>): three rungs of honor exactly per the legal formula (<span class="gk">κατὰ τὸν νόμον</span>, <span class="gk">εὐνοίας ἕνεκα</span>).</li>
+<li>C4 executes: the people&#39;s secretary (<span class="gk">τὸν γραμματέα τοῦ δήμου</span>) carves the stone slab (<span class="gk">εἰς στήλην λιθίνην</span>) and sets it beside the statue (<span class="gk">παρὰ τὴν εἰκόνα</span>); the treasurer (<span class="gk">τὸν ταμίαν</span>) pays out (<span class="gk">μερίσαι</span>) for the statue and the slab: every verb is a task with a name attached.</li>
+<li><span class="gk">φιλάνθρωπα</span> appears twice in C2 (keep goodwill toward the Cretans, and keep it maintained afterward): the virtue &quot;love of humankind&quot; is both a motif and a treaty clause, with a guarantor who has undertaken <span class="gk">τὴν πᾶσαν ἐπιμέλειαν</span>.</li>
+</ul>
+<p><strong>Step 3 – discussion pointers.</strong> There are no right/wrong answers. Historiography (annals, plotting), a miscellany (curious lore on the move), an inscription (a rewards file with a budget attached): three ways of recording an age. The stele is &quot;institutional memory&quot;: public, paid for coin by coin, built to stand for a long time – which is why they chose stone and not word of mouth. Having read all three texts, the Graecum I student holds the three kinds of evidence a civilization leaves behind: the story, the rumor, the invoice.</p>
+</div></div>
+
+<h2 id="s9">9. The Graecum I closing ledger: what you hold in your hands, and the bridge to Graecum II</h2>
+
+<p>Lesson 24 is the capstone of Graecum I. Today&#39;s three texts are no accident: a stretch of narrative historiography (Xenophon), a scholarly quotation (Aelianos), a commemorative stele (IG II³ 1137) – three genres, three centuries, three ways of presenting the written word (edited literature, scholarly citation, inscription). You have just read all three without translating word by word. That is the exit-level measure of the course.</p>
+
+<h3>The Graecum I inventory</h3>
+<table>
+<thead><tr><th>Area</th><th>By Lesson 24 you have</th><th>Quick self-check</th></tr></thead>
+<tbody>
+<tr><td>Noun morphology</td><td>3 genders, the plural, 3 declensions (especially the consonant families + <span class="gk">-ευς</span>), comparison of adjectives, the article</td><td>name every case form of <span class="gk">ναῦς, βορρᾶς, γραμματεύς</span> correctly (section 2)</td></tr>
+<tr><td>Verb morphology</td><td>thematic + athematic (mi) 5 core verbs, the two present/aorist systems, the perfect, participles, the articular infinitive, imperatives</td><td>peel <span class="gk">παρέσχετο, προεισήνεγκε, δεδόχθαι</span> (today&#39;s readings) without a reverse dictionary</td></tr>
+<tr><td>Syntax</td><td>cases + prepositions, AcI, genitive absolute, purpose clauses (<span class="gk">ἵνα/ὅπως</span>), the decree formula (section 4), generic relative clauses</td><td>locate the 6 layers of a decree correctly (section 4), know why <span class="gk">ἐπί</span> in block 1 takes the genitive</td></tr>
+<tr><td>Orthography &amp; text</td><td>iota adscript, restoration, underdots, elision, Attic vs Koiné</td><td>read IG blocks 1–4 with the epigraphic conventions kept intact</td></tr>
+<tr><td>Reading comprehension</td><td>simplified version + unannotated original, three genres</td><td>read block 2 of the stele and grasp &quot;who did what for whom&quot; in one pass</td></tr>
+</tbody>
+</table>
+
+<h3>The bridge to Graecum II</h3>
+<p>On the far bank of the river await you:</p>
+<ul>
+<li><strong>Grammar:</strong> the optative – the last note of the verb machinery; historic indirect speech and sequence of tenses; the comparative of adjectives and adverbs; stacked uses of the participle (nested genitive absolutes, the rhetorical standard). Graecum I leaves exactly one slot empty: the four moods you know are indicative, subjunctive, imperative, infinitive – the <em>optative</em> has only appeared in passing; Graecum II completes the set.</li>
+<li><strong>Texts:</strong> forensic oratory (Lysias), comedy (Aristophanes), philosophy (Plato), historiography (Herodotos) – that is, a whole new rhetorical vocabulary and thicker narrative leads.</li>
+<li><strong>Pace:</strong> Graecum II reads without &quot;simplification&quot; any more: every lesson is original text, with only selective glosses. You trained for exactly this requirement in today&#39;s readings 2 and 3.</li>
+</ul>
+
+<h3>Advice before entering Review #5</h3>
+<ul>
+<li>Review #5 (the next lesson) will sweep all of Lessons 21–24: <span class="gk">ὅλος</span> now enters the official vocabulary of this lesson, so the 21–24 review table has the full 60+ items; let the parser gather the list itself, do not type it by hand.</li>
+<li>Before reviewing, rebuild the three tables of section 2 from memory (on paper, without looking): this is the classic &quot;forgotten after two weeks&quot; trio – because each table appears only once in the whole course.</li>
+<li>Re-read today&#39;s three visually confusing pairs (section 11, rows 2, 3, 6): from Lesson 25 onward you will meet <span class="gk">ὁ ναός</span> (temple) constantly in forensic oratory – the first moment you ask yourself &quot;neős or naou?&quot; will come very soon.</li>
+</ul>
+
+
+<h2 id="vocab">10. Core vocabulary</h2>
+
+<p>18 words in this lesson, 15 priority words (<span class="star">★</span> = learn by heart before the Anki deck for lessons 21–24). Checked: no overlap with the vocabulary of Lessons 1–23. A debt promised since Lesson 23 is now paid: <span class="gk">ὅλος</span> officially joins the list. Beside the 18 new words, today&#39;s readings let many old words come home &quot;to the right place&quot;: <span class="gk">ἡ οἰκία</span> (L5) and <span class="gk">ὁ κλῆρος</span> (L8) are granted to the north wind by Thourioi as to a founder-colonist, <span class="gk">ἡ ψῆφος</span> (L20) has turned into a decree, <span class="gk">ἵστημι</span> (L23) yesterday set up a verb, today it sets up a stele.</p>
+
+<table>
+<thead><tr><th>Greek</th><th>Transliteration</th><th>English</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td class="gk"><span class="star">★</span> ὅλος, -η, -ον</td><td class="tr">hólos</td><td class="em">whole, entire</td><td>pays the debt of L23; position like <span class="gk">ὅδε</span>: stands between article and noun, <span class="gk">ὅλη ἡ χώρα</span> &quot;the whole land&quot;; root of &quot;holistic, catholic&quot; (<span class="gk">κατὰ ὅλου</span> &quot;on the whole&quot;); do not confuse with <span class="gk">οὖλος</span> (rare)</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ σατράπης, -ου</td><td class="tr">ho satrápēs</td><td class="em">satrap, provincial governor</td><td>an old-Persian loan (xšaça-pāvan &quot;kingdom-protector&quot;) – when Greek needs a job title, it borrows willingly; Reading 1: <span class="gk">τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε</span> &quot;the province of which (Darius) had made him satrap&quot;</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ βασιλεία, -ας</td><td class="tr">hē basileía</td><td class="em">kingship, royal power</td><td><span class="gk">ὁ βασιλεύς</span> (L2) + abstract suffix <span class="gk">-ία</span>: from &quot;king&quot; to &quot;kingship&quot;; Reading 1: <span class="gk">κατέστη εἰς τὴν βασιλείαν Ἀρταξέρξης</span> &quot;Artaxerxes came to the throne&quot;; root of &quot;basilica&quot; (the royal hall)</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ ναῦς, νεώς</td><td class="tr">hē naûs</td><td class="em">ship</td><td>table 1 of section 2; plural <span class="gk">αἱ νέες</span> (bare -es ending, no long vowel); Reading 2: <span class="gk">ναῦς ὁπλιτῶν πεπληρωμένας</span> &quot;ships loaded full of hoplites&quot;; root of &quot;nautical, nausea&quot; (seasickness); easily confused with <span class="gk">ὁ ναός</span> &quot;temple&quot;: section 11, row 2</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ βορρᾶς, -ᾶ</td><td class="tr">ho borrâs</td><td class="em">north wind</td><td>table 2 of section 2: same &quot;Attic family&quot; as <span class="gk">νεώς</span> – genitive <span class="gk">τοῦ βορρᾶ</span>; Attic <span class="gk">βορρᾶς</span>, Koiné <span class="gk">βορέας</span> – one word, two suits; the protagonist of Reading 2: Boreas, who scattered the fleet of Dionysios</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ ἄνεμος, -ου</td><td class="tr">ho ánemos</td><td class="em">wind</td><td>Reading 2: <span class="gk">ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην</span> &quot;they voted to deem the wind a citizen&quot;; the flower <span class="gk">ἡ ἀνεμώνη</span> (anemone) is called &quot;daughter of the wind&quot; because it opens when the wind blows</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ ὁπλίτης, -ου</td><td class="tr">ho hoplítēs</td><td class="em">hoplite, heavy-armed soldier</td><td>from <span class="gk">τὰ ὅπλα</span> &quot;arms&quot; (Lesson 23 met the adjective <span class="gk">ἔνοπλος</span>); Reading 1: <span class="gk">τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους</span> &quot;having come up with 300 Greek hoplites&quot;; English borrows the whole word: <em>hoplite</em></td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ εὐεργέτης, -ου</td><td class="tr">ho euergétēs</td><td class="em">benefactor</td><td><span class="gk">εὖ</span> &quot;well&quot; + <span class="gk">τὸ ἔργον</span> (L15) &quot;deed&quot;: &quot;the doer of good&quot;; Reading 2: Thourioi carved <span class="gk">εὐεργέτην αὐτὸν ἐπέγραψαν</span>; Reading 3: <span class="gk">ὧν ἂν εὐεργετήσει</span>; <span class="gk">ἡ εὐεργεσία</span> is the technical term of honorific language, not merely &quot;kindness&quot;</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἐπαινέω</td><td class="tr">epainéō</td><td class="em">to praise</td><td>originally <span class="gk">ἐπί</span> + <span class="gk">ἀινέω</span> &quot;praise&quot;; aorist infinitive <span class="gk">ἐπαινέσαι</span> is the mandatory &quot;praise&quot; layer of every decree (section 4); the proper name <span class="gk">Ἐπαίνετος</span> &quot;praiseworthy&quot; survives in Byzantine saints&#39; names</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ γραμματεύς, -έως</td><td class="tr">ho grammateús</td><td class="em">secretary</td><td>table 3 of section 2 (ending <span class="gk">-εύς, -έως</span>); from <span class="gk">γράφω</span> (L13): &quot;the one who writes&quot;; Reading 3, block 4: <span class="gk">ἀναγράψαι... τὸν γραμματέα τοῦ δήμου</span> – the people&#39;s secretary is the last one to touch the decree; Latin borrowed the way via <em>grammaticus</em>, then &quot;grammar&quot;</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ στήλη, -ης</td><td class="tr">hē stélē</td><td class="em">stele, stone slab</td><td>a kinsman of <span class="gk">ἵστημι</span> (L23): &quot;that which is set up&quot; – yesterday the verb, today the slab; plural <span class="gk">αἱ στῆλαι</span> (vowel lengthening, an Attic trait); Reading 3: <span class="gk">εἰς στήλην λιθίνην</span> &quot;on a stone slab&quot; – the very slab you are reading</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ εἰκών, -όνος</td><td class="tr">hē eikṓn</td><td class="em">image, statue</td><td>s-stem group of chapter 3 (<span class="gk">-ών, -όνος</span>); Reading 3: <span class="gk">στῆσαι... εἰκόνα χαλκῆν</span> &quot;to set up a bronze statue&quot; – the inseparable pair: the stele and the statue always travel together; root of &quot;icon, iconography&quot; via Byzantine <em>eikōn</em></td></tr>
+<tr><td class="gk"><span class="star">★</span> τὸ ψήφισμα, -τος</td><td class="tr">to psḗphisma</td><td class="em">decree</td><td><span class="gk">ἡ ψῆφος</span> (L20) &quot;voting pebble&quot; → &quot;that which has been voted&quot;: result noun in <span class="gk">-μα</span> (like <span class="gk">τὸ ποίημα</span> from <span class="gk">ποιέω</span>); all of section 4 is the dissection of one <span class="gk">ψήφισμα</span>; Reading 3: <span class="gk">τόδε τὸ ψήφισμα</span> &quot;this decree&quot;</td></tr>
+<tr><td class="gk"><span class="star">★</span> τὸ τάλαντον, -ου</td><td class="tr">to tálanton</td><td class="em">talent (weight, money)</td><td>original sense &quot;the scale/balance&quot;: one talent weighs about 26 kg of silver, worth 6000 drachmas; Reading 3: <span class="gk">εἰς τὰ εἴκοσι τάλαντα</span> – Eumaridas&#39; twenty talents; root of &quot;talent&quot; via the Latin Bible (the parable of the buried talent, from which English turned a weight into an ability)</td></tr>
+<tr><td class="gk"><span class="star">★</span> τελευτάω</td><td class="tr">teleutáō</td><td class="em">to die, come to an end</td><td>noun <span class="gk">ἡ τελευτή</span> &quot;death, ending&quot; – a gentler way than <span class="gk">ἀποθνῄσκω</span> (L23), respectful as &quot;passed away&quot;; word-family of <span class="gk">τέλος</span>; Reading 1: <span class="gk">ἐπεὶ δὲ ἐτελεύτησε Δαρεῖος</span> &quot;when Darius passed away&quot; – one word opens the whole Anabasis</td></tr>
+<tr><td class="gk">ὁ πολίτης, -ου</td><td class="tr">ho polítēs</td><td class="em">citizen</td><td>from <span class="gk">ἡ πόλις</span> (L7) + profession suffix <span class="gk">-της</span>: &quot;the man of the city&quot;; the two readings use it at two extremes: Reading 2 votes the wind a <span class="gk">πολίτην</span>, Reading 3 mourns the <span class="gk">πολίτας</span> dragged off by pirates; root of &quot;politics, policy&quot;</td></tr>
+<tr><td class="gk">διαβάλλω</td><td class="tr">diabállō</td><td class="em">to slander, accuse</td><td><span class="gk">διά</span> + <span class="gk">βάλλω</span> (L4): &quot;to throw someone into (the crowd of rumors)&quot;; Reading 1: <span class="gk">Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφόν</span> – the slander that opens the fratricidal tragedy; via Byzantine <span class="gk">διάβολος</span> &quot;slanderer&quot; into Latin <em>diabolus</em>, then &quot;devil&quot;</td></tr>
+<tr><td class="gk">συλλαμβάνω</td><td class="tr">syllambánō</td><td class="em">to arrest, seize; conceive</td><td><span class="gk">σύν</span> + <span class="gk">λαμβάνω</span> (L13): &quot;grasp together&quot;; Reading 1: <span class="gk">ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν</span> &quot;he obeys and arrests Cyrus to kill him&quot;; the sense &quot;conceive&quot; is the same image: &quot;seizing (a life)&quot;; rhetoric borrowed it as <em>syllepsis</em></td></tr>
+</tbody>
+</table>
+
+<h2 id="confusables">11. Easily confused pairs</h2>
+
+<p>The Graecum I capstone is the lesson of pairs that &quot;beginners mix up, veterans grow careless with&quot;. The ten pairs below are drawn from today&#39;s three readings and from the tables of sections 2, 4 and 5; all ten can be self-checked with one small question.</p>
+
+<table>
+<thead><tr><th>Confused pair</th><th>How to tell them apart</th><th>How to self-check</th></tr></thead>
+<tbody>
+<tr><td class="gk">ἐτελεύτησε – ἀπέθανε</td><td>Both mean &quot;died&quot;: <span class="gk">ἐτελεύτησε</span> (from <span class="gk">τελευτάω</span>, today&#39;s vocab) is the discreet way, &quot;came to his end, departed life&quot;; <span class="gk">ἀπέθανε</span> (from <span class="gk">ἀποθνῄσκω</span>, Lesson 23) is more blunt. Reading 1 uses the discreet way for a king: <span class="gk">ἐπεὶ δὲ ἐτελεύτησε Δαρεῖος</span>.</td><td>Ask: is the text being reverent or plainly narrative? Kings, gods and honored figures tend to go with <span class="gk">τελευτάω</span>; battle deaths and killings usually show <span class="gk">ἀποθνῄσκω</span>.</td></tr>
+<tr><td class="gk">τῆς νεώς – τοῦ ναοῦ</td><td><span class="gk">ἡ ναῦς</span> &quot;ship&quot; has genitive <span class="gk">νεώς</span> (Attic family, feminine, section 2 table); <span class="gk">ὁ ναός</span> &quot;temple&quot; is a regular masculine noun, genitive <span class="gk">τοῦ ναοῦ</span>. The two words differ only in the long/short mark of the ᾱ.</td><td>Translate the whole phrase: &quot;the ship of...&quot; or &quot;the temple of...&quot;? The surrounding sense (sea, battle vs. sacrifice, statues) decides at once. Reading 2 is full of ships, Reading 3 has statues in temples.</td></tr>
+<tr><td class="gk">βορρᾶς – βορέας</td><td>The same &quot;north wind&quot; in two suits: Attic literature (Xenophon, Aelianos in the quotation) writes <span class="gk">βορρᾶς</span> with double rr, genitive <span class="gk">βορρᾶ</span>; Koiné and later Greek write <span class="gk">βορέας</span> with one r. Reading 2: <span class="gk">βορρᾶς δὲ ἀντιπνεύσας</span>.</td><td>Double rr means Attic; one r with the easy -ες ending means Koiné. From now on, when you meet &quot;Boreas&quot; in a dictionary, resolve it yourself to <span class="gk">βορρᾶς</span> when reading Attic.</td></tr>
+<tr><td class="gk">ἡ ψῆφος – ἐψηφίσαντο – τὸ ψήφισμα</td><td>Three layers of one family: <span class="gk">ἡ ψῆφος</span> (L20) &quot;voting pebble&quot;; <span class="gk">ψηφίζομαι</span> (L20) middle &quot;to vote, resolve&quot;; <span class="gk">τὸ ψήφισμα</span> (today&#39;s vocab) &quot;that which has been voted&quot; = decree. Reading 2 has the verb (<span class="gk">ἐψηφίσαντο</span>), Reading 3 the noun (<span class="gk">τόδε τὸ ψήφισμα</span>).</td><td>Look at the ending: -ος is the pebble, -ίζομαι is the act of voting, -μα is the resulting document. These three layers repeat exactly in English: ballot – to vote – resolution.</td></tr>
+<tr><td class="gk">δεδόχθαι – δοκεῖ</td><td><span class="gk">δεδόχθαι</span> is the perfect passive of <span class="gk">δοκέω</span>, the opening formula of a resolution: &quot;it has been resolved (by the people)&quot; (section 4); <span class="gk">δοκεῖ</span> present &quot;it seems to me&quot;, the opener of conversational opinion. Same root as <span class="gk">δόξα</span> &quot;opinion, judgment&quot;.</td><td>In a stele, <span class="gk">δεδόχθαι</span> always comes with <span class="gk">τῶι δήμωι</span> in the dative and precedes a chain of infinitives; in dialogue, <span class="gk">δοκεῖ</span> goes with a first-person subject. Each word picks its own genre.</td></tr>
+<tr><td class="gk">εὐνοίας ἕνεκα – ἕνεκα τοῦ πράγματος</td><td><span class="gk">ἕνεκα</span> &quot;for the sake of&quot; normally stands before its noun, but inscriptions particularly love to push it after the whole phrase: <span class="gk">εὐνοίας ἕνεκα</span>, <span class="gk">ἀνδρῶν ἕνεκα</span>. The meaning does not change; only the word order is ceremonial.</td><td>When you see <span class="gk">ἕνεκα</span> dangling after a genitive phrase, ask: &quot;for the sake of what?&quot; – the answer is the entire phrase in front of it. It never means &quot;after&quot;.</td></tr>
+<tr><td class="gk">ἐμ παντὶ καιρῶι – ἐν παντὶ καιρῷ</td><td>Before labials (π, β, μ, φ), <span class="gk">ἐν</span> assimilates to <span class="gk">ἐμ</span> (section 5); inscriptions keep this longer than literature. The same phrase &quot;at every moment&quot;: the stele writes <span class="gk">ἐμ παντὶ καιρῶι</span>, the standardized literary text <span class="gk">ἐν παντὶ καιρῷ</span> (accents and iota differ in fashion too).</td><td>See ἐμ- before a word beginning with a labial: do not look up &quot;ἐμ&quot; in a dictionary, strip the shell: ἐν + that word. Conversely, in printed literature you occasionally still meet ἐμ – a sign you are reading an old copy.</td></tr>
+<tr><td class="gk">κα[ὶ] – Οἰ̣ναῖος</td><td>Two epigraphic signs (section 5): square brackets <span class="gk">[ ]</span> are letters <em>restored</em> by the modern editor where the stone has broken away (like <span class="gk">κα[ὶ]</span>, <span class="gk">τὸ[ν]</span> in Reading 3); an underdot (<span class="gk">Οἰ̣ναῖος</span>, <span class="gk">δι̣αμένειν</span>) marks a letter that is <em>still legible</em> but worn, one the editor is not fully sure of.</td><td>The question: is the stone lost entirely, or extant but faint? Lost entirely means [ ]; extant but faint means an underdot. One line of a stele can carry both, as in blocks 2 and 1 of Reading 3 themselves.</td></tr>
+<tr><td class="gk">ἐπὶ Ἡλιοδώρου – ἐπὶ τὴν ἀρχήν</td><td>One <span class="gk">ἐπί</span>, two cases, two meanings: the genitive marks the <em>period of office</em> (<span class="gk">ἐπὶ Ἡλιοδώρου ἄρχοντος</span> &quot;in the archonship of Heliodoros&quot;, block 1 of Reading 3); the accusative marks a <em>destination</em> (<span class="gk">ἀποπέμπει πάλιν ἐπὶ τὴν ἀρχήν</span> &quot;sends him back to his province&quot;, Reading 1).</td><td>Ask who or what follows ἐπί: a person in office (genitive) = a period; a place or post one is sent back to (accusative) = a direction. This is the easiest pair to self-check: just ask &quot;which case is the word after it?&quot;</td></tr>
+<tr><td class="gk">ἀντὶ – ἀντʼ</td><td><span class="gk">ἀντί</span> &quot;instead of, in exchange for&quot; before a vowel (especially the imperative ending -ε) often contracts by elision to <span class="gk">ἀντʼ</span> and drops the smooth breathing. One preposition, two faces, like the <span class="gk">κατὰ / καθʼ</span> you learned (section 5).</td><td>See an unfamiliar word beginning ἀντ- and ending with a smooth breathing mark: that is ἀντί + the next word with one vowel swallowed. Read aloud: &quot;instead of... what?&quot; – the part after the breathing mark will appear.</td></tr>
+</tbody>
+</table>
+
+
+<h2 id="exercises">12. Self-study exercises + answers</h2>
+
+<p><em>Answers appear only when printing (Ctrl+P → Save as PDF) – finish first, then print to check.</em></p>
+
+<h3>Exercise 1 – Naming noun families</h3>
+<p>The nine forms below are all taken from today&#39;s three texts. For each form: name the noun family correctly (Attic <span class="gk">ναῦς</span> group, <span class="gk">-ᾶς</span> mould, <span class="gk">-εύς</span> mould, s-group, neuter <span class="gk">-μα</span>...), the case and number, then a one-beat English meaning:</p>
+<ol>
+<li class="gk">τῷ βορρᾷ</li>
+<li class="gk">ναῦς ὁπλιτῶν πεπληρωμένας</li>
+<li class="gk">τὸν γραμματέα τοῦ δήμου</li>
+<li class="gk">τόδε τὸ ψήφισμα</li>
+<li class="gk">εἰς στήλην λιθίνην</li>
+<li class="gk">εἰκόνα χαλκῆν</li>
+<li class="gk">πολλὰς καὶ μεγάλας χρείας</li>
+<li class="gk">ἣν ἔχουσιν αἵρεσιν ἐμ παντὶ καιρῶι</li>
+<li class="gk">τὸν ἄνεμον πολίτην</li>
+</ol>
+
+<div class="answer"><div class="loesung">
+<h4>Answers 1</h4>
+<p>(1) <span class="gk">ὁ βορρᾶς</span> <span class="gk">-ᾶς</span> mould (section 2), dative singular: &quot;for the north wind&quot; – the recipient of the sacrifice stands in the dative. (2) <strong>trap!</strong> This is a postponed subject of an accusative plural: <span class="gk">τριακοσίας... ναῦς... πεπληρωμένας</span> &quot;three hundred ships manned full&quot; (section 2, Achtung). (3) <span class="gk">ὁ γραμματεύς</span> <span class="gk">-εύς</span> mould, accusative singular + dependent genitive: &quot;the secretary of the people&quot;. (4) neuter <span class="gk">-μα</span> group, accusative singular (= nominative when first): &quot;this decree&quot;; the old <span class="gk">-ε</span> ending of <span class="gk">τόδε</span> is a mark of the stele. (5) <span class="gk">ἡ στήλη</span> η-group, accusative singular + agreeing adjective <span class="gk">λιθίνην</span>: &quot;on a stone slab&quot;. (6) <span class="gk">ἡ εἰκών</span> s-group (<span class="gk">-όνος</span>), accusative singular + <span class="gk">χαλκῆν</span>: &quot;a bronze statue&quot;. (7) <span class="gk">ἡ χρεία</span> η-group, accusative plural: &quot;many great services&quot;. (8) <span class="gk">ἡ αἵρεσις</span> s-group (<span class="gk">-εως</span>), accusative singular: &quot;according to the choice they hold at every moment&quot;; <span class="gk">ἐμ</span> is assimilated <span class="gk">ἐν</span> (section 5). (9) <strong>two layers:</strong> <span class="gk">τὸν ἄνεμον</span> accusative (the object of &quot;deem&quot;) + <span class="gk">πολίτην</span> predicative second accusative after <span class="gk">εἶναι</span> in the AcI: &quot;to deem the wind a citizen&quot;.</p>
+</div></div>
+
+<h3>Exercise 2 – Completing the three-mould table</h3>
+<p>Six empty cells (the <span class="gk">γραμματεύς</span> column is given in full for comparison; all three columns follow the table of section 2):</p>
+<table>
+<thead><tr><th></th><th>ναῦς</th><th>βορρᾶς</th><th>γραμματεύς</th></tr></thead>
+<tbody>
+<tr><td>Nominative (sg)</td><td class="gk">ἡ ναῦς</td><td class="gk">ὁ βορρᾶς</td><td class="gk">ὁ γραμματεύς</td></tr>
+<tr><td>Genitive (sg)</td><td class="gk">(1)</td><td class="gk">τοῦ βορρᾶ</td><td class="gk">τοῦ γραμματέως</td></tr>
+<tr><td>Dative (sg)</td><td class="gk">τῇ νεΐ</td><td class="gk">(2)</td><td class="gk">τῷ γραμματεῖ</td></tr>
+<tr><td>Accusative (sg)</td><td class="gk">τὴν ναῦν</td><td class="gk">τὸν βορρᾶν</td><td class="gk">(3)</td></tr>
+<tr><td>Nominative (pl)</td><td class="gk">αἱ νεῆς</td><td class="gk">(4)</td><td class="gk">οἱ γραμματεῖς</td></tr>
+<tr><td>Accusative (pl)</td><td class="gk">(5)</td><td class="gk">τοὺς βορρᾶνας</td><td class="gk">(6)</td></tr>
+</tbody>
+</table>
+
+<div class="answer"><div class="loesung">
+<h4>Answers 2</h4>
+<p>(1) <span class="gk">τῆς νεώς</span>, (2) <span class="gk">τῷ βορρᾷ</span>, (3) <span class="gk">τὸν γραμματέα</span>, (4) <span class="gk">οἱ βορρᾶνες</span>, (5) <span class="gk">τὰς νᾶς</span> (or <span class="gk">νέας</span>), (6) <span class="gk">τοὺς γραμματέας</span>.</p>
+<p>Two points to self-inspect: <span class="gk">βορρᾶς</span> keeps one written face throughout the singular (<span class="gk">-ᾶς / -ᾶ / ᾷ / -ᾶν</span>: only the long/short mark changes), while <span class="gk">ναῦς</span> &quot;changes clothes&quot; between singular (stems <span class="gk">νη-/ναυ-</span>) and plural (<span class="gk">νεῆς, νᾶς</span>). Note the accusative plural: <span class="gk">νᾶς</span> is the Attic contracted form of <span class="gk">νάας</span> (the two vowels swap length), and <span class="gk">νέας</span> is a variant of the same meaning. If you wrote <span class="gk">νεῦς</span> – no such form exists in the accusative: you have borrowed the shell of the genitive <span class="gk">νεώς</span> and pasted it onto the accusative.</p>
+</div></div>
+
+<h3>Exercise 3 – Peeling one sentence with the five steps</h3>
+<p>The opening sentence of Anabasis 1,1 below has never been translated in this lesson. Apply all five steps of section 3 (axis → noun phrases → particle shell → mould → assembly), write each step on paper, and only then compare with the answer:</p>
+<p class="gk">Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο, πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος. ἐπεὶ δὲ ἠσθένει Δαρεῖος καὶ ὑπώπτευε τελευτὴν τοῦ βίου, ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι.</p>
+
+<div class="answer"><div class="loesung">
+<h4>Answers 3</h4>
+<p><strong>Step 1 (axis):</strong> two axes sharing one theme: <span class="gk">γίγνονται</span> &quot;are born, come into being&quot; and <span class="gk">ἐβούλετο... παρεῖναι</span> &quot;(the king) wanted (them) to be present&quot;. <strong>Step 2 (noun phrases):</strong> <span class="gk">Δαρείου καὶ Παρυσάτιδος</span> double genitive; <span class="gk">παῖδες δύο</span> nominative plural with postponed numeral; <span class="gk">πρεσβύτερος / νεώτερος</span> two comparative endings; <span class="gk">τὼ παῖδε ἀμφοτέρω</span> – note: this is the <strong>dual</strong>, ending <span class="gk">-ε</span>: &quot;both children&quot;. <strong>Step 3 (particle shell):</strong> <span class="gk">μὲν... δὲ</span> the contrast pair &quot;the one... the other&quot;; <span class="gk">ἐπεὶ δέ</span> &quot;when (the time came)&quot; switches the scene; <span class="gk">ὑπώπτευε</span> imperfect stretched out, &quot;kept suspecting&quot;. <strong>Step 4 (mould):</strong> <span class="gk">Δαρείου καὶ Παρυσάτιδος... γίγνονται παῖδες</span> is the source-genitive mould &quot;of D. and P. two children were born&quot;; <span class="gk">τελευτὴν τοῦ βίου</span> internal accusative &quot;the end of his life approaching&quot;; <span class="gk">ἐβούλετο + παρεῖναι</span> verb of wanting + infinitive (Lesson 12). <strong>Step 5 (assembly):</strong> &quot;Of Darius and Parysatis two children were born: the elder was Artaxerxes, the younger Cyrus. When Darius grew weak and suspected the end of his life, he wanted both children to be present (at his side).&quot; The dual <span class="gk">τὼ παῖδε</span> points to exactly two people – the correct headcount of this family; Attic prose keeps the dual here and there, and one meeting is enough to remember it.</p>
+</div></div>
+
+
+<h3>Exercise 4 – Layering a decree</h3>
+<p>The eight fragments below have been shuffled; all are copied from the stele of Reading 3. (a) Number them 1–8 in the correct order of the six-layer frame (section 4; two fragments of the same layer get the same layer number). (b) State clearly which layer each fragment belongs to:</p>
+<ol>
+<li class="gk">ἐπαινέσαι... καὶ στεφανῶσαι αὐτὸν χρυσῶι στεφάνωι</li>
+<li class="gk">μερίσαι τὸν ταμίαν τῶν στρατιωτικῶν</li>
+<li class="gk">θεοί·</li>
+<li class="gk">ἐπειδὴ Εὐμαρ〚․〛ίδας... πολλὰς καὶ μεγάλας χρείας παρέσχετο τῶι δήμωι</li>
+<li class="gk">ἐπὶ Ἡλιοδώρου ἄρχοντος</li>
+<li class="gk">ἀναγράψαι δὲ τόδε τὸ ψήφισμα... εἰς στήλην λιθίνην</li>
+<li class="gk">Λύσιστρατος Φυλαρχίδου Οἰ̣ναῖος εἶπεν·</li>
+<li class="gk">δεδόχθαι τῶι δήμωι·</li>
+</ol>
+
+<div class="answer"><div class="loesung">
+<h4>Answers 4</h4>
+<p>Order: (3) <span class="gk">θεοί</span> → (5) <span class="gk">ἐπὶ Ἡλιοδώρου</span> → (7) <span class="gk">Λύσιστρατος... εἶπεν</span> → (4) the <span class="gk">ἐπειδὴ</span> clause → (8) <span class="gk">δεδόχθαι</span> → (1) <span class="gk">ἐπαινέσαι / στεφανῶσαι</span> → (6) <span class="gk">ἀναγράψαι... εἰς στήλην</span> → (2) <span class="gk">μερίσαι τὸν ταμίαν</span>.</p>
+<p>Layer assignment: (3) = layer 1, the gods line; (5) = layer 2, the date; (7) = layer 3, the proposer; (4) = layer 4, the motive; (8) + (1) = layer 5, the resolution (<span class="gk">δεδόχθαι</span> is the key that switches layers, and each aorist infinitive after it is one decision); (6) + (2) = layer 6, the execution orders (carve on stone, who pays). Compared against the answers, you have reassembled the whole stele IG II³ 1137 from eight fragments – exactly how epigraphers rebuild broken stones: find the frame first, fill in the letters later.</p>
+</div></div>
+
+<h3>Exercise 5 – Translating the original</h3>
+<p>The passage below is the original Anabasis 1,1, the part not translated in the reading. Translate the whole passage (use the vocabulary at the end of the lesson), then check yourself: is there anywhere you nearly &quot;dropped&quot; a <span class="gk">μὲν... δὲ</span>?</p>
+<p class="gk">ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε· Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε, καὶ στρατηγὸν δὲ αὐτὸν ἀπέδειξε πάντων ὅσοι ἐς Καστωλοῦ πεδίον ἁθροίζονται.</p>
+
+<div class="answer"><div class="loesung">
+<h4>Answers 5</h4>
+<p>&quot;The elder, then, happened to be present; Cyrus he summons back from the province of which he had made him satrap, and he also appointed him general of all who assemble in the plain of Kastolos.&quot;</p>
+<p>Check: (1) <span class="gk">ὁ μὲν οὖν... Κῦρον δέ</span> – the pair <span class="gk">μὲν... δὲ</span> with <span class="gk">οὖν</span> &quot;then, thereupon&quot; squeezed in: drop the <span class="gk">δὲ</span> and you lose the &quot;while&quot;, and the sentence naturally flips to the wrong subject. (2) <span class="gk">παρών</span> is a present participle agreeing with the nominative <span class="gk">ὁ πρεσβύτερος</span>: &quot;being present&quot;. (3) <span class="gk">ἧς αὐτὸν σατράπην ἐποίησε</span> is a nested relative clause: <span class="gk">ἧς</span> = <span class="gk">τῆς ἀρχῆς</span> (gender, case and number), and <span class="gk">σατράπην</span> stands in the accusative as the &quot;double accusative&quot;: to make someone something. (4) <span class="gk">ἐς</span> is not a spelling error: Xenophon sometimes writes <span class="gk">ἐς</span> without the nu for <span class="gk">εἰς</span> – a &quot;genre signature&quot; of historiography with its Ionian coloring. (5) <span class="gk">ἁθροίζονται</span> present: &quot;assemble (by custom, every season)&quot;, exactly the habitual aspect of the clause.</p>
+</div></div>
+
+<h3>Exercise 6 – Writing Greek</h3>
+<p>Use today&#39;s vocabulary (and previously learned words) to write the following five sentences on paper. Check each sentence with the small question given at the end of the answers:</p>
+<ol>
+<li>&quot;The gods.&quot; (the opening line of a stele – exactly one word)</li>
+<li>&quot;When Darius passed away, Artaxerxes came to the throne.&quot; (use <span class="gk">ἐπεί</span> + two verbs of this lesson)</li>
+<li>&quot;The people has resolved: praise Eumaridas.&quot; (the <span class="gk">δεδόχθαι</span> formula + infinitive)</li>
+<li>&quot;Let the secretary of the people inscribe this decree on a stone slab.&quot;</li>
+<li>&quot;The Thourians sacrifice to the north wind, and voted to deem the wind a citizen.&quot;</li>
+</ol>
+
+<div class="answer"><div class="loesung">
+<h4>Answers 6</h4>
+<p>(1) <span class="gk">θεοί.</span> – exactly one word, plus the editorial full stop. The question: did you add an article? (Neuter nouns need no article in a call.)</p>
+<p>(2) <span class="gk">ἐπεὶ δὲ ἐτελεύτησε Δαρεῖος, κατέστη εἰς τὴν βασιλείαν Ἀρταξέρξης.</span> – exactly the sentence of Reading 1; <span class="gk">ἐπεί</span> + aorist for &quot;when the time came&quot;. The question: does the main verb carry its augment?</p>
+<p>(3) <span class="gk">δεδόχθαι τῶι δήμωι ἐπαινέσαι Εὐμαρίδαν.</span> – <span class="gk">τῶι δήμωι</span> dative, the infinitive uninflected for person. The question: how many explicit subjects follow <span class="gk">δεδόχθαι</span>? (None – the agent sits inside the dative.)</p>
+<p>(4) <span class="gk">ἀναγράψαι τὸν γραμματέα τοῦ δήμου τόδε τὸ ψήφισμα εἰς στήλην λιθίνην.</span> – exactly the command carved on the stele. The question: does the adjective <span class="gk">λιθίνην</span> agree in case, number and gender with <span class="gk">στήλην</span>?</p>
+<p>(5) <span class="gk">οἱ Θούριοι τῷ βορρᾷ ἔθυσαν, καὶ ἐψηφίσαντο εἶναι τὸν ἄνεμον πολίτην.</span> – as in Reading 2; <span class="gk">εἶναι</span> opens the AcI, <span class="gk">πολίτην</span> is the second (predicative) accusative. The question: is <span class="gk">ἐψηφίσαντο</span> middle or passive? (Middle: &quot;resolved for themselves&quot; – a council&#39;s vote is the council&#39;s own business.)</p>
+</div></div>
+
+<hr>
+<p style="font-size:0.85em; color:#64748b;">Lesson 24 – Graecum VN · Compiled by Trần Quốc Tân · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · When citing or reusing, credit: &quot;Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0&quot; · Exercise answers appear only when printing (Ctrl+P → Save as PDF). Reference reading: Xenophon, Anabasis 1,1 (Marchant edition, Perseus Digital Library, public domain); Aelianus, Varia historia 12,61 (Hercher 1866, via Gadsden/poesialatina, public domain); IG II³ 1137 = IG II² 844 (PHI Greek Inscriptions 347432, public domain).</p>
+
+</main>
+</body>
+</html>
