@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 27 – The articular infinitive</title>
+<style>
+  :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #1f2421; background: #fdfcf9; line-height: 1.55; }
+  body { margin: 0; background: #fdfcf9; }
+  main { max-width: 920px; margin: 0 auto; padding: 24px 28px 60px; background: #ffffff; }
+  h1 { color: #1d4e89; font-size: 1.6em; border-bottom: 2px solid #1d4e89; padding-bottom: 8px; }
+  h2 { color: #1d4e89; font-size: 1.35em; margin-top: 2em; border-bottom: 1px solid #dcd8ce; padding-bottom: 4px; }
+  h3 { color: #1d4e89; font-size: 1.1em; margin-top: 1.5em; }
+  h4 { color: #1d4e89; margin-bottom: 4px; }
+  a { color: #1d4e89; } /* link accent – matches the v2 palette (instead of default bright blue) */
+  .gk { font-family: "New Athena Unicode", "Gentium Plus", "Palatino Linotype", Georgia, serif; font-size: 1.08em; }
+  .tr { font-style: italic; color: #5a625e; } /* transliteration */
+  table { border-collapse: collapse; width: 100%; margin: 14px 0 20px; }
+  th, td { border: 1px solid #dcd8ce; padding: 7px 10px; text-align: left; vertical-align: top; }
+  thead th { background: #f3f0e8; color: #2b302d; }
+  tbody tr:nth-child(even) { background: #faf8f3; }
+  .achtung { background: #fbeeec; border: 2px solid #b3413a; border-radius: 6px; padding: 12px 16px; margin: 16px 0; }
+  .achtung p:first-child { margin-top: 0; } .achtung p:last-child { margin-bottom: 0; }
+  .tipp { background: #eef4fa; border-left: 5px solid #1d4e89; border-radius: 4px; padding: 10px 16px; margin: 16px 0; }
+  .tipp p:first-child { margin-top: 0; } .tipp p:last-child { margin-bottom: 0; }
+  .latin { background: #f1eef9; border-left: 5px solid #6d5bb8; border-radius: 4px; padding: 10px 16px; margin: 16px 0; }
+  .latin p:first-child { margin-top: 0; } .latin p:last-child { margin-bottom: 0; }
+  .info { background: #eef5ef; border-left: 5px solid #4f7d5c; border-radius: 4px; padding: 10px 16px; margin: 16px 0; font-size: 0.95em; }
+  .info p:first-child { margin-top: 0; } .info p:last-child { margin-bottom: 0; }
+  .notyet { display: inline-block; background: #ede9fe; color: #5b21b6; border: 1px solid #a78bfa; border-radius: 10px; font-size: 0.78em; padding: 1px 8px; white-space: nowrap; }
+  .star { color: #b45309; font-weight: bold; }
+  .sn { color:#94a3b8; font-size:0.8em; }
+  .toc { background: #faf8f3; border: 1px solid #dcd8ce; border-radius: 8px; padding: 12px 22px; }
+  .toc ol { margin: 8px 0; padding-left: 20px; }
+  .answer { display: none; }
+  .loesung { border: 1px dashed #5a625e; border-radius: 6px; padding: 10px 16px; margin: 10px 0 22px; }
+  @media print {
+    .answer { display: block !important; }
+    .achtung, body, main { background: #fff !important; }
+    table, tr, .achtung { page-break-inside: avoid; }
+    h2 { page-break-after: avoid; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Lesson 27: The articular infinitive – the verb in a noun's clothing, and two Argos stories on the soil of Attika</h1>
+
+<div class="toc">
+<p><strong>Contents of this lesson</strong></p>
+<ol>
+<li><a href="#s1">The map: from the bare infinitive to the articular infinitive</a></li>
+<li><a href="#s2">τὸ + infinitive: a neuter noun that knows how to do verbal work</a></li>
+<li><a href="#s3">The map of preposition + article + infinitive</a></li>
+<li><a href="#s4">The subject inside: the accusative, and verbs taking two accusatives</a></li>
+<li><a href="#s5">Relative time and negation with μή</a></li>
+<li><a href="#s6">Latin corner: gerund and gerundive</a></li>
+<li><a href="#s7">Reading strategy: three questions and the trap of the "long sandwiched attribute cluster"</a></li>
+<li><a href="#reading1">Reading 1: Apollodor 3,10 – Hermes steals Apollon's cattle</a></li>
+<li><a href="#reading2">Reading 2: Apollodor 3,14 – Poseidon, Athena and the child in the chest</a></li>
+<li><a href="#vocab">Core vocabulary</a></li>
+<li><a href="#confusables">Confusable pairs</a></li>
+<li><a href="#exercises">Self-study exercises + answers</a></li>
+</ol>
+</div>
+
+<div class="tipp">
+<p><strong>After this lesson you can:</strong> (1) recognize an articular infinitive (<span class="gk">τὸ / τοῦ / τῷ / τὸ</span> + infinitive) and read off its function: subject, predicate, object, or a cluster after a preposition; (2) translate the common patterns <span class="gk">διὰ τὸ</span>, <span class="gk">ἐν τῷ</span>, <span class="gk">μετὰ τὸ</span>, <span class="gk">πρὸς τὸ</span>, <span class="gk">τοῦ</span> + <span class="gk">ἕνεκα</span> without mistranslating them as clauses; (3) identify the accusative subject standing inside the infinitive and choose the right negative <span class="gk">μή</span>; (4) most importantly: tell the <em>bare</em> infinitive (after <span class="gk">θέλω</span>, <span class="gk">κελεύω</span>, <span class="gk">δοκέω</span>) from the <em>articular</em> infinitive, even when an intervening noun wears a mask; (5) read two Argos and Athens myth narratives in full from Apollodor's Library.</p>
+</div>
+
+<h2 id="s1">1. The map: from the bare infinitive to the articular infinitive</h2>
+
+<p>The infinitive has so far always appeared <em>stark bare</em>: <span class="gk">παιδεύειν</span> is one block, and wherever it stands it <em>does not change shape</em>. You have known it as subject and object since Lesson 4, as the core of the AcI carrying relative time in Lesson 18, and inside indirect speech in Lesson 25. But a Greek noun <em>always walks in the garment of its article</em> (<span class="gk">ὁ λόγος, τοῦ λόγου, τῷ λόγῳ, τὸν λόγον</span>), and when the infinitive wants <strong>to do a noun's work completely</strong> (act as the subject of the sentence, combine with a preposition, stand after a conjunction governing a case), Greek gives it that garment: the neuter article <strong>τὸ</strong>, declined across all four cases.</p>
+
+<table>
+<thead><tr><th>Today's piece</th><th>The gap it fills</th><th>Where below</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">τὸ</span> + infinitive: a nominalized, declinable infinitive</td><td>So far the infinitive could combine only with <em>verbs</em> (the AcI, after <span class="gk">θέλω</span>); to combine with a <em>preposition</em>, with a <em>sentence</em>, to stand openly as a subject, it needs the form of a noun</td><td>Sections 2–4</td></tr>
+<tr><td>The standard clusters after prepositions and the common patterns</td><td>Lesson 22 gave you preposition + noun; today a preposition can also embrace a whole <em>action</em>: <span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> "because they were unable to find any track"</td><td>Sections 3, 5, 7</td></tr>
+</tbody>
+</table>
+
+<p>The standard reference to look things up: Smyth, <em>Greek Grammar for Colleges</em>, §§2025–2032 calls the whole phenomenon <em>the infinitive with the article</em> (articular infinitive); §2028 states the rule of negation <span class="gk">μή</span>; §2030 states when the article appears: <em>the article is used regularly whenever the relation of the infinitive to another word must be expressed by the genitive, dative, or a preposition</em>. That is the signpost of the whole lesson.</p>
+
+<p>Both readings today are taken from the <strong>Βιβλιοθήκη</strong> (Library) attributed to Apollodor: the story of Hermes stealing Apollon's cattle while still in his cradle (3,10), and the contest of Poseidon and Athena over the land of Attika together with the fate of the child Erichthonios in the chest forbidden to open (3,14). A surprising find waits for you in section 7: in <em>both chapters together</em>, the articular infinitive actually appears <strong>exactly once</strong>; the rest is bare infinitives and "long sandwiched attribute clusters". Today's lesson is therefore a lesson in the <em>discriminating eye</em>: knowing how to make something is knowing how to recognize a counterfeit.</p>
+
+<div class="tipp">
+<p><strong>Pattern:</strong> a word in Greek is joined into a sentence in four ways of connecting: as the verb of a clause, as a bare object of another verb, as an attribute (agreeing in gender-case-number), or as a nominalization (article + noun ending). The participle of Lesson 19 took the third road; today the infinitive takes the fourth. This four-way system explains almost every "special phenomenon" you will still meet.</p>
+</div>
+
+<h2 id="s2">2. τὸ + infinitive: a neuter noun that knows how to do verbal work</h2>
+
+<p>The articular infinitive is a <strong>neuter noun</strong>: it is declined across all four cases (there is no vocative), and each case carries a task the way any noun does (Smyth §2026). Take the pattern <span class="gk">ποιεῖν</span> "to do" as the model:</p>
+
+<table>
+<thead><tr><th>Case</th><th>Form</th><th>Literal meaning</th><th>Learned meaning</th></tr></thead>
+<tbody>
+<tr><td>Nominative</td><td class="gk">τὸ ποιεῖν</td><td>"the doing"</td><td>to do (as a concept)</td></tr>
+<tr><td>Genitive</td><td class="gk">τοῦ ποιεῖν</td><td>"of the doing"</td><td>of/for doing... (limitation, after prepositions)</td></tr>
+<tr><td>Dative</td><td class="gk">τῷ ποιεῖν</td><td>"for the doing"</td><td>by doing, at the same time as doing</td></tr>
+<tr><td>Accusative</td><td class="gk">τὸ ποιεῖν</td><td>"the doing" (as object)</td><td>to do (as the object of a verb)</td></tr>
+</tbody>
+</table>
+
+<p>Its three noun trades (Smyth §2027):</p>
+
+<table>
+<thead><tr><th>Trade</th><th>Example</th><th>Translit.</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>As subject</td><td class="gk">τὸ λαλεῖν ῥᾴδιον ἐστίν.</td><td class="tr">to laleîn rhḗdion estín.</td><td>To talk is easy.</td></tr>
+<tr><td>As predicate after the verb "to be"</td><td class="gk">τὸ μὲν ἀδικεῖν αἰσχρόν, τὸ δὲ ἀδικεῖσθαι δυστυχές.</td><td class="tr">to mèn adikeîn aischrón, to dè adikeîsthai dystychés.</td><td>To do wrong is shameful, to suffer wrong is wretched.</td></tr>
+<tr><td>As object</td><td class="gk">ἐπίσταμαι τὸ γράφειν.</td><td class="tr">epístamai to gráphein.</td><td>I know how to write.</td></tr>
+</tbody>
+</table>
+
+<p>Four observations: (1) the predicate adjective must be <em>neuter</em> to match (<span class="gk">ῥᾴδιον</span>, <span class="gk">αἰσχρόν</span>): the articular infinitive is neuter, no longer an "abstract neuter" but a real noun; (2) accusative and nominative are <em>identical in form</em> <span class="gk">τὸ</span>: tell them apart by their task in the sentence, exactly as you tell <span class="gk">τὸ ἀγαθόν</span> as subject from object; (3) in its object trade it often follows the verbs of "knowing/doing/choosing" that the bare infinitive already knows well: the pair <span class="gk">μέμφομαι τὸ ποιεῖν</span> and <span class="gk">μέμφομαι ποιεῖν</span> both exist, the article only stresses "the deed" as a named block; (4) inside the package even an <em>adverb</em> still fits, and the genitive can be a <em>genitive of comparison</em> (Lesson 09b): <span class="gk">τὸ ζῆν περὶ πλείονος ἐποιησάμεθα τοῦ καλῶς ἀποθανεῖν</span> <span class="tr">(tò zên perì pleíonos epoiēsámetha toû kalôs apothaneîn)</span> "we made living count for more than dying nobly": <span class="gk">τὸ ζῆν</span> is the object of <span class="gk">ἐποιησάμεθα</span>, and <span class="gk">τοῦ καλῶς ἀποθανεῖν</span> is a genitive of comparison attached to <span class="gk">πλείονος</span>, with the adverb <span class="gk">καλῶς</span> accompanying the infinitive exactly as it would accompany a finite verb.</p>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> do not equate every <span class="gk">τὸ</span> standing next to an infinitive. <span class="gk">θέλω τὸ πράττειν</span> is an articular infinitive (object); but <span class="gk">θέλω τὸν πατέρα ἰδεῖν</span> is an ordinary AcI, where <span class="gk">τὸν πατέρα</span> is the article of the <em>noun</em> "father", and <span class="gk">ἰδεῖν</span> a bare infinitive. The discriminating question is just one: <strong>does the article go with the infinitive or with the noun?</strong> The sentence's meaning hardly changes, but "what we attribute to what" changes completely, and once the sentence grows complex (section 7) that is the difference between reading it right and misunderstanding it.</p>
+</div>
+
+<div class="tipp">
+<p><strong>Pattern:</strong> the articular infinitive is "an action packed into a thing". Each time you meet one, try translating it with a noun of your own language: <span class="gk">τὸ γράφειν</span> = "the writing", then loosen it according to the context ("the act of writing", "the way of writing", a bare "to write"). Use whichever rendering keeps the infinitive's function in the sentence.</p>
+</div>
+
+<h2 id="s3">3. The map of preposition + article + infinitive</h2>
+
+<p>This is where the articular infinitive lives most in real texts (Smyth §2030: when the relation needs a preposition, the article is obligatory). The preposition stands in front, the article carries exactly the case that preposition demands, the infinitive follows; the whole cluster is a <em>package of action</em> that you can hold, place, and line up with other nouns. The table below is a map of the most common patterns, ordered by the case of the article:</p>
+
+<table>
+<thead><tr><th>Pattern</th><th>Case</th><th>Core meaning</th><th>How to translate</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td class="gk">διὰ τὸ + infinitive</td><td>accusative</td><td>through "the deed"</td><td>because... / owing to...</td><td class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</td></tr>
+<tr><td class="gk">διὰ τοῦ + infinitive</td><td>genitive</td><td>by means of "the deed"</td><td>by...</td><td class="gk">διὰ τοῦ λέγειν πείθει</td></tr>
+<tr><td class="gk">ἐκ τοῦ + infinitive</td><td>genitive</td><td>out of "the deed"</td><td>because (from the result of the deed)...</td><td>no example yet in the readings of this course</td></tr>
+<tr><td class="gk">ἐν τῷ + infinitive (present)</td><td>dative</td><td>in "the deed" going on</td><td>while..., in the midst of...</td><td class="gk">ἐν τῷ φεύγειν ἐκραύγαζεν</td></tr>
+<tr><td class="gk">ἐν τῷ + infinitive (aorist)</td><td>dative</td><td>in "the deed" completed</td><td>after...</td><td class="gk">ἐν τῷ βασιλεῦσαι Κέκροπα</td></tr>
+<tr><td class="gk">ἐπὶ τῷ + infinitive</td><td>dative</td><td>on the basis of "the deed"</td><td>on condition that..., after having...</td><td class="gk">ἐπὶ τῷ νικᾶν ἀνεχώρησεν</td></tr>
+<tr><td class="gk">μετὰ τὸ + infinitive</td><td>accusative</td><td>after "the deed"</td><td>after...</td><td class="gk">μετὰ τὸ ἀνοῖξαι ἔφυγον</td></tr>
+<tr><td class="gk">μετὰ τοῦ + infinitive</td><td>genitive</td><td>together with "the deed"</td><td>along with..., at the same time as...</td><td class="gk">μετὰ τοῦ γελᾶν</td></tr>
+<tr><td class="gk">πρὸς τὸ + infinitive</td><td>accusative</td><td>toward "the deed"</td><td>in order to..., with a view to...</td><td class="gk">πρὸς τὸ ἴχνος λαβεῖν</td></tr>
+<tr><td class="gk">πρό / ἕνεκα / ὑπὲρ τοῦ + infinitive</td><td>genitive</td><td>before / for the sake of "the deed"</td><td>so that..., to keep from...</td><td class="gk">ὑπὲρ τοῦ σῴζειν τοὺς παῖδας</td></tr>
+</tbody>
+</table>
+
+<p>One observation on the "same prefix, different case" pairs: <span class="gk">διὰ</span> forks into two roads according to the case of its article (accusative = cause, genitive = means); <span class="gk">μετὰ</span> does the same (accusative = after, genitive = accompanying). That is precisely the two-sidedness of prepositions that Lesson 22 taught, now applied to a whole action. The pattern <span class="gk">ἐκ τοῦ</span> shares its causal sense with <span class="gk">διὰ τὸ</span> ("out of the very deed") but is far rarer: it has not yet appeared in the readings of this course, keep it in store for recognition – meet a cluster "preposition + article + infinitive" and you already know the way to translate it.</p>
+
+<p>The only example of the table lies in Reading 1, and it deserves to be called the "most expensive" sentence of the block: <span class="gk">οὐκ ἔχειν δὲ εἰπεῖν ποῖ ποτε ἠλάθησαν διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> "and they could not say where the cattle had vanished, because they were unable to find any track". The articular infinitive <span class="gk">εὑρεῖν</span> (aorist) sits snugly inside the causal package <span class="gk">διὰ τὸ</span>; the subject inside is understood as "the people of Pylos". A whole clause "because they could not find the track" is compressed into six words.</p>
+
+<div class="tipp">
+<p><strong>Pattern:</strong> the pattern preposition + article + infinitive is a ready-made "translation aid": meet <span class="gk">διὰ τὸ</span> and just write "because", <span class="gk">ἐν τῷ</span> write "while/after" (look at the tense of the infinitive!), <span class="gk">μετὰ τὸ</span> write "after", <span class="gk">πρὸς τὸ</span> write "in order to". Start with the scaffold translation, then loosen it into natural English: that is why these patterns should be learned like a conjunction, not like a dry grammar formula.</p>
+</div>
+
+<h2 id="s4">4. The subject inside: the accusative, and verbs taking two accusatives</h2>
+
+<p>The infinitive is not conjugated for person, but its action still needs a <em>doer</em>. When an articular infinitive (or a bare infinitive in an AcI) carries its own subject, that subject stands in the <strong>accusative</strong>, in exactly the pattern you have known since Lesson 18:</p>
+
+<table>
+<thead><tr><th>Example</th><th>Translit.</th><th>Subject inside the infinitive</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td class="gk">ἐν τῷ τὸν πατέρα ἀπαγγεῖλαι πάντες ἔφυγον.</td><td class="tr">en tōi tòn patéra apangeîlai pántes éphygon.</td><td><span class="gk">τὸν πατέρα</span></td><td>When the father announced the news, everyone fled.</td></tr>
+<tr><td class="gk">διὰ τὸ τοὺς θεοὺς οὕτω βουλεύειν θαυμάζομεν.</td><td class="tr">dià to toùs theoùs hoûtos bouleúein thaumázomen.</td><td><span class="gk">τοὺς θεούς</span></td><td>Because the gods plan so, we marvel greatly.</td></tr>
+<tr><td class="gk">ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι.</td><td class="tr">édoke toîs theoîs póleis katalabésthai.</td><td><span class="gk">τοῖς θεοῖς</span> (dative of the main verb, pulled up as the doer)</td><td>The gods decided to take possession of the cities (Reading 2).</td></tr>
+</tbody>
+</table>
+
+<p>One exception worth remembering (Smyth 2032c): if the infinitive is about <em>the very subject of the main verb</em>, the subject may stand in the nominative, because there is no one to "hand over": <span class="gk">ἐπὶ τούτου ἔδοξε ... καταλαβέσθαι</span> "in that king's reign (the gods) decided to take the cities" is the familiar type of sentence from narrative texts.</p>
+
+<p>And a gift from Lesson 2: the <strong>double accusative</strong> quietly thrives inside the infinitive. Verbs that take two accusatives (<span class="gk">διδάσκω τινά τι</span> "to teach someone something", <span class="gk">ἐρωτάω τινά τι</span> "to ask someone something") keep that pair when they become infinitives: <span class="gk">διὰ τὸ διδάσκειν τοὺς νέους τὴν μουσικήν</span> "because he teaches the young music". Do not be surprised to see two accusatives lined up after one infinitive: count the person first, the thing second.</p>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> the classic error in translating <span class="gk">ἐν τῷ τὸν βασιλέα ἥκειν</span> is reading <span class="gk">τὸν βασιλέα</span> as the object of the main verb ("in the king arrives"?). The self-check: cover the infinitive and see whether the main clause lacks an object; if the main clause is already complete, that accusative is the <em>subject inside</em> the infinitive.</p>
+</div>
+
+<h2 id="s5">5. Relative time and negation with μή</h2>
+
+<p>Inside the articular infinitive, tense is still <strong>relative time</strong>, exactly as Lessons 18 and 25 established it: present = simultaneous with the main verb; aorist = before it (or once); perfect = before it, with the result still standing; future = after it. The pair pattern <span class="gk">ἐν τῷ</span> is where this shows most clearly: <span class="gk">ἐν τῷ</span> + present = "while", <span class="gk">ἐν τῷ</span> + aorist = "after".</p>
+
+<table>
+<thead><tr><th>Tense of the infinitive</th><th>Tilt relative to the main verb</th><th>Example from the readings</th><th>Read as</th></tr></thead>
+<tbody>
+<tr><td>present</td><td>simultaneous</td><td class="gk">ἀθάνατον θέλουσα ποιῆσαι</td><td>wanting to make (it) immortal (while rearing it, the wish holds all along)</td></tr>
+<tr><td>aorist</td><td>once / a single beat</td><td class="gk">ὅπλα κατασκευάσαι θέλουσα</td><td>wanting to forge weapons (a thing to be settled in one stroke)</td></tr>
+<tr><td>aorist</td><td>the action is negated</td><td class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</td><td>because they were unable to find the track (the finding never happens)</td></tr>
+<tr><td>present</td><td>a prohibition in force</td><td class="gk">ἀπειποῦσα τὴν κίστην ἀνοίγειν</td><td>forbidding (the girls) to open the chest (no opening, for as long as it takes)</td></tr>
+</tbody>
+</table>
+
+<p>On negation, the rule is short and hard (Smyth §2028): <strong>the negative of the articular infinitive is <span class="gk">μή</span></strong>, even when the ordinary sense is a very "real" not. Reading 1 describes something utterly "real" (the cattle really did vanish), and still writes <span class="gk">διὰ τὸ μὴ εὑρεῖν</span>, not <span class="gk">διὰ τὸ οὐχ εὑρεῖν</span>: the action lies inside the "package of doing", and the package carries the color of <span class="gk">μή</span> the way everything colored by expectation and will does. The same logic governs <span class="gk">ἀπειποῦσα ... ἀνοίγειν</span> in Reading 2: the verb "forbid" puts on <span class="gk">μή</span> by itself, so the bare infinitive after it needs no explicit negative.</p>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> compare with Lesson 26: in an <em>adverbial clause of actual result</em> (<span class="gk">ὥστε</span> + indicative) the negative is <span class="gk">οὐ</span>, because that clause reports a fact; in an <em>infinitive</em> the negative is almost always <span class="gk">μή</span>. Meet an <span class="gk">οὐ</span> standing right before an infinitive, look again: either it is an indicative clause with a finite verb, or you have just found one of the rare "factual" senses that needs the context to be read carefully.</p>
+</div>
+
+<h2 id="s6">6. Latin corner: gerund and gerundive</h2>
+
+<div class="latin">
+<p><strong>Latin corner:</strong> Latin <em>does not have</em> an articular infinitive: in Latin an infinitive never takes an article, so every time Greek packs an action into a noun to carry it along with a preposition, Latin must "unpack" it into a clause or use its own two nominalizing forms. The <strong>gerund</strong> is an indeclinable neuter verbal noun: <em>ars legendi</em> "the art of reading" (compare <span class="gk">ἡ τοῦ ἀναγιγνώσκειν τέχνη</span>, the same genitive pattern!). The <strong>gerundive</strong> is a passive verbal adjective colored with must-be-done: <em>ad libros legendos venio</em> "I come to read the books" (the noun declines along, the gerundive agrees with it in gender-case-number). Add the pattern <em>causā / gratiā</em> + gerund genitive: <em>docendi causā</em> "for the sake of teaching" is exactly <span class="gk">διδάσκειν ἕνεκα</span>, word for word. And the Greek patterns that open with a preposition are translated in Latin by a clause: <span class="gk">ἐν τῷ ἀκούειν</span> becomes <em>dum audit</em> or <em>cum audiret</em>; <span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> becomes <em>quod vestigia invenire non poterant</em> "because they could not find the track": the same content, but Latin must grow a full subject-verb, while Greek drops a six-word package and lets the reader rebuild it.</p>
+<p>Anyone studying both languages will see here a beautiful example of a general law: <em>each language chooses the smallest part of speech to compress</em>. Greek compresses the action with an article; Latin compresses it with a nominalizing ending. Understand "what is being compressed" and both sides light up at once.</p>
+</div>
+
+<h2 id="s7">7. Reading strategy: three questions and the trap of the "long sandwiched attribute cluster"</h2>
+
+<p>Three questions, asked in the right place, in the right order:</p>
+<ol>
+<li><strong>Who does this article belong to?</strong> Look across the cluster: if right after the article (or after a few intervening attributes) comes an infinitive ending in <span class="gk">-ειν/-σαι/-ναι/-εισθαι</span>, you are holding an articular infinitive; if it is a noun or adjective, the article is only doing its everyday job.</li>
+<li><strong>If it is an infinitive: what role does it play?</strong> Is there a preposition in front of the article (consult the map in section 3); if not, ask whether it is subject, predicate or object (section 2).</li>
+<li><strong>Who is the subject inside, and what is the negative?</strong> Scan the "floating" accusatives nearby (section 4) and confirm the negative color <span class="gk">μή</span> (section 5).</li>
+</ol>
+
+<p>And now the part about "spotting counterfeits". If you sweep today's two Apollodor chapters with question number 1, the result is surprising: <strong>exactly one</strong> true articular infinitive (<span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span>); every other pair of "article + infinitive-looking-nearby" is a <em>long sandwiched attribute cluster</em> belonging to a noun:</p>
+
+<table>
+<thead><tr><th>Sentence</th><th>Verdict</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td class="gk">Ἀθηνᾶ παρεγένετο πρὸς Ἥφαιστον, ὅπλα κατασκευάσαι θέλουσα.</td><td>bare infinitive</td><td><span class="gk">κατασκευάσαι</span> is the bare object of <span class="gk">θέλουσα</span>; no article comes anywhere near it</td></tr>
+<tr><td class="gk">ἀπειποῦσα τὴν κίστην ἀνοίγειν.</td><td>bare infinitive</td><td><span class="gk">τὴν κίστην</span> is the article of the noun "chest" (object of <span class="gk">ἀνοίγειν</span> inside); <span class="gk">ἀνοίγειν</span> is bare after the verb of forbidding <span class="gk">ἀπειπέω</span></td></tr>
+<tr><td class="gk">ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι.</td><td>bare infinitive</td><td><span class="gk">τοῖς θεοῖς</span> is the article of "the gods"; <span class="gk">καταλαβέσθαι</span> is bare after <span class="gk">δοκέω</span></td></tr>
+<tr><td class="gk">καὶ τὰς τοῦ θεοῦ δωρήσασθαι θέλων χάριτας ἀνθρώποις.</td><td>bare infinitive (hyperbaton trap)</td><td><span class="gk">τὰς ... χάριτας</span> is <em>one</em> object cluster "the god's favors" split in two by the infinitive <span class="gk">δωρήσασθαι</span> (bare, after <span class="gk">θέλων</span>); the accusative of person <span class="gk">ἀνθρώποις</span> stands at the far end</td></tr>
+</tbody>
+</table>
+
+<p>A quick-reference table for the end of the lesson, to carry along while reading:</p>
+<table>
+<thead><tr><th>Meet in a text</th><th>Read as</th><th>Remember</th></tr></thead>
+<tbody>
+<tr><td class="gk">διὰ τὸ + infinitive</td><td>"because..."</td><td>the negative is always <span class="gk">μή</span></td></tr>
+<tr><td class="gk">ἐν τῷ + present / aorist</td><td>"while..." / "after..."</td><td>the tense of the infinitive decides</td></tr>
+<tr><td class="gk">μετὰ τὸ + infinitive</td><td>"after..."</td><td>accusative; contrast <span class="gk">μετὰ τοῦ</span> "along with"</td></tr>
+<tr><td class="gk">πρὸς τὸ + infinitive</td><td>"in order to..."</td><td>a close relative of <span class="gk">πρὸς</span> + goal of motion</td></tr>
+<tr><td class="gk">ἕνεκα / ὑπὲρ / πρό τοῦ + infinitive</td><td>"so that..."; <span class="gk">τοῦ μή</span> = "to keep from..."</td><td>purpose, including negated purpose</td></tr>
+<tr><td class="gk">τὸ + infinitive without preposition</td><td>subject / predicate / object</td><td>try reading "the deed of..." first</td></tr>
+<tr><td>article + noun + a dangling infinitive nearby</td><td>counterfeit alert</td><td>ask: does the article embrace the noun or the action?</td></tr>
+</tbody>
+</table>
+
+<div class="achtung">
+<p><strong>Watch out:</strong> two errors a full stop apart: (1) <em>adding</em> an article to the infinitive after <span class="gk">θέλω</span>, <span class="gk">κελεύω</span>, <span class="gk">δοκέω</span>: wrong, these verbs keep the infinitive bare; (2) <em>omitting</em> the article when the infinitive combines with a preposition or acts openly as a subject: missing, because that is exactly where §2030 makes the article obligatory. One combined self-check: <em>can the cluster be read with the words "the deed of" standing after the preposition?</em> If yes, the article is needed; if not, leave it bare.</p>
+</div>
+
+<h2 id="reading1">8. Reading 1: Apollodor 3,10 – Hermes steals Apollon's cattle</h2>
+
+<div class="info">
+<p><strong>Source note.</strong> The <strong>Βιβλιοθήκη</strong> (Library) attributed to Apollodor, a mythological handbook compiled around the 1st to 2nd century AD, is the most important surviving source that tells the Greek legends in a continuous thread. Text: chapter 3,10 of the Perseus Hopper, after the Frazer 1921 edition (Loeb, public domain), collated sentence by sentence with the original. Today's passage is 3,10,2: the story of Hermes stealing Apollon's cattle while still in his cradle and then inventing the lyre, one of the most beloved stories of Greek mythology.</p>
+<p><strong>Why read this passage in this lesson?</strong> This is the "real training ground" of the infinitive: bare infinitives line up after <span class="gk">ἔφασκον</span>, <span class="gk">κελεύοντος</span>, <span class="gk">ἤθελε</span>, and the one and only articular infinitive of both chapters sits snugly inside the most expensive sentence. The passage also taps into nearly the whole system you have learned: <span class="gk">ἵνα</span> + subjunctive (Lesson 16), the genitive absolute (Lesson 20), <span class="gk">αἰτιάομαι</span> and <span class="gk">φωράω</span>, <span class="gk">λανθάνω</span> (Lesson 26 vocabulary), the <span class="gk">τίθημι</span> family (Lesson 23), <span class="gk">ἀκούω</span> + genitive (Lesson 12), intervening attributes (Lesson 15), the pebble <span class="gk">ψῆφος</span> (Lesson 24).</p>
+</div>
+
+<h3>Block 1 – the theft with every trace cleaned away (3,10,2, part one)</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">1</span> Μαῖα μὲν οὖν ἡ πρεσβυτάτη Διὶ συνελθοῦσα ἐν ἄντρῳ τῆς Κυλλήνης Ἑρμῆν τίκτει.<span class="sn">2</span>  οὗτος ἐν σπαργάνοις ἐπὶ τοῦ λίκνου κείμενος, ἐκδὺς εἰς Πιερίαν παραγίνεται, καὶ κλέπτει βόας ἃς ἔνεμεν Ἀπόλλων.<span class="sn">3</span>  ἵνα δὲ μὴ φωραθείη ὑπὸ τῶν ἰχνῶν, ὑποδήματα τοῖς ποσὶ περιέθηκε, καὶ κομίσας εἰς Πύλον τὰς μὲν λοιπὰς εἰς σπήλαιον ἀπέκρυψε, δύο δὲ καταθύσας τὰς μὲν βύρσας πέτραις καθήλωσε, τῶν δὲ κρεῶν τὰ μὲν κατηνάλωσεν ἑψήσας τὰ δὲ κατέκαυσε: καὶ ταχέως εἰς Κυλλήνην ᾤχετο.</p>
+<p>Translation: "Maia, the eldest of the sisters, after living with Zeus in the cave of Kyllene, gives birth to Hermes. The baby, still lying in his swaddling clothes in the cradle, slips them off and appears in Pieria, and steals the cattle that Apollon was pasturing. So as not to be detected by their tracks, he fastened sandals on his feet, and after driving them to Pylos he hid the rest of the cattle in a cave; two of them he slaughtered: their skins he nailed to a rock, and of their flesh he boiled and consumed one part and burned the other; then he hurried back to Kyllene."</p>
+<ul>
+<li><span class="gk">Μαῖα μὲν οὖν ἡ πρεσβυτάτη ... τίκτει</span> – the familiar genealogical beat of the Library: <span class="gk">μέν</span> introduces the topic, the aorist participle <span class="gk">συνελθοῦσα</span> "after living with" anchors the prehistory, and the verb <span class="gk">τίκτει</span>, a historic present (Lesson 12), seals the event.</li>
+<li><span class="gk">ἐν σπαργάνοις ἐπὶ τοῦ λίκνου κείμενος, ἐκδὺς ... παραγίνεται</span> – three participles tumble into one another: the present <span class="gk">κείμενος</span> paints the background scene (Lesson 19), the aorist <span class="gk">ἐκδύς</span> "having slipped off (the swaddling clothes)" opens the action; <span class="gk">ἐπὶ τοῦ λίκνου</span> is <span class="gk">ἐπί</span> + genitive (Lesson 22): "in the cradle".</li>
+<li><span class="gk">κλέπτει βόας ἃς ἔνεμεν Ἀπόλλων</span> – <span class="gk">ἃς</span> is a relative pronoun in the accusative (Lesson 15): "the cattle <em>that</em> Apollon was pasturing"; <span class="gk">κλέπτει</span> is a historic present: the story told as if unfolding now. The verb's base is <span class="gk">κλέπτω</span> (today's vocabulary).</li>
+<li><span class="gk">ἵνα δὲ μὴ φωραθείη ὑπὸ τῶν ἰχνῶν</span> – negated purpose (Lesson 16): <span class="gk">ἵνα μὴ</span> + aorist subjunctive <em>passive</em> <span class="gk">φωραθείη</span> of <span class="gk">φωράω</span> (Lesson 26 vocabulary); the passive agent <span class="gk">ὑπό</span> + genitive (Lesson 10); "so as not to be detected by the tracks". The word <span class="gk">ἴχνος</span> (today's vocabulary) is already a quiet "piece of evidence" here: it will become the key to the most expensive sentence of the next block.</li>
+<li><span class="gk">τὰς μὲν ... δύο δὲ ... τὰς μὲν ... τὰ δὲ</span> – two layers of <span class="gk">μέν/δέ</span> stacked: dividing the cattle (most hidden, two slaughtered), then dividing the meat (boiled, burned): Apollodor's prose counts property in a very tidy ledger.</li>
+<li><span class="gk">ᾤχετο</span> – "departed, vanished": the middle verb <span class="gk">οἴχομαι</span> with its long augment; here it also reveals a temperament: once the job is done, he is gone.</li>
+</ul>
+
+<h3>Block 2 – the lyre traded for cattle: the most expensive sentence of the whole lesson (3,10,2, part two)</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">4</span> καὶ εὑρίσκει πρὸ τοῦ ἄντρου νεμομένην χελώνην.<span class="sn">5</span>  ταύτην ἐκκαθάρας, εἰς τὸ κύτος χορδὰς ἐντείνας ἐξ ὧν ἔθυσε βοῶν καὶ ἐργασάμενος λύραν εὗρε καὶ πλῆκτρον.<span class="sn">6</span>  Ἀπόλλων δὲ τὰς βόας ζητῶν εἰς Πύλον ἀφικνεῖται, καὶ τοὺς κατοικοῦντας ἀνέκρινεν.<span class="sn">7</span>  οἱ δὲ ἰδεῖν μὲν παῖδα ἐλαύνοντα ἔφασκον, οὐκ ἔχειν δὲ εἰπεῖν ποῖ ποτε ἠλάθησαν διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι.<span class="sn">8</span>  μαθὼν δὲ ἐκ τῆς μαντικῆς τὸν κεκλοφότα πρὸς Μαῖαν εἰς Κυλλήνην παραγίνεται, καὶ τὸν Ἑρμῆν ᾐτιᾶτο.<span class="sn">9</span>  ἡ δὲ ἐπέδειξεν αὐτὸν ἐν τοῖς σπαργάνοις.<span class="sn">10</span>  Ἀπόλλων δὲ αὐτὸν πρὸς Δία κομίσας τὰς βόας ἀπῄτει.<span class="sn">11</span>  Διὸς δὲ κελεύοντος ἀποδοῦναι ἠρνεῖτο.<span class="sn">12</span>  μὴ πείθων δὲ ἄγει τὸν Ἀπόλλωνα εἰς Πύλον καὶ τὰς βόας ἀποδίδωσιν.<span class="sn">13</span>  ἀκούσας δὲ τῆς λύρας ὁ Ἀπόλλων ἀντιδίδωσι τὰς βόας.<span class="sn">14</span>  Ἑρμῆς δὲ ταύτας νέμων σύριγγα πάλιν πηξάμενος ἐσύριζεν.<span class="sn">15</span>  Ἀπόλλων δὲ καὶ ταύτην βουλόμενος λαβεῖν, τὴν χρυσῆν ῥάβδον ἐδίδου ἣν ἐκέκτητο βουκολῶν.<span class="sn">16</span>  ὁ δὲ καὶ ταύτην λαβεῖν ἀντὶ τῆς σύριγγος ἤθελε καὶ τὴν μαντικὴν ἐπελθεῖν: καὶ δοὺς διδάσκεται τὴν διὰ τῶν ψήφων μαντικήν.<span class="sn">17</span>  Ζεὺς δὲ αὐτὸν κήρυκα ἑαυτοῦ καὶ θεῶν ὑποχθονίων τίθησι.</p>
+<p>Translation: "And he finds a tortoise grazing in front of the cave. After cleaning it out, he stretched strings across the shell, from the cattle he had slaughtered, and having crafted the lyre he discovered it along with the plectrum. Apollon, searching for the cattle, comes to Pylos and interrogates the inhabitants. They said they had seen a child driving them along, but could not say where the cattle had vanished, because they were unable to find any track. Having learned through the art of divination the identity of the thief, Apollon comes to Maia in Kyllene and accused Hermes; she showed him the baby in his swaddling clothes. Apollon took him to Zeus and demanded the cattle back; at Zeus' command to return them he refused. Since he would not be persuaded, he led Apollon to Pylos and gave back the cattle. Hearing the lyre, Apollon handed the cattle over in exchange. Hermes, pasturing them, made himself a pan-pipe again and played on it. Apollon wanted that too, and gave the golden rod that he had acquired while herding. He in turn wanted to take this in exchange for the pan-pipe, and to learn the art of divination as well: having handed it over, he is taught the pebble-divination art. And Zeus makes him the herald of himself and of the gods below the earth."</p>
+<ul>
+<li><span class="gk">οἱ δὲ ἰδεῖν μὲν παῖδα ἐλαύνοντα ἔφασκον, οὐκ ἔχειν δὲ εἰπεῖν ...</span> – a double AcI bridge: <span class="gk">ἔφασκον</span> "they kept saying that" (imperfect of <span class="gk">φημί</span>, Lesson 17) leads two bare infinitives <span class="gk">ἰδεῖν</span> "to have seen" and <span class="gk">εἰπεῖν</span> "to be able to say", wearing the pair <span class="gk">μέν/δέ</span>: the people of Pylos do not accuse, they simply... do not know. Leading verb + bare infinitive: pattern A of the whole lesson.</li>
+<li><span class="gk">ποῖ ποτε ἠλάθησαν διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> – the most expensive sentence: <span class="gk">ἠλάθησαν</span> is the pluperfect "had escaped notice" of <span class="gk">λανθάνω</span> (Lesson 26 vocabulary): the cattle "had slipped from attention" who knows how long ago; and the cause is compressed in the one and only articular infinitive of both chapters: <span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> "because they were unable to find any track" (already unpacked in section 3). The very sandals of Block 1 erased the tracks: the told detail and the grammatical instrument say the same thing, <em>there are no footprints left</em>.</li>
+<li><span class="gk">μαθὼν δὲ ἐκ τῆς μαντικῆς τὸν κεκλοφότα</span> – the perfect participle <span class="gk">κεκλοφότα</span> "the one who <em>has</em> stolen" of <span class="gk">κλέπτω</span> (today's vocabulary): Apollon needs no evidence, only his own art of divination; the accusative <span class="gk">τὸν κεκλοφότα</span> is the object of <span class="gk">μαθών</span>.</li>
+<li><span class="gk">τὸν Ἑρμῆν ᾐτιᾱτο</span> – the imperfect of <span class="gk">αἰτιάομαι</span> "to accuse, to charge" (Lesson 26 vocabulary): charging a baby still in swaddling clothes: the god Apollon as solemn as statute law.</li>
+<li><span class="gk">Διὸς δὲ κελεύοντος ἀποδοῦναι ἠρνεῖτο</span> – a genitive absolute (Lesson 20): "with Zeus commanding"; the bare infinitive <span class="gk">ἀποδοῦναι</span> after <span class="gk">κελεύω</span> is an indirect command (Lesson 18): "commanding <em>to give them back</em>"; <span class="gk">ἠρνεῖτο</span> is the imperfect "he kept refusing": no statute can move an infant.</li>
+<li><span class="gk">μὴ πείθων</span> – a participle negated with <span class="gk">μή</span> "not persuading": the negative color of the infinitive/intention clings to participles too.</li>
+<li><span class="gk">ἀκούσας δὲ τῆς λύρας ... ἀντιδίδωσι τὰς βόας</span> – <span class="gk">ἀκούω</span> + genitive (Lesson 12): "hearing the <em>sound</em> of the lyre"; <span class="gk">ἀντιδίδωσι</span> is a historic present: the whole exchange turns on a single musical experience.</li>
+<li><span class="gk">βουλόμενος λαβεῖν ... ἤθελε ... ἐπελθεῖν</span> – three bare infinitives after verbs of wanting (<span class="gk">βουλόμενος</span>, <span class="gk">ἤθελε</span>), not one article: real-text evidence for the achtung of section 7; <span class="gk">ἐπελθεῖν</span> "to take up as well", a complete education in one package: lyre, pan-pipe, rod, and then the diviner's trade too.</li>
+<li><span class="gk">τὴν διὰ τῶν ψήφων μαντικήν</span> – an intervening attribute (Lesson 15): "the art of divination <em>through pebbles</em>": <span class="gk">ψῆφος</span> met in Lesson 24, now completing the trade with Hermes.</li>
+<li><span class="gk">Ζεὺς δὲ αὐτὸν κήρυκα ... τίθησι</span> – the perfect ending for a lesson on the infinitive: the <span class="gk">τίθημι</span> family (Lesson 23) + double accusative (Lesson 2): "making <em>him</em> the <em>herald</em>" of Zeus and of the gods below the earth: from thief to messenger of the powers, all in one sentence.</li>
+</ul>
+
+<div class="tipp">
+<p><strong>The three reading steps (Reading 1: Apollodor 3,10)</strong>. The story of Hermes stealing the cattle: read by sentence numbers C1–C17, without looking at the translation, and take note: both chapters contain exactly one articular infinitive.</p>
+<p><strong>Step 1 – Observe the forms</strong>: hunt within C1–C17: (1) the single articular infinitive (C7): unpack its structure according to section 3; (2) the bare infinitives after leading verbs: the two infinitives after <span class="gk">ἔφασκον</span> (C7), the indirect-command infinitive inside the genitive absolute (C11), the infinitives after the two verbs of wanting (C15, C16); (3) the participle negated with μή (C12); (4) the perfect participle naming the thief (C8).</p>
+<p><strong>Step 2 – Understand and structure</strong>: lay out the timeline of the exchanges after the cattle are returned (C13 to C17), quoting the Greek each time as evidence; then connect the detail of the sandals in C3 with the most expensive sentence C7: why could the people of Pylos not point to the cattle?</p>
+<p><strong>Step 3 – Discuss and connect</strong>: a baby in swaddling clothes steals cattle, then builds a lyre out of a tortoise shell and trades the lyre for the herd. Why has this story been loved for two millennia? In Hermes, creation and law-breaking go together: what does the story still say to people in creative trades today?</p>
+</div>
+<div class="answer"><div class="loesung">
+<h4>Answers to the three reading steps (Reading 1)</h4>
+<p><strong>Step 1</strong>. The single articular infinitive: <span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> (C7): <span class="gk">διὰ τὸ</span> + the negated infinitive with <span class="gk">μή</span> compresses the cause: because they were unable to find any track (section 3). Bare infinitives: <span class="gk">ἰδεῖν</span> and <span class="gk">εἰπεῖν</span> after <span class="gk">ἔφασκον</span> (C7, a double AcI reporting); <span class="gk">ἀποδοῦναι</span> after <span class="gk">Διὸς δὲ κελεύοντος</span> (C11, the indirect command inside the genitive absolute); <span class="gk">βουλόμενος</span> + <span class="gk">λαβεῖν</span> (C15) and <span class="gk">ἤθελε</span> + <span class="gk">ἐπελθεῖν</span> (C16). The negated participle: <span class="gk">μὴ πείθων</span> (C12). The perfect participle: <span class="gk">τὸν κεκλοφότα</span> (C8), the one who has stolen, object of <span class="gk">μαθών</span>.</p>
+<p><strong>Step 2</strong>. The exchanges in order: the cattle traded for the lyre when Apollon hears its sound (C13: <span class="gk">ἀκούσας δὲ τῆς λύρας</span>, <span class="gk">ἀντιδίδωσι</span>); the pan-pipe traded for the golden rod (C15); the rod traded for the whole pebble-divination art (C16: <span class="gk">καὶ δοὺς διδάσκεται τὴν διὰ τῶν ψήφων μαντικήν</span>); finally Zeus makes Hermes the herald (C17: <span class="gk">Ζεὺς δὲ αὐτὸν κήρυκα</span>). The sandal detail (C3) erases the tracks, so the cause of not finding the cattle sits snugly inside the articular infinitive of C7.</p>
+<p><strong>Step 3</strong>. Discussion leads: Hermes does not break the law for pleasure but to invent: the lyre is made from the very evidence of the crime (the tortoise shell, the gut strings); discuss the line between breaking rules and opening roads, and compare creative minds who broke the rules of their own trade.</p>
+</div></div>
+
+<h2 id="reading2">9. Reading 2: Apollodor 3,14 – Poseidon, Athena and the child in the chest</h2>
+
+<div class="info">
+<p><strong>Source note.</strong> The same Library, chapter 3,14. Text: the Perseus Hopper after the Frazer 1921 edition (public domain). Block 1 reads all of 3,14,1: the contest of Poseidon and Athena for the land of Attika, the prehistory of the name Athens. Block 2 is an excerpt from the middle of 3,14,6: the birth of Erichthonios and the chest forbidden to open. <strong>Editorial note:</strong> the Perseus text places the parenthetical glosses in wide original brackets; as in earlier lessons, our printed text normalizes them into ordinary parentheses, without changing a single letter of the original.</p>
+<p><strong>Why read this passage in this lesson?</strong> The two blocks are two symmetrical "laboratories" of the infinitive: block 1 is rich in clauses (<span class="gk">ὅτι</span> in narration, subjunctives, a double genitive absolute), block 2 is dense with bare infinitives after <span class="gk">θέλω</span> and <span class="gk">ἀπειπέω</span> ("wanting to forge weapons", "wanting to make immortal", "forbidding to open the chest"): after reading it you will understand why section 7 had to warn about the trap of adding an article. And the atmosphere of the two blocks, from the court of the twelve gods to the chest opened by curiosity, forms two backdrops of the whole culture of Athens.</p>
+</div>
+
+<h3>Block 1 – the court of the twelve gods (3,14,1)</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">1</span> Κέκροψ αὐτόχθων, συμφυὲς ἔχων σῶμα ἀνδρὸς καὶ δράκοντος, τῆς Ἀττικῆς ἐβασίλευσε πρῶτος, καὶ τὴν γῆν πρότερον λεγομένην Ἀκτὴν ἀφ᾿ ἑαυτοῦ Κεκροπίαν ὠνόμασεν.<span class="sn">2</span>  ἐπὶ τούτου, φασίν, ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι, ἐν αἷς ἔμελλον ἔχειν τιμὰς ἰδίας ἕκαστος.<span class="sn">3</span>  ἧκεν οὖν πρῶτος Ποσειδῶν ἐπὶ τὴν Ἀττικήν, καὶ πλήξας τῇ τριαίνῃ κατὰ μέσην τὴν ἀκρόπολιν ἀπέφηνε θάλασσαν, ἣν νῦν Ἐρεχθηίδα καλοῦσι.<span class="sn">4</span>  μετὰ δὲ τοῦτον ἧκεν Ἀθηνᾶ, καὶ ποιησαμένη τῆς καταλήψεως Κέκροπα μάρτυρα ἐφύτευσεν ἐλαίαν, ἣ νῦν ἐν τῷ Πανδροσείῳ δείκνυται.<span class="sn">5</span>  γενομένης δὲ ἔριδος ἀμφοῖν περὶ τῆς χώρας, διαλύσας Ζεὺς κριτὰς ἔδωκεν, οὐχ ὡς εἶπόν τινες, Κέκροπα καὶ Κραναόν, οὐδὲ Ἐρυσίχθονα, θεοὺς δὲ τοὺς δώδεκα.<span class="sn">6</span>  καὶ τούτων δικαζόντων ἡ χώρα τῆς Ἀθηνᾶς ἐκρίθη, Κέκροπος μαρτυρήσαντος ὅτι πρώτη τὴν ἐλαίαν ἐφύτευσεν.<span class="sn">7</span>  Ἀθηνᾶ μὲν οὖν ἀφ᾿ ἑαυτῆς τὴν πόλιν ἐκάλεσεν Ἀθήνας, Ποσειδῶν δὲ θυμῷ ὀργισθεὶς τὸ Θριάσιον πεδίον ἐπέκλυσε καὶ τὴν Ἀττικὴν ὕφαλον ἐποίησε.</p>
+<p>Translation: "Kekrops, the earthborn, having a body compounded of man and serpent, was the first to rule Attika, and he renamed the land formerly called Akte after himself as Kekropia. In his reign, they say, the gods decided to take possession of the cities in which each of them was to receive his own honors. Poseidon came first to Attika, and striking the middle of the acropolis with his trident he brought up a sea, which they now call the Erechtheid. After him came Athena, and having made Kekrops a witness of her taking possession she planted an olive tree, which is shown today in the Pandroseion. When a contest arose between the two over the land, Zeus resolved it and appointed arbiters: not, as some have said, Kekrops and Kranaos, nor Erysichthon, but the twelve gods. As they sat in judgment, the land was adjudicated to Athena, because Kekrops testified that she had first planted the olive. Athena then called the city after herself, Athens; but Poseidon, in anger at his defeat, flooded the Thriasian plain and submerged Attika under the sea."</p>
+<ul>
+<li><span class="gk">Κέκροψ αὐτόχθων</span> – today's vocabulary: "earthborn" (<span class="gk">αὐτός</span> + <span class="gk">χθών</span>): the serpent body of the first king is exactly a human "grown out of the earth", the myth of Athens' indigenous sovereignty.</li>
+<li><span class="gk">ἐπὶ τούτου, φασίν, ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι</span> – the chronological formula "in that king's reign" with <span class="gk">ἐπί</span> + genitive (the <span class="gk">ἐπ᾿ ἄρχοντος</span> motif, Lesson 11); <span class="gk">φασίν</span> "they say" (Lesson 26 met <span class="gk">Φασί</span>); <span class="gk">ἔδοξε</span> + dative + bare infinitive: "the gods decided to take the cities": the infinitive after <span class="gk">δοκέω</span> takes no article.</li>
+<li><span class="gk">ἐν αἷς ἔμελλον ἔχειν τιμὰς ἰδίας ἕκαστος</span> – a relative clause containing <span class="gk">μέλλω</span> + bare infinitive: "in which each was going to have his own honors": the intention lies in the future, and the infinitive still stays bare.</li>
+<li><span class="gk">πλήξας τῇ τριαίνῃ ... ἀπέφηνε θάλασσαν</span> – the aorist participle "after striking", the instrumental dative with <span class="gk">τρίαινα</span> (today's vocabulary); <span class="gk">ἀπέφηνε</span> "brought to light": the trident's wound becomes a jet of sea water in the very middle of the citadel (<span class="gk">ἀκρόπολις</span>, today's vocabulary): the marks of the two gods stand side by side on the same patch of earth.</li>
+<li><span class="gk">ποιησαμένη τῆς καταλήψεως Κέκροπα μάρτυρα ἐφύτευσεν ἐλαίαν</span> – one sentence, three items of today's vocabulary: <span class="gk">μάρτυς</span> (double accusative: "making Kekrops <em>into</em> a witness", Lessons 2 + 23), <span class="gk">φυτεύω</span>, <span class="gk">ἐλαία</span>. Athena did not enter court unprepared as to her witness: the olive tree is her "seal".</li>
+<li><span class="gk">γενομένης δὲ ἔριδος ἀμφοῖν</span> – a genitive absolute (Lesson 20): "when a contest (<span class="gk">ἔρις</span>, today's vocabulary) arose between the two".</li>
+<li><span class="gk">οὐχ ὡς εἶπόν τινες ... θεοὺς δὲ τοὺς δώδεκα</span> – "not as some have said": the Library corrects the rival tradition on the spot; the panel of the court is the twelve gods, not mortal kings.</li>
+<li><span class="gk">τούτων δικαζόντων ... Κέκροπος μαρτυρήσαντος ὅτι πρώτη τὴν ἐλαίαν ἐφύτευσεν</span> – two genitive absolutes nested (<span class="gk">δικαζόντων</span> "while the gods sat in judgment", <span class="gk">μαρτυρήσαντος</span> "because Kekrops testified"), and the testimony is led by <span class="gk">ὅτι</span> + indicative, channel 1 of narration (Lesson 25): the historical evidence is handed to the gods to read, the grammar to the learner.</li>
+<li><span class="gk">θυμῷ ὀργισθεὶς ... ὕφαλον ἐποίησε</span> – the aorist passive participle "enraged" + <span class="gk">ὕφαλος</span> "submerged": the god who lost the lawsuit takes revenge with a flood: a closing punishment reminding us that the losing share does not always lie still.</li>
+</ul>
+
+<h3>Block 2 – the chest forbidden to open (3,14,6, excerpt)</h3>
+<p class="gk" style="font-size:1.15em; line-height:1.9;"><span class="sn">8</span> τοῦτον οἱ μὲν Ἡφαίστου καὶ τῆς Κραναοῦ θυγατρὸς Ἀτθίδος εἶναι λέγουσιν, οἱ δὲ Ἡφαίστου καὶ Ἀθηνᾶς, οὕτως: Ἀθηνᾶ παρεγένετο πρὸς Ἥφαιστον, ὅπλα κατασκευάσαι θέλουσα.<span class="sn">9</span>  ὁ δὲ ἐγκαταλελειμμένος ὑπὸ Ἀφροδίτης εἰς ἐπιθυμίαν ὤλισθε τῆς Ἀθηνᾶς, καὶ διώκειν αὐτὴν ἤρξατο: ἡ δὲ ἔφευγεν.<span class="sn">10</span>  ὡς δὲ ἐγγὺς αὐτῆς ἐγένετο πολλῇ ἀνάγκῃ (ἦν γὰρ χωλός), ἐπειρᾶτο συνελθεῖν.<span class="sn">11</span>  ἡ δὲ ὡς σώφρων καὶ παρθένος οὖσα οὐκ ἠνέσχετο: ὁ δὲ ἀπεσπέρμηνεν εἰς τὸ σκέλος τῆς θεᾶς.<span class="sn">12</span>  ἐκείνη δὲ μυσαχθεῖσα ἐρίῳ ἀπομάξασα τὸν γόνον εἰς γῆν ἔρριψε.<span class="sn">13</span>  φευγούσης δὲ αὐτῆς καὶ τῆς γονῆς εἰς γῆν πεσούσης Ἐριχθόνιος γίνεται.<span class="sn">14</span>  τοῦτον Ἀθηνᾶ κρύφα τῶν ἄλλων θεῶν ἔτρεφεν, ἀθάνατον θέλουσα ποιῆσαι: καὶ καταθεῖσα αὐτὸν εἰς κίστην Πανδρόσῳ τῇ Κέκροπος παρακατέθετο, ἀπειποῦσα τὴν κίστην ἀνοίγειν.<span class="sn">15</span>  αἱ δὲ ἀδελφαὶ τῆς Πανδρόσου ἀνοίγουσιν ὑπὸ περιεργίας, καὶ θεῶνται τῷ βρέφει παρεσπειραμένον δράκοντα: καὶ ὡς μὲν ἔνιοι λέγουσιν, ὑπ᾿ αὐτοῦ διεφθάρησαν τοῦ δράκοντος, ὡς δὲ ἔνιοι, δι᾿ ὀργὴν Ἀθηνᾶς ἐμμανεῖς γενόμεναι κατὰ τῆς ἀκροπόλεως αὑτὰς ἔρριψαν.</p>
+<p>Translation: "Of this child, some say that he was the son of Hephaistos and of Atthis the daughter of Kranaos; others, of Hephaistos and Athena, and the story goes like this: Athena came to Hephaistos, wanting him to forge her weapons. He, having been abandoned by Aphrodite, slid into desire for Athena and began to pursue her; she fled. When he came close upon her with much force (for he was lame), he tried to join with her; but she, being discreet and a virgin, did not yield; and he discharged onto the leg of the goddess. She, in disgust, wiped the seed off with wool and threw it to the ground. As she fled and as the seed fell to the earth, Erichthonios was born. Athena reared him in secret, hidden from the other gods, wanting to make him immortal; and placing him in a chest she entrusted him to Pandrosos the daughter of Kekrops, forbidding them to open the chest. But the sisters of Pandrosos opened it out of curiosity, and they saw the child with a serpent coiled around him: as some say, they were destroyed by the serpent itself; as others say, through the wrath of Athena they went mad and threw themselves down from the acropolis."</p>
+<ul>
+<li><span class="gk">οἱ μὲν ... εἶναι λέγουσιν, οἱ δὲ ...</span> – the "rival versions" pattern (<span class="gk">οἱ μὲν</span>/<span class="gk">οἱ δὲ</span>) opened by an AcI with the bare infinitive <span class="gk">εἶναι</span> after <span class="gk">λέγουσιν</span>: two hypotheses, one leading verb: the handbook takes no side, it only records the sides.</li>
+<li><span class="gk">Ἀθηνᾶ παρεγένετο πρὸς Ἥφαιστον, ὅπλα κατασκευάσαι θέλουσα</span> – the star of section 7's theory: <span class="gk">θέλουσα</span> + the bare infinitive <span class="gk">κατασκευάσαι</span>, no article: "wanting to forge weapons". Anyone adding <span class="gk">τὸ</span> here ruins the ancient sentence.</li>
+<li><span class="gk">ὁ δὲ ἐγκαταλελειμμένος ὑπὸ Ἀφροδίτης</span> – the <em>passive</em> perfect participle "long since abandoned" + the passive agent <span class="gk">ὑπό</span> + genitive (Lesson 10): Hephaistos' loneliness is the precondition of the tragedy.</li>
+<li><span class="gk">ὡς δὲ ἐγγὺς αὐτῆς ἐγένετο πολλῇ ἀνάγκῃ (ἦν γὰρ χωλός)</span> – a parenthetical gloss: <span class="gk">ἦν γὰρ χωλός</span> "for he was lame", the detail that Homer and the tragedians all know about the smith; the dative <span class="gk">πολλῇ ἀνάγκῃ</span> measures "the size of the compulsion": precisely the dative of degree (Lesson 4).</li>
+<li><span class="gk">φευγούσης δὲ αὐτῆς καὶ τῆς γονῆς εἰς γῆν πεσούσης Ἐριχθόνιος γίνεται</span> – a <em>double</em> genitive absolute (Lesson 20): two subjects, two actions ("she fleeing", "the seed falling to the ground") joined by <span class="gk">καί</span>, then the result sealed by a historic present: is born. Mythological biology wrapped in two genitive absolutes.</li>
+<li><span class="gk">ἀθάνατον θέλουσα ποιῆσαι</span> – the second time: <span class="gk">θέλω</span> + bare infinitive; <span class="gk">ἀθάνατος</span> (today's vocabulary) as an accusative object inside: "to make <em>it</em> immortal": Athena rears the child in secret in order to grant it the greatest gift a god can grant: immortality.</li>
+<li><span class="gk">καταθεῖσα αὐτὸν εἰς κίστην ... παρακατέθετο, ἀπειποῦσα τὴν κίστην ἀνοίγειν</span> – <span class="gk">κίστη</span> (today's vocabulary) + <span class="gk">ἀνοίγω</span> (today's vocabulary): "forbidding (them) to open the chest": the verb <span class="gk">ἀπειπέω</span> "to forbid" + accusative + bare infinitive is a negated indirect command (Lesson 18): the present <span class="gk">ἀνοίγειν</span> makes the prohibition <em>hold continuously</em>: no opening, not ever, not once.</li>
+<li><span class="gk">ἀνοίγουσιν ὑπὸ περιεργίας</span> – and this time <span class="gk">ὑπό</span> + genitive is the <em>cause</em>: "out of curiosity" (<span class="gk">ἡ περιεργία</span>, today's vocabulary, kin to the <span class="gk">ἔργον</span> of Lesson 15): the girls' crime is curiosity, and curiosity, by every tradition, is not forgiven.</li>
+<li><span class="gk">θεῶνται τῷ βρέφει παρεσπειραμένον δράκοντα</span> – the <span class="gk">θεωμέθα</span> family of "looking at": a double accusative once more: "seeing the child (with) a serpent coiled around it"; the passive perfect participle <span class="gk">παρεσπειραμένον</span> "planted around": the image of Erichthonios with the serpent will become the emblem on the coins of Athens.</li>
+<li><span class="gk">ὡς μὲν ἔνιοι λέγουσιν ... ὡς δὲ ἔνιοι ...</span> – a second time within the same block, the "according to some / according to others" pattern: the girls' end (killed by the serpent, or maddened and throwing themselves off the acropolis) is also put to the vote of rival versions; <span class="gk">αὑτὰς ἔρριψαν</span> is a reflexive pronoun in the accusative (Lesson 15): <span class="gk">αὑτάς</span> differs from <span class="gk">αὐτάς</span> only by the rough breathing on the first letter, one puff of breath enough to change both the one who throws and the one who is thrown.</li>
+</ul>
+
+<div class="tipp">
+<p><strong>The three reading steps (Reading 2: Apollodor 3,14)</strong>. The court of the twelve gods and the chest forbidden to open: read by sentence numbers C1–C15, without looking at the translation, and take note of the two symmetrical laboratories of the infinitive.</p>
+<p><strong>Step 1 – Observe the forms</strong>: hunt within C1–C14: (1) the rival-versions pattern at C8 (the AcI with <span class="gk">εἶναι</span>) and at the end of the block (<span class="gk">ὡς μὲν ἔνιοι λέγουσιν</span>); (2) the two instances of <span class="gk">θέλουσα</span> + bare infinitive without an article (C8, C14); (3) the negated indirect command <span class="gk">ἀπειποῦσα τὴν κίστην ἀνοίγειν</span> (C14); (4) the genitive absolutes: single at C5 and C6, double at C13; (5) <span class="gk">ὑπό</span> + genitive once as the passive agent (C9), once as the cause (C15).</p>
+<p><strong>Step 2 – Understand and structure</strong>: what the two gods bring to Attika (C3, C4), who wins and on what evidence (C5, C6); then answer: why must Erichthonios be reared in secret, and for what cause is the chest opened (C14, C15); finally connect the serpent body of Kekrops (C1) with the serpent coiled around the child (C15): two blocks far apart painting the same emblem of Athens.</p>
+<p><strong>Step 3 – Discuss and connect</strong>: the earthborn man testifies for the goddess: the myth legitimizes the sovereignty of the Athenians over their own land. The chest forbidden to open and the crime of curiosity: compare the story of Pandora and the prohibitions of today: what happens when things are opened?</p>
+</div>
+<div class="answer"><div class="loesung">
+<h4>Answers to the three reading steps (Reading 2)</h4>
+<p><strong>Step 1</strong>. Two camps: <span class="gk">οἱ μὲν</span> with the AcI <span class="gk">εἶναι</span> after <span class="gk">λέγουσιν</span> (C8), and <span class="gk">ὡς μὲν ἔνιοι λέγουσιν</span> beside <span class="gk">ὡς δὲ ἔνιοι</span> at the end of C15. The two instances of <span class="gk">θέλουσα</span> + bare infinitive: <span class="gk">ὅπλα κατασκευάσαι θέλουσα</span> (C8) and <span class="gk">ἀθάνατον θέλουσα ποιῆσαι</span> (C14): exactly the "add an article" trap of section 7, do not add <span class="gk">τὸ</span> in either place. The negated indirect command: <span class="gk">ἀπειποῦσα τὴν κίστην ἀνοίγειν</span> (C14: a present infinitive for a prohibition in force). Genitive absolutes: <span class="gk">γενομένης δὲ ἔριδος ἀμφοῖν</span> (C5), <span class="gk">τούτων δικαζόντων</span> and <span class="gk">Κέκροπος μαρτυρήσαντος</span> (C6), the double <span class="gk">φευγούσης δὲ αὐτῆς καὶ τῆς γονῆς εἰς γῆν πεσούσης</span> (C13). <span class="gk">ὑπό</span> + genitive: passive agent <span class="gk">ὑπὸ Ἀφροδίτης</span> (C9), cause <span class="gk">ὑπὸ περιεργίας</span> (C15).</p>
+<p><strong>Step 2</strong>. The two gifts: Poseidon strikes the trident and brings up the sea (<span class="gk">ἀπέφηνε θάλασσαν</span>, C3), Athena plants the olive and has Kekrops ready as her witness (C4: <span class="gk">ποιησαμένη</span>, double accusative). The win: thanks to the testimony <span class="gk">Κέκροπος μαρτυρήσαντος ὅτι πρώτη τὴν ἐλαίαν ἐφύτευσεν</span> (C6, channel 1 with ὅτι + indicative, Lesson 25): a political detail, because Kekrops is <span class="gk">αὐτόχθων</span> (C1), the earthborn man. Erichthonios is reared in secret because of <span class="gk">ἀθάνατον θέλουσα ποιῆσαι</span> (C14); the chest is opened <span class="gk">ὑπὸ περιεργίας</span> (C15). The king's serpent body (C1: <span class="gk">σῶμα ἀνδρὸς καὶ δράκοντος</span>) and the serpent coiled around the child (C15: <span class="gk">παρεσπειραμένον δράκοντα</span>): the enduring emblem of Athens.</p>
+<p><strong>Step 3</strong>. Discussion leads: the testimony of gods and of the primeval indigenous man in founding myths; compare the curiosity that opens the chest with the curiosity in the Pandora tradition: both punish the curious with consequences.</p>
+</div></div>
+
+<h2 id="vocab">10. Core vocabulary</h2>
+
+<p>The 18 words of the lesson, 15 of them priority words (<span class="star">★</span> = learn these by heart before the Anki group covering lessons 25 to 29 arrives). Checked against the vocabulary of Lessons 1 to 24 and of the two preceding Graecum II lessons: no overlaps. Today's set is <em>the props and the evidence of the two stories</em>: footprints, a tortoise shell, lyre strings, a pan-pipe, a trident, an olive tree, a chest, and the two expensive words behind the court (<span class="gk">μάρτυς</span>, <span class="gk">αὐτόχθων</span>): the vocabulary follows the storyteller's hands, not the dictionary.</p>
+
+<table>
+<thead><tr><th>Greek</th><th>Translit.</th><th>English</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td class="gk"><span class="star">★</span> τὸ ἴχνος, -ους</td><td class="tr">to íchnos</td><td class="em">track, footprint</td><td>a third-declension s-stem neuter like <span class="gk">τὸ γένος</span> (Lesson 8); Reading 1: <span class="gk">ὑπὸ τῶν ἰχνῶν</span> "by the tracks" and <span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span>, the one and only articular infinitive of both chapters; paleontology calls fossil traces <em>ichnites</em>, and the study of traces <em>ichnology</em>: both borrow from this word</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ χελώνη, -ης</td><td class="tr">hē chelṓnē</td><td class="em">tortoise</td><td>Reading 1: <span class="gk">εὑρίσκει ... νεμομένην χελώνην</span>: the tortoise shell is the world's first "sound box"; herpetologists call the turtle order <em>Chelonia</em>, and <em>chelonian</em> is the adjective that comes from it</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ λύρα, -ας</td><td class="tr">hē lýra</td><td class="em">lyre</td><td>Reading 1: <span class="gk">ἐργασάμενος λύραν εὗρε καὶ πλῆκτρον</span>, then <span class="gk">ἀκούσας δὲ τῆς λύρας</span> (genitive after <span class="gk">ἀκούω</span>, Lesson 12): a musical instrument that changed its owner for cattle; poetry sung to the lyre is "lyric" poetry for humankind</td></tr>
+<tr><td class="gk">ἡ σύριγξ, -ιγγος</td><td class="tr">hē sýrinx</td><td class="em">pan-pipe</td><td>a third-declension s-stem with the rare <span class="gk">γγ</span> pair, a close structural relative of <span class="gk">ἡ πόλις</span> (Lesson 7); Reading 1: <span class="gk">σύριγγα πάλιν πηξάμενος ἐσύριζεν</span> "made (himself) a pan-pipe and played"; Latin borrowed it as <em>syrinx</em>, then "syringe": the pipe and the needle share the original sense of "reed tube"</td></tr>
+<tr><td class="gk"><span class="star">★</span> κλέπτω, ἔκλεψα</td><td class="tr">kléptō, éklepsa</td><td class="em">to steal</td><td>Reading 1: <span class="gk">κλέπτει βόας</span> (historic present) and the perfect participle <span class="gk">τὸν κεκλοφότα</span> "the one who has stolen": the stem <span class="gk">κλοφ-</span> is the family's regular alternation; <span class="gk">ὁ κλέπτης</span> "thief", and today's "kleptomania" still keeps the root</td></tr>
+<tr><td class="gk">ὁ κήρυξ, -υκος</td><td class="tr">ho kḗryx</td><td class="em">herald, messenger</td><td>a third-declension s-stem like <span class="gk">ὁ μάρτυς</span> (today's table); Reading 1 closes with: <span class="gk">Ζεὺς δὲ αὐτὸν κήρυκα ... τίθησι</span>, a double accusative after <span class="gk">τίθημι</span> (Lesson 23): the cradle thief becomes the gods' herald; <span class="gk">τὸ κήρυγμα</span> "the proclamation" survives in the theologians' "kerygma"</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ τρίαινα, -ης</td><td class="tr">hē triaina</td><td class="em">trident</td><td>Reading 2: <span class="gk">πλήξας τῇ τριαίνῃ</span>, the instrumental dative; the prefix <span class="gk">τρι-</span> "three" as in <span class="gk">τρεῖς</span> (Lesson 8): Poseidon's weapon is the number three fitted onto a shaft; "trident" is again Latin (<em>tridens</em> "three teeth"), while Greek keeps its own name</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ ἐλαία, -ας</td><td class="tr">hē elaía</td><td class="em">olive tree</td><td>Reading 2: <span class="gk">ἐφύτευσεν ἐλαίαν</span>, and the testimony <span class="gk">πρώτη τὴν ἐλαίαν ἐφύτευσεν</span> "she first planted the olive": Athena's gift that won the lawsuit; <span class="gk">τὸ ἔλαιον</span> "olive oil" for the kitchen and the lamp; Latin borrowed it as <em>oliva</em>, the root of today's "olive"</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ ἀκρόπολις, -εως</td><td class="tr">hē akrópolis</td><td class="em">acropolis</td><td><span class="gk">ἄκρος</span> "topmost" + <span class="gk">ἡ πόλις</span> (Lesson 7); the genitive <span class="gk">-εως</span> follows exactly the <span class="gk">ὁ βασιλεύς</span> pattern (Lesson 8); Reading 2: <span class="gk">κατὰ μέσην τὴν ἀκρόπολιν</span> the sea springs up "in the middle of" the citadel, <span class="gk">κατὰ τῆς ἀκροπόλεως αὑτὰς ἔρριψαν</span> the girls throw themselves off the citadel: one patch of earth, two outcomes</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ ἔρις, -ίδος</td><td class="tr">hē éris</td><td class="em">strife, contest</td><td>a third-declension s-stem like <span class="gk">ἡ πόλις</span>; Reading 2: <span class="gk">γενομένης δὲ ἔριδος ἀμφοῖν</span>, a genitive absolute (Lesson 20): "when a contest arose between the two"; the goddess of discord bears this name too, the one who threw the golden apple that started the Trojan War; "eristic" is the art of contending (and quarreling) in the philosophical schools</td></tr>
+<tr><td class="gk"><span class="star">★</span> ὁ μάρτυς, -υος</td><td class="tr">ho mártys</td><td class="em">witness</td><td>Reading 2 uses both faces: the noun <span class="gk">Κέκροπα μάρτυρα</span> "making Kekrops a witness" (double accusative, Lessons 2 and 23) and the family's verb <span class="gk">μαρτυρήσαντος ὅτι</span> "because (Kekrops) testified that" (<span class="gk">ὅτι</span> + indicative, Lesson 25); those who die for their testimony are called <em>martyrs</em>: the word's original sense is exactly "the one who steps forward to testify"</td></tr>
+<tr><td class="gk">ἡ θάλασσα, -ης</td><td class="tr">hē thálassa</td><td class="em">sea</td><td>Reading 2: <span class="gk">ἀπέφηνε θάλασσαν</span> "brought up a sea": Poseidon's gift is salt water in the middle of the land; science keeps it in compounds like "thalassotherapy" (sea-water treatment), but remember it simply as the gift that lost the lawsuit in Reading 2</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ κίστη, -ης</td><td class="tr">hē kístē</td><td class="em">basket, chest</td><td>Reading 2: <span class="gk">καταθεῖσα αὐτὸν εἰς κίστην</span> "placing him into a chest" and <span class="gk">ἀπειποῦσα τὴν κίστην ἀνοίγειν</span> "forbidding to open the chest": paired with <span class="gk">ἀνοίγω</span> below; the "cista mystica" (sacred basket) of the Dionysian rites is this same word through Latin</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἀνοίγω, ἠνοῖξα</td><td class="tr">anoígō, ēnoîxa</td><td class="em">to open</td><td>Reading 2: the infinitive <span class="gk">τὴν κίστην ἀνοίγειν</span> (bare, after the verb of forbidding) and <span class="gk">ἀνοίγουσιν ὑπὸ περιεργίας</span> (historic present + <span class="gk">ὑπό</span> + genitive of cause); in Greek myth this verb almost always announces disaster: Pandora, Erichthonios, and later Psyche, the same sentence each time: a forbidden box should stay shut</td></tr>
+<tr><td class="gk"><span class="star">★</span> φυτεύω</td><td class="tr">phyteúō</td><td class="em">to plant</td><td>Reading 2: <span class="gk">ἐφύτευσεν ἐλαίαν</span>, twice in the same passage, because the olive is both the gift and the evidence; kin to <span class="gk">τὸ φυτόν</span> "plant" (Lesson 21 vocabulary): the "plant" gives birth to the verb "to plant"; science keeps <em>phyto-</em> as in "phytoplankton" (from a different root of the same distant family: "to bring forth")</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἀθάνατος, -ον</td><td class="tr">athánatos</td><td class="em">immortal</td><td><span class="gk">ἀ-</span> "not" + <span class="gk">ὁ θάνατος</span> "death" (met in the Lesson 26 reading): "not-dying"; Reading 2: <span class="gk">ἀθάνατον θέλουσα ποιῆσαι</span> "wanting to make (it) immortal": Athena's ambition for her foster child; "athanasia" in older English is immortality: one word learned today, usable in every future mythological reading</td></tr>
+<tr><td class="gk"><span class="star">★</span> αὐτόχθων, -ονος</td><td class="tr">autóchthōn</td><td class="em">earthborn, autochthonous</td><td><span class="gk">αὐτός</span> + <span class="gk">ἡ χθών</span> "earth": "himself-from-the-earth"; Reading 2: <span class="gk">Κέκροψ αὐτόχθων</span>, and chapter 3,10 also has <span class="gk">Λέλεγος αὐτόχθονος</span>: the myth legalizes "we were born from this earth"; political science today still uses <em>autochthonous</em> for indigenous species and peoples</td></tr>
+<tr><td class="gk"><span class="star">★</span> ἡ περιεργία, -ας</td><td class="tr">hē periergía</td><td class="em">curiosity, meddlesomeness</td><td><span class="gk">περι-</span> "around, beyond" + <span class="gk">τὸ ἔργον</span> "work" (Lesson 15): "working beyond one's business", snooping; Reading 2: <span class="gk">ἀνοίγουσιν ὑπὸ περιεργίας</span> "they opened it out of curiosity": the cause of the tragedy called by its own noun; the adjective <span class="gk">περίεργος</span> "curious, meddlesome" also serves as a rebuke</td></tr>
+</tbody>
+</table>
+
+<h2 id="confusables">11. Confusable pairs</h2>
+
+<p>The eleven pairs below are drawn from exactly the two texts read today and the tables of sections 2 to 6; each pair can be self-tested with one small question.</p>
+
+<table>
+<thead><tr><th>Confusable pair</th><th>Distinction</th><th>Self-check</th></tr></thead>
+<tbody>
+<tr><td><span class="gk">τὸ</span> + infinitive – <span class="gk">τό</span> pronoun – <span class="gk">διὰ τοῦτο</span></td><td><span class="gk">τὸ</span> can be the article of the infinitive, the article of a neuter noun, or (with a different accent) the pronoun "that"; <span class="gk">διὰ τοῦτο</span> is the ready-made "therefore".</td><td>Look at the word right after: an ending <span class="gk">-ειν/-σαι/-ναι</span> → infinitive; a noun → ordinary article; while <span class="gk">τοῦτο</span> with its long <span class="gk">-οῦ-</span> is "that + therefore".</td></tr>
+<tr><td><span class="gk">διὰ τὸ</span> + infinitive – <span class="gk">διὰ</span> + accusative</td><td><span class="gk">διὰ τὸ μὴ εὑρεῖν</span> is "because of not finding" (cause); <span class="gk">διὰ τὴν πόλιν</span> is "through the city" (motion, Lesson 22).</td><td>Ask what follows <span class="gk">διὰ τὸ</span>: is it an action or a thing? Action → cause; thing → "through".</td></tr>
+<tr><td><span class="gk">ἐν τῷ</span> + infinitive – <span class="gk">ἐν</span> + dative of place</td><td><span class="gk">ἐν τῷ ἀνοίγειν</span> "while opening"; <span class="gk">ἐν τῷ Πανδροσείῳ</span> (Reading 2) "in the Pandroseion": the same dative case, a world of difference between "time" and "place".</td><td>Same dative shape, but <span class="gk">ἐν τῷ</span> embracing an infinitive → time; embracing a noun of place → location.</td></tr>
+<tr><td><span class="gk">πρὸς τὸ</span> + infinitive – <span class="gk">πρὸς</span> + accusative of person/thing</td><td><span class="gk">πρὸς τὸ ἴχνος λαβεῖν</span> "with a view to taking the track"; <span class="gk">πρὸς Ἥφαιστον</span> (Reading 2) "to (the house of) Hephaistos": a goal of motion.</td><td>An infinitive ending after the article → tendency/purpose; a noun of person/thing → direction toward.</td></tr>
+<tr><td><span class="gk">μετὰ τὸ</span> + infinitive – <span class="gk">μετὰ τοῦ</span> + infinitive – <span class="gk">μετὰ</span> + noun</td><td>Accusative = "after" (a one-beat action); genitive + infinitive = "along with the deed"; and <span class="gk">μετὰ δὲ τοῦτον ἧκεν Ἀθηνᾶ</span> (Reading 2) is "after him (Poseidon), Athena came": an ordinary noun.</td><td>Ask: after <span class="gk">μετὰ</span> is it an infinitive or a noun? Then ask the case: accusative = after, genitive = together with (Lesson 22).</td></tr>
+<tr><td><span class="gk">μή</span> – <span class="gk">οὐ</span> in the infinitive</td><td>The negative of the infinitive (articular included) is almost always <span class="gk">μή</span> (Smyth §2028): <span class="gk">διὰ τὸ μὴ εὑρεῖν</span>; <span class="gk">οὐ</span> is reserved for indicative clauses reporting facts.</td><td>Meeting a negative + infinitive, default to <span class="gk">μή</span>; reconsider <span class="gk">οὐ</span> only when you see a fully conjugated verb.</td></tr>
+<tr><td><span class="gk">θέλω</span> + bare infinitive – adding an article</td><td>Reading 2: <span class="gk">ὅπλα κατασκευάσαι θέλουσα</span>, <span class="gk">ἀθάνατον θέλουσα ποιῆσαι</span>, <span class="gk">βουλόμενος λαβεῖν</span>: after "want", a bare infinitive, no article; whoever adds <span class="gk">τὸ</span> translates ancient Greek backwards.</td><td>Count: the leading verb is "want/order/think" → bare; only a prepositional package or an overt subject gets an article.</td></tr>
+<tr><td><span class="gk">ἐπί</span> in three roles: <span class="gk">ἐπὶ τοῦ λίκνου</span> – <span class="gk">ἐπὶ τὴν Ἀττικήν</span> – <span class="gk">ἐπὶ τούτου</span> – <span class="gk">ἐπὶ τῷ</span> + infinitive</td><td>Genitive = "on/in the cradle" and "in the reign (of a king)"; accusative = the goal "to Attika" (Lesson 22); dative + infinitive = "on the basis of doing..."; all three roles appear in the two readings.</td><td>Ask the case first, the meaning second: the case names <span class="gk">ἐπί</span>'s trade, the context picks the exact job.</td></tr>
+<tr><td><span class="gk">τοῦ</span> + infinitive – <span class="gk">τοῦ</span> + noun</td><td><span class="gk">ἕνεκα τοῦ ποιεῖν</span> "in order to do" is an articular infinitive after a purpose pattern; <span class="gk">τοῦ Ἀπόλλωνος ἐρώμενον</span> (3,10,3) "the beloved of Apollon" is an ordinary genitive of a noun.</td><td>Look at the next word after the article: an infinitive → ask which pattern stands in front (<span class="gk">ἕνεκα/πρό/ὑπὲρ</span> = purpose); a noun → an ordinary relation.</td></tr>
+<tr><td>Present infinitive – aorist infinitive inside an articular pattern</td><td><span class="gk">ἐν τῷ ἀνοίγειν</span> "while opening" (same time) vs <span class="gk">ἐν τῷ ἀνοῖξαι</span> "after having opened": the relative time of Lesson 25 decides "while" or "after".</td><td>With the pattern <span class="gk">ἐν τῷ</span>: a present ending → "in the middle of"; an aorist ending <span class="gk">-σαι</span> → "done with".</td></tr>
+<tr><td>The "counterfeit article" with an intervening noun: <span class="gk">τὰς τοῦ θεοῦ δωρήσασθαι θέλων χάριτας ἀνθρώποις</span></td><td>Not an articular infinitive: <span class="gk">τὰς ... χάριτας</span> is <em>one</em> object "the god's favors" split in two by the bare infinitive <span class="gk">δωρήσασθαι</span> (after <span class="gk">θέλων</span>); <span class="gk">ἀνθρώποις</span> is the closing accusative of person.</td><td>Unwrap the hyperbaton (Lessons 15 and 24): pair the article with the noun of the same gender-case-number first, then see who the leftover is: here the leftover is a bare infinitive after a verb of wanting.</td></tr>
+</tbody>
+</table>
+
+<h2 id="exercises">12. Self-study exercises</h2>
+<p>Work with pen on paper first, and only then open the answers: print this page (Ctrl+P → Save as PDF) and the answers will appear on the printout. Every Greek sentence in the prompts and the answers follows a pattern met in the lesson or in the two readings; verbatim quotations all carry a reference number for checking.</p>
+
+<h3>Exercise 1 – Labeling: bare or articular infinitive?</h3>
+<p>For each cluster, answer "bare" or "articular", then explain why in one short sentence.</p>
+<ol>
+<li><span class="gk">ὅπλα κατασκευάσαι θέλουσα</span> (Reading 2)</li>
+<li><span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> (Reading 1)</li>
+<li><span class="gk">ἀπειποῦσα τὴν κίστην ἀνοίγειν</span> (Reading 2)</li>
+<li><span class="gk">τὰς τοῦ θεοῦ δωρήσασθαι θέλων χάριτας ἀνθρώποις</span> (3,14,7)</li>
+<li><span class="gk">ἐν τῷ καιρῷ ἐκείνῳ μάχην νικᾶν ἐβούλετο</span> (constructed)</li>
+<li><span class="gk">ἐν τῷ νικᾶν ᾖξεν</span> (constructed)</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 1</h4>
+<ol>
+<li>Bare: an infinitive after <span class="gk">θέλουσα</span>, no article embracing it.</li>
+<li>Articular: <span class="gk">τὸ</span> + <span class="gk">εὑρεῖν</span> inside the causal package <span class="gk">διὰ τὸ</span>; the subject is understood implicitly (the men of Pylos).</li>
+<li>Bare: <span class="gk">τὴν κίστην</span> is the article of the noun "chest", the object of <span class="gk">ἀνοίγειν</span>; <span class="gk">ἀνοίγειν</span> is bare after the verb of forbidding.</li>
+<li>Bare (a trap): <span class="gk">τὰς ... χάριτας</span> is the object of <span class="gk">δωρήσασθαι</span>, and that infinitive is bare after <span class="gk">θέλων</span>; the hyperbaton splits the noun cluster in two.</li>
+<li>Bare: <span class="gk">τῷ καιρῷ</span> is the article of the noun "at that time"; <span class="gk">νικᾶν</span> is bare after <span class="gk">ἐβούλετο</span>.</li>
+<li>Articular: <span class="gk">τῷ</span> + <span class="gk">νικᾶν</span> inside the pattern <span class="gk">ἐν τῷ</span>: "when he wins the battle, he leaps up".</li>
+</ol>
+</div></div>
+
+<h3>Exercise 2 – The function of τὸ + infinitive</h3>
+<p>Each sentence: is <span class="gk">τὸ</span> + infinitive a subject, a predicate, an object, or part of a prepositional pattern?</p>
+<ol>
+<li><span class="gk">τὸ λαλεῖν ῥᾴδιον ἐστίν.</span></li>
+<li><span class="gk">ἐπίσταμαι τὸ γράφειν.</span></li>
+<li><span class="gk">τὸ μὲν ἀδικεῖν αἰσχρόν, τὸ δὲ ἀδικεῖσθαι δυστυχές.</span></li>
+<li><span class="gk">διὰ τὸ τοὺς θεοὺς οὕτω βουλεύειν θαυμάζομεν.</span></li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 2</h4>
+<ol>
+<li>Subject (the content is stated and then judged): "to talk is easy".</li>
+<li>Object of <span class="gk">ἐπίσταμαι</span>: "I know how to write".</li>
+<li>Two parallel subjects with the pair <span class="gk">μέν/δέ</span>: "to do wrong is shameful, to suffer wrong is wretched".</li>
+<li>Part of the causal prepositional pattern <span class="gk">διὰ τὸ</span>, with the accusative subject <span class="gk">τοὺς θεούς</span> inside: "because the gods plan so, we marvel greatly".</li>
+</ol>
+</div></div>
+
+<h3>Exercise 3 – Filling in the case of the article</h3>
+<p>Fill in <span class="gk">τὸ</span>, <span class="gk">τοῦ</span> or <span class="gk">τῷ</span> according to the pattern:</p>
+<ol>
+<li><span class="gk">διὰ</span> ____ <span class="gk">ποιεῖν</span> (cause)</li>
+<li><span class="gk">ἐν</span> ____ <span class="gk">ποιεῖν</span> (while / after)</li>
+<li><span class="gk">μετὰ</span> ____ <span class="gk">ποιεῖν</span> (after)</li>
+<li><span class="gk">μετὰ</span> ____ <span class="gk">ποιεῖν</span> (along with the deed)</li>
+<li><span class="gk">ἕνεκα</span> ____ <span class="gk">σῴζειν τοὺς παῖδας</span> (in order to save the children)</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 3</h4>
+<ol>
+<li><span class="gk">διὰ τὸ</span> (accusative, cause).</li>
+<li><span class="gk">ἐν τῷ</span> (dative; the tense of the infinitive will then say "while" or "after").</li>
+<li><span class="gk">μετὰ τὸ</span> (accusative, "after").</li>
+<li><span class="gk">μετὰ τοῦ</span> (genitive, "along with the deed").</li>
+<li><span class="gk">ἕνεκα τοῦ</span> (genitive after the purpose pattern).</li>
+</ol>
+</div></div>
+
+<h3>Exercise 4 – The subject inside the infinitive</h3>
+<p>Translate, and state who performs the action of the infinitive:</p>
+<ol>
+<li><span class="gk">ἐν τῷ τὸν βασιλέα ἥκειν ἀνεχώρησαν.</span></li>
+<li><span class="gk">διὰ τὸ τοὺς νέους τὴν μουσικήν διδάσκειν ἐδοξάζετο.</span></li>
+<li><span class="gk">ἐν τῷ Κέκροπα βασιλεύειν ἐγένετο ὁ κατακλυσμός.</span></li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 4</h4>
+<ol>
+<li>"When the king arrived, they withdrew": <span class="gk">τὸν βασιλέα</span> is the accusative subject inside; "they" is the subject of the main verb.</li>
+<li>"Because he taught the young music, he was famed": the subject inside is the teacher (understood); <span class="gk">τοὺς νέους</span> and <span class="gk">τὴν μουσικήν</span> are the double accusative of <span class="gk">διδάσκω</span> (Lesson 2).</li>
+<li>"In Kekrops' reign the flood happened": <span class="gk">Κέκροπα</span> is the subject inside (accusative; the nominative is also met, because it speaks of the very subject of the sentence); note that "when the king reigned" with an ordinary noun must use <span class="gk">ἐπὶ τούτου</span> + genitive as in Reading 2.</li>
+</ol>
+</div></div>
+
+<h3>Exercise 5 – Translating Apollodor verbatim</h3>
+<ol>
+<li><span class="gk">ἵνα δὲ μὴ φωραθείη ὑπὸ τῶν ἰχνῶν</span> (3,10,2)</li>
+<li><span class="gk">ἐπὶ τούτου, φασίν, ἔδοξε τοῖς θεοῖς πόλεις καταλαβέσθαι</span> (3,14,1)</li>
+<li><span class="gk">τοῦτον Ἀθηνᾶ κρύφα τῶν ἄλλων θεῶν ἔτρεφεν, ἀθάνατον θέλουσα ποιῆσαι</span> (3,14,6)</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 5</h4>
+<ol>
+<li>"So as not to be detected by the tracks": <span class="gk">ἵνα μὴ</span> + the aorist subjunctive passive (Lesson 16), the passive agent <span class="gk">ὑπό</span> + genitive (Lesson 10).</li>
+<li>"In that king's reign, they say, the gods decided to take possession of the cities": <span class="gk">ἐπί</span> + genitive of time (Lesson 11); <span class="gk">φασίν</span> "they say" (Lesson 26); <span class="gk">ἔδοξε</span> + dative + bare infinitive.</li>
+<li>"Athena reared him in secret, hidden from the other gods, wanting to make him immortal": the bare infinitive <span class="gk">ποιῆσαι</span> after <span class="gk">θέλουσα</span>, with the accusative object <span class="gk">ἀθάνατον</span> inside the infinitive.</li>
+</ol>
+</div></div>
+
+<h3>Exercise 6 – Joining by pattern</h3>
+<p>Join the two pieces into one sentence, using the given pattern:</p>
+<ol>
+<li>"The cattle had vanished + (the men of Pylos) could not find the track" → use <span class="gk">διὰ τὸ</span> + infinitive, after the pattern of Reading 1.</li>
+<li>"The girls opened the chest + they were curious" → use <span class="gk">ὑπό</span> + genitive + noun, after the pattern of Reading 2.</li>
+<li>"(Athena) fled + the seed fell to the earth + Erichthonios was born" → use a double genitive absolute, after the pattern of Reading 2.</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 6</h4>
+<ol>
+<li><span class="gk">ἠλάθησαν διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span>: "they had vanished from sight, because they were unable to find any track" (the original sentence: <span class="gk">ποῖ ποτε ἠλάθησαν διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span>).</li>
+<li><span class="gk">ἀνοίγουσιν ὑπὸ περιεργίας</span>: "they opened it out of curiosity": the noun <span class="gk">περιεργία</span> stands inside the causal pattern of <span class="gk">ὑπό</span> + genitive.</li>
+<li><span class="gk">φευγούσης δὲ αὐτῆς καὶ τῆς γονῆς εἰς γῆν πεσούσης Ἐριχθόνιος γίνεται</span>: two genitive absolutes ("she fleeing", "the seed falling to the earth") converge on one main verb; their subjects differ from the main verb's subject, exactly the golden rule (Lesson 20).</li>
+</ol>
+</div></div>
+
+<h3>Exercise 7 – True or false: the negative of the infinitive</h3>
+<ol>
+<li>The negative of the articular infinitive is always <span class="gk">οὐ</span>.</li>
+<li><span class="gk">διὰ τὸ μὴ εὑρεῖν ἴχνος δύνασθαι</span> means "because they were unable to find any track".</li>
+<li><span class="gk">μή</span> in the infinitive is used only when the main verb is an imperative.</li>
+<li><span class="gk">ἵνα δὲ μὴ φωραθείη</span> (Reading 1) is an adverbial purpose clause, not an infinitive.</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 7</h4>
+<ol>
+<li>False: it is <span class="gk">μή</span> (Smyth §2028); <span class="gk">οὐ</span> belongs to indicative clauses.</li>
+<li>True: a negated cause still uses <span class="gk">μή</span> even though the matter is very "real".</li>
+<li>False: <span class="gk">μή</span> follows the color of the "package of doing", it does not depend on the mood of the main verb.</li>
+<li>True: <span class="gk">φωραθείη</span> is an aorist subjunctive passive (the long ending <span class="gk">-ειη</span>, no augment), led by <span class="gk">ἵνα μὴ</span>: the negated purpose of Lesson 16.</li>
+</ol>
+</div></div>
+
+<h3>Exercise 8 – Unwrapping the "long sandwiched attribute cluster"</h3>
+<p>Sentence 3,14,7: <span class="gk">καὶ τὰς τοῦ θεοῦ δωρήσασθαι θέλων χάριτας ἀνθρώποις, ἀφικνεῖται πρός τινας ποιμένας.</span></p>
+<ol>
+<li>What does <span class="gk">τὰς</span> embrace? Find the noun that shares its gender-case-number.</li>
+<li>What kind of infinitive is <span class="gk">δωρήσασθαι</span> (bare or articular), and after which verb does it stand?</li>
+<li>Translate the whole sentence.</li>
+</ol>
+<div class="answer"><div class="loesung">
+<h4>Answers 8</h4>
+<ol>
+<li><span class="gk">τὰς</span> embraces <span class="gk">χάριτας</span> "the favors" (accusative plural, feminine): the cluster <span class="gk">τὰς τοῦ θεοῦ ... χάριτας</span> "the god's favors" is <em>one</em> object split in two.</li>
+<li>The bare infinitive <span class="gk">δωρήσασθαι</span> (aorist middle) after the participle <span class="gk">θέλων</span> "wanting"; no article belongs to it.</li>
+<li>"And since he wanted to bestow the god's favors on human beings, he comes to certain shepherds": <span class="gk">ἀνθρώποις</span> is the accusative of the recipient, closing the cluster; the subject (<span class="gk">Ἰκάριος</span>, from the previous chapter) stands outside this sentence. Lesson learned: count the articles only after pairing gender-case-number, and do not let the hyperbaton fool you.</li>
+</ol>
+</div></div>
+
+<hr>
+<p style="font-size:0.85em; color:#64748b;">Lesson 27 – Graecum VN · Compiled by Trần Quốc Tân · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · When citing or reusing, credit: "Graecum VN – Trần Quốc Tân, https://github.com/qtan-tran/graecum-vn, CC BY-SA 4.0" · Exercise answers appear only when printing (Ctrl+P → Save as PDF). Reference reading: Apollodor, Bibliotheca 3,10 and 3,14 (Perseus Hopper after the Frazer 1921 Loeb edition, public domain).</p>
+
+</main>
+</body>
+</html>
